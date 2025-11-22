@@ -1,0 +1,4162 @@
+# Translation of YITH WooCommerce Request a Quote in Spanish (Argentina)
+# This file is distributed under the same license as the YITH WooCommerce Request a Quote package.
+msgid ""
+msgstr ""
+"Project-Id-Version: YITH WooCommerce Request a Quote\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/yith-woocommerce-"
+"request-a-quote.premium\n"
+"POT-Creation-Date: 2021-09-09 12:13:14+00:00\n"
+"PO-Revision-Date: 2021-08-03 10:10:48+0000\n"
+"Language: es_AR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/3.0.0-alpha.2\n"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:58
+msgid "Remove"
+msgstr "Eliminar"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:76
+#: includes/admin/class.ywraq-request-list-table.php:273
+msgid "Filter"
+msgstr "Filtrar"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:96
+msgid "All types"
+msgstr "Todos los tipos"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:97
+#: includes/class.yith-request-quote-admin.php:638
+msgid "Products"
+msgstr "Productos"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:98
+msgid "Categories"
+msgstr "Categorías"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:99
+msgid "Tags"
+msgstr "Etiquetas"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:193
+msgid "Delete"
+msgstr "Eliminar"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:207
+#: plugin-options/metabox/ywraq-metabox-order.php:151
+#: views/panel/types/customer-request.php:27
+msgid "Name"
+msgstr "Nombre"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:208
+msgid "Type"
+msgstr "Tipo"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:403
+#: templates/emails/quote-table.php:50
+#: templates/emails/request-quote-table.php:59
+#: templates/pdf/quote-table-div.php:59 templates/pdf/quote-table.php:58
+#: templates/request-quote-table.php:84 templates/request-quote-table.php:133
+#: templates/request-quote-table.php:273
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:98
+msgid "Product"
+msgstr "Producto"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:404
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:100
+msgid "Category"
+msgstr "Categoría"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:405
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:102
+msgid "Tag"
+msgstr "Etiqueta"
+
+#: includes/admin/class.ywraq-request-list-table.php:60
+msgid "Order"
+msgstr "Pedido"
+
+#: includes/admin/class.ywraq-request-list-table.php:61
+#: templates/myaccount/my-quotes.php:61 templates/myaccount/my-quotes.php:96
+msgid "Date"
+msgstr "Fecha"
+
+#: includes/admin/class.ywraq-request-list-table.php:62
+#: includes/class.yith-request-quote-admin.php:632
+#: templates/myaccount/my-quotes.php:116
+msgid "Status"
+msgstr "Estado"
+
+#: includes/admin/class.ywraq-request-list-table.php:63
+#: includes/class.yith-request-quote-admin.php:641
+#: templates/myaccount/my-quotes.php:63 templates/myaccount/my-quotes.php:100
+#: templates/request-quote-table.php:425
+msgid "Total"
+msgstr "Total"
+
+#: includes/admin/class.ywraq-request-list-table.php:165
+msgid "Move to trash"
+msgstr "Mover a la papelera"
+
+#: includes/admin/class.ywraq-request-list-table.php:166
+msgid "Change status to New Quote"
+msgstr "Cambiar el estado a Nuevo Presupuesto"
+
+#: includes/admin/class.ywraq-request-list-table.php:167
+msgid "Change status to Pending Quote"
+msgstr "Cambiar el estado a Presupuesto pendiente"
+
+#: includes/admin/class.ywraq-request-list-table.php:168
+msgid "Change status to Expired Quote"
+msgstr "Cambiar el estado a Presupuesto Caducado"
+
+#: includes/admin/class.ywraq-request-list-table.php:201
+msgid "All statuses"
+msgstr "Todos los estados"
+
+#: includes/admin/class.ywraq-request-list-table.php:241
+msgid "Filter by registered customers"
+msgstr "Filtrar por clientes registrados"
+
+#. translators: 1: user display name 2: user ID 3: user email
+#: includes/admin/class.ywraq-request-list-table.php:332
+msgid "%1$s (#%2$s &ndash; %3$s)"
+msgstr "%1$s (#%2$s &ndash; %3$s)"
+
+#: includes/admin/class.ywraq-request-list-table.php:340
+msgid "Filter by registered customer"
+msgstr "Filtrar por cliente registrado"
+
+#: includes/admin/class.ywraq-request-list-table.php:371
+msgid "M j, Y"
+msgstr "M j, Y"
+
+#: includes/class.yith-request-quote-admin.php:180
+msgid "Requests"
+msgstr "Solicitudes"
+
+#: includes/class.yith-request-quote-admin.php:181
+#: plugin-options/general/settings-options.php:24
+msgid "General Options"
+msgstr "Opciones generales"
+
+#: includes/class.yith-request-quote-admin.php:182
+msgid "Request Quote Page"
+msgstr "Página de Solicitar un presupuesto"
+
+#: includes/class.yith-request-quote-admin.php:183
+#: plugin-options/quote/settings-options.php:24
+msgid "Quote Options"
+msgstr "Opciones de Presupuesto"
+
+#: includes/class.yith-request-quote-admin.php:184
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:48
+msgid "Exclusion List"
+msgstr "Lista de exclusión"
+
+#: includes/class.yith-request-quote-admin.php:301
+#: includes/class.yith-request-quote-frontend.php:223
+#: plugin-options/general/button-label-options.php:185
+#: templates/emails/request-quote-table.php:43
+#: templates/emails/request-quote-table.php:45
+msgid "Request a Quote"
+msgstr "Solicitar un presupuesto"
+
+#: includes/class.yith-request-quote-admin.php:394
+#: includes/class.yith-request-quote-admin.php:436
+msgid "YITH WooCommerce Request a Quote"
+msgstr "YITH WooCommerce Request a Quote"
+
+#: includes/class.yith-request-quote-admin.php:398
+msgid ""
+"WooCommerce coupon system has been disabled. In order to make YITH "
+"WooCommerce Request a Quote work correctly, you have to enable coupons."
+msgstr ""
+"El sistema de cupones de WooCommerce se ha desactivado. Para que YITH "
+"WooCommerce Request a Quote funcione correctamente debes habilitar los "
+"cupones."
+
+#: includes/class.yith-request-quote-admin.php:402
+msgid "Enable the use of coupons"
+msgstr "Activar el uso de cupones"
+
+#: includes/class.yith-request-quote-admin.php:430
+msgid ""
+"The template 'request-quote-form.php' that you've override in your theme was "
+"deprecated since version 2.0 and will be ignored."
+msgstr ""
+"La plantilla ‘request-quote-form.php’ se considera obsoleto desde la versión "
+"2.0 y será ignorado."
+
+#: includes/class.yith-request-quote-admin.php:628
+msgid "Quote ID"
+msgstr "ID del presupuesto"
+
+#: includes/class.yith-request-quote-admin.php:629
+msgid "Quote Number"
+msgstr "Número del presupuesto"
+
+#: includes/class.yith-request-quote-admin.php:630
+msgid "Quote Date"
+msgstr "Fecha del presupuesto"
+
+#: includes/class.yith-request-quote-admin.php:631
+msgid "Quote Expired Date"
+msgstr "Fecha de caducidad del presupuesto"
+
+#: includes/class.yith-request-quote-admin.php:633
+msgid "Customer ID"
+msgstr "ID del cliente"
+
+#: includes/class.yith-request-quote-admin.php:634
+msgid "Customer Name"
+msgstr "Nombre del cliente"
+
+#: includes/class.yith-request-quote-admin.php:635
+msgid "Customer Email"
+msgstr "Correo electrónico del cliente"
+
+#: includes/class.yith-request-quote-admin.php:636
+msgid "Customer Message"
+msgstr "Mensaje del cliente"
+
+#: includes/class.yith-request-quote-admin.php:637
+msgid "Additional Email field"
+msgstr "Campo de correo electrónico adicional"
+
+#: includes/class.yith-request-quote-admin.php:639
+msgid "Currency"
+msgstr "Moneda"
+
+#: includes/class.yith-request-quote-admin.php:640
+msgid "Prices Include tax"
+msgstr "Precios con impuestos incluidos"
+
+#: includes/class.yith-request-quote-admin.php:642
+msgid "Total Tax"
+msgstr "Impuesto total"
+
+#: includes/class.yith-request-quote-admin.php:643
+msgid "Order Shipping"
+msgstr "Envío de la orden "
+
+#: includes/class.yith-request-quote-admin.php:644
+msgid "Order Shipping Tax"
+msgstr "Impuestos de la orden de envío"
+
+#: includes/class.yith-request-quote-admin.php:645
+msgid "Discount"
+msgstr "Descuento"
+
+#: includes/class.yith-request-quote-admin.php:646
+msgid "Discount Tax"
+msgstr "Descuento de impuestos"
+
+#: includes/class.yith-request-quote-admin.php:647
+msgid "Billing Country"
+msgstr "País de facturación"
+
+#: includes/class.yith-request-quote-admin.php:648
+msgid "Billing First Name"
+msgstr "Primer nombre de facturación"
+
+#: includes/class.yith-request-quote-admin.php:649
+msgid "Billing Last Name"
+msgstr "Apellido de facturación"
+
+#: includes/class.yith-request-quote-admin.php:650
+msgid "Billing Company"
+msgstr "Empresa de facturación"
+
+#: includes/class.yith-request-quote-admin.php:651
+msgid "Billing Address 1"
+msgstr "Dirección de facturación 1"
+
+#: includes/class.yith-request-quote-admin.php:652
+msgid "Billing Address 2"
+msgstr "Dirección de facturación 2"
+
+#: includes/class.yith-request-quote-admin.php:653
+msgid "Billing City"
+msgstr "Ciudad de facturación"
+
+#: includes/class.yith-request-quote-admin.php:654
+msgid "Billing State"
+msgstr "Provincia de facturación"
+
+#: includes/class.yith-request-quote-admin.php:655
+msgid "Billing Postcode"
+msgstr "Código postal de facturación"
+
+#: includes/class.yith-request-quote-admin.php:656
+msgid "Billing Email"
+msgstr "Correo electrónico de facturación"
+
+#: includes/class.yith-request-quote-admin.php:657
+#: plugin-options/metabox/ywraq-metabox-order.php:67
+msgid "Billing Phone"
+msgstr "Teléfono de facturación"
+
+#: includes/class.yith-request-quote-admin.php:658
+msgid "Shipping Country"
+msgstr "País de envío"
+
+#: includes/class.yith-request-quote-admin.php:659
+msgid "Shipping First Name"
+msgstr "Primer nombre de envío"
+
+#: includes/class.yith-request-quote-admin.php:660
+msgid "Shipping Last Name"
+msgstr "Apellido de envío"
+
+#: includes/class.yith-request-quote-admin.php:661
+msgid "Shipping Company"
+msgstr "Empresa de envío"
+
+#: includes/class.yith-request-quote-admin.php:662
+msgid "Shipping Address 1"
+msgstr "Dirección de envío 1"
+
+#: includes/class.yith-request-quote-admin.php:663
+msgid "Shipping Address 2"
+msgstr "Dirección de envío 2"
+
+#: includes/class.yith-request-quote-admin.php:664
+msgid "Shipping City"
+msgstr "Ciudad de envío"
+
+#: includes/class.yith-request-quote-admin.php:665
+msgid "Shipping State"
+msgstr "Provincia de envío"
+
+#: includes/class.yith-request-quote-admin.php:666
+msgid "Shipping Postcode"
+msgstr "Código postal de envío"
+
+#: includes/class.yith-request-quote-assets.php:111
+msgid "Add exclusion in list"
+msgstr "Añadir excepción en la lista"
+
+#: includes/class.yith-request-quote-assets.php:112
+msgid "Add exclusion to list"
+msgstr "Añadir excepción a la lista"
+
+#: includes/class.yith-request-quote-assets.php:142
+msgid "Please enter a stronger password."
+msgstr "Por favor, introduce un nombre."
+
+#: includes/class.yith-request-quote-assets.php:161
+msgid "Set at least the quantity for a product"
+msgstr "Establece al menos la cantidad para un producto"
+
+#: includes/class.yith-request-quote-assets.php:162
+msgid ""
+"Please select some product options before adding this product to your quote "
+"list."
+msgstr ""
+"Por favor, selecciona algunas opciones de producto antes de añadir este "
+"producto a tu lista de presupuesto."
+
+#: includes/class.yith-request-quote-assets.php:163
+msgid "This Variation is Out of Stock, please select another one."
+msgstr "Esta variación está agotada, por favor, selecciona otra."
+
+#: includes/class.yith-request-quote-assets.php:203
+#: includes/forms/default/yit-plugin-default-form.php:105
+msgid "Add field to form"
+msgstr "Añadir campo al formulario"
+
+#: includes/class.yith-request-quote-assets.php:204
+#: templates/emails/plain/request-quote-customer.php:91
+#: templates/emails/plain/request-quote.php:91
+msgid "Yes"
+msgstr "Sí"
+
+#: includes/class.yith-request-quote-frontend.php:142
+#: plugin-options/quote/endpoint-options.php:93
+msgid "Request Quote Again"
+msgstr "Solicitar presupuesto de nuevo"
+
+#: includes/class.yith-request-quote-frontend.php:205
+#: plugin-options/request/page-options.php:179
+msgid "Clear List"
+msgstr "Limpiar lista"
+
+#: includes/class.yith-request-quote-gateway.php:36
+#: includes/class.yith-request-quote-gateway.php:37
+msgid "YITH Request a Quote"
+msgstr "YITH Request a Quote"
+
+#: includes/class.yith-request-quote-gateway.php:38
+msgid "Allows to request a quote at checkout."
+msgstr "Permite solicitar un presupuesto durante el proceso de pago."
+
+#: includes/class.yith-request-quote-my-account.php:120
+#: includes/class.yith-request-quote-my-account.php:213
+msgid "Quotes"
+msgstr "Presupuestos"
+
+#. translators: $%s quote number
+#. translators: Quote number.
+#: includes/class.yith-request-quote-my-account.php:201
+#: templates/pdf/quote-header.php:160
+msgid "Quote #%s"
+msgstr "Presupuesto #%s"
+
+#: includes/class.yith-request-quote-premium.php:486
+msgid "Error: Invalid request. Try again!"
+msgstr "Error: Solicitud no válida. ¡Inténtalo de nuevo!"
+
+#: includes/class.yith-request-quote-premium.php:763
+msgid "You must be logged in to access this page"
+msgstr "Debes iniciar sesión para acceder a esta página"
+
+#: includes/class.yith-request-quote-privacy-dpa.php:46
+msgid "While you visit our site, we'll track:"
+msgstr "Mientras visitas nuestro sitio, recopilaremos:"
+
+#: includes/class.yith-request-quote-privacy-dpa.php:48
+msgid ""
+"Products added to the quote list: these products will be used to offer you "
+"our best price."
+msgstr ""
+"Productos añadidos a la lista de presupuesto: estos productos serán usados "
+"para ofrecerte nuestro mejor precio."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:49
+msgid "All fields in the quote request form: name, email and message content."
+msgstr ""
+"Todos los campos en el formulario de solicitud de presupuesto: nombre, "
+"correo y contenido del mensaje."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:51
+msgid ""
+"Note: you should add here all the fields that appear in the quote request "
+"form."
+msgstr ""
+"Nota: debes añadir todos los campos que aparecen en el formulario de "
+"solicitud de presupuesto."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:52
+msgid ""
+"We'll also use cookies to keep track of request a quote list while you're "
+"browsing our site."
+msgstr ""
+"También usamos cookies para mantener un seguimiento de la lista de solicitud "
+"de presupuesto mientras navegas en nuestro sitio."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:53
+msgid ""
+"Note: you may want to further detail your cookie policy, and link to that "
+"section from here."
+msgstr ""
+"Nota: puedes añadir detalles adicionales a tu política de cookies, y "
+"enlazarla con esa sección desde aquí."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:54
+msgid "Send you information about your request:"
+msgstr "Enviarte información sobre tu solicitud:"
+
+#: includes/class.yith-request-quote-privacy-dpa.php:55
+msgid "The answer to your quote request."
+msgstr "La respuesta a tu solicitud de presupuesto."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:56
+msgid ""
+"Note: all the fields in the quote request that have been filled by the user "
+"will be saved in the order details, so, they will be subject to WooCommerce "
+"plugin Privacy Policy."
+msgstr ""
+"Nota: todos los campos en la solicitud de presupuesto que han sido "
+"completados por el usuario se guardarán en los detalles del pedido, por lo "
+"que estarán sujetos a la Política de privacidad del plugin WooCommerce."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:59
+msgid ""
+"Members of our team have access to the information you provide us. For "
+"example, both Administrators and Shop Managers can access:"
+msgstr ""
+"Los miembros de nuestro equipo tienen acceso a la información que nos "
+"proporcionas. Por ejemplo, tanto administradores como gerentes pueden "
+"acceder a:"
+
+#: includes/class.yith-request-quote-privacy-dpa.php:61
+msgid "- the quote request you've submitted through our store."
+msgstr ""
+"- la solicitud de presupuesto que has enviado a través de nuestra tienda."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:62
+msgid "- data entered in the quote request form."
+msgstr "- fecha introducida en el formulario de solicitud de presupuesto."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:64
+msgid ""
+"Our team members have access to this information to send you the best offer."
+msgstr ""
+"Los miembros de nuestro equipo tienen acceso a esta información para "
+"enviarte la mejor oferta."
+
+#: includes/class.yith-request-quote-privacy.php:183
+msgid "Request a quote - Customer Name"
+msgstr "Solicitar un presupuesto - Nombre del cliente"
+
+#: includes/class.yith-request-quote-privacy.php:184
+msgid "Request a quote - Customer Email"
+msgstr "Solicitar un presupuesto - Correo electrónico del cliente"
+
+#: includes/class.yith-request-quote-privacy.php:185
+msgid "Request a quote - Customer Message"
+msgstr "Solicitar un presupuesto - Mensaje del cliente"
+
+#: includes/class.yith-request-quote-privacy.php:186
+msgid "Request a quote - Email Content"
+msgstr "Solicitar un presupuesto - Contenido del correo electrónico"
+
+#: includes/class.yith-request-quote.php:506
+#: includes/functions.yith-request-quote.php:241
+msgid "Product already in the list."
+msgstr "El producto ya está en la lista."
+
+#: includes/class.yith-request-quote.php:731
+msgid "Error occurred while adding product to Request a Quote list."
+msgstr ""
+"Ha ocurrido un error mientras se añadía el producto a la lista de solicitud "
+"de presupuesto."
+
+#: includes/class.yith-request-quote.php:897
+msgid "This product is not quotable."
+msgstr "Este producto no es presupuestable."
+
+#: includes/class.yith-request-quote.php:1018
+msgid "Please enter a name"
+msgstr "Por favor, introduce un nombre"
+
+#: includes/class.yith-request-quote.php:1022
+msgid "Please enter a valid email"
+msgstr "Por favor, introduce un correo electrónico válido"
+
+#: includes/class.yith-request-quote.php:1026
+msgid "An account is already registered with your email address. Please login."
+msgstr ""
+"Ya hay una cuenta registrada con tu dirección de correo electrónico. Por "
+"favor, inicia sesión."
+
+#. translators: placeholder label of field.
+#: includes/class.yith-request-quote.php:1031
+#: includes/class.yith-request-quote.php:1038
+#: includes/class.yith-request-quote.php:1045
+msgid "Please enter a value for %s"
+msgstr "Por favor, introduce un valor para %s"
+
+#: includes/class.yith-request-quote.php:1051
+#: includes/forms/default/class.yith-ywraq-default-form.php:551
+msgid "Please check the captcha form."
+msgstr "Por favor, marca el formulario captcha."
+
+#: includes/class.yith-request-quote.php:1140
+msgid "There was a problem sending your request. Please try again."
+msgstr ""
+"Ha ocurrido un problema al enviar tu solicitud. Por favor, inténtalo de "
+"nuevo."
+
+#: includes/class.yith-ywraq-cron.php:143
+msgid "YITH WooCommerce Request a Quote Cron"
+msgstr "Cron de YITH WooCommerce Request a Quote"
+
+#: includes/class.yith-ywraq-order-request.php:278
+msgid ""
+"The discount has been removed because you have changed the quote contents."
+msgstr ""
+"El descuento ha sido eliminado porque has cambiado el contenido del "
+"presupuesto."
+
+#: includes/class.yith-ywraq-order-request.php:325
+#: includes/compatibility/yith-woocommerce-product-vendors.php:118
+msgid "This quote has been submitted from the checkout page."
+msgstr "Este presupuesto ha sido enviado desde la página de Proceso de pago."
+
+#: includes/class.yith-ywraq-order-request.php:704
+#: includes/class.yith-ywraq-order-request.php:779
+#: includes/class.yith-ywraq-order-request.php:802
+msgid "New Quote Request"
+msgstr "Nueva solicitud de presupuesto"
+
+#. translators: %s: count
+#: includes/class.yith-ywraq-order-request.php:710
+msgid "New Quote Request <span class=\"count\">(%s)</span>"
+msgid_plural "New Quote Requests <span class=\"count\">(%s)</span>"
+msgstr[0] "Nueva solicitud de presupuesto: <span class=\"count\">(%s)</span>"
+msgstr[1] ""
+"Nuevas solicitudes de presupuesto: <span class=\"count\">(%s)</span>"
+
+#: includes/class.yith-ywraq-order-request.php:717
+#: includes/class.yith-ywraq-order-request.php:780
+#: includes/class.yith-ywraq-order-request.php:803
+msgid "Pending Quote"
+msgstr "Presupuesto pendiente"
+
+#. translators: %s: count
+#: includes/class.yith-ywraq-order-request.php:723
+msgid "Pending Quote <span class=\"count\">(%s)</span>"
+msgid_plural "Pending Quote <span class=\"count\">(%s)</span>"
+msgstr[0] "Presupuesto pendiente: <span class=\"count\">(%s)</span>"
+msgstr[1] "Presupuestos pendientes: <span class=\"count\">(%s)</span>"
+
+#: includes/class.yith-ywraq-order-request.php:730
+#: includes/class.yith-ywraq-order-request.php:781
+#: includes/class.yith-ywraq-order-request.php:804
+msgid "Expired Quote"
+msgstr "Presupuesto caducado"
+
+#. translators: %s: count
+#: includes/class.yith-ywraq-order-request.php:736
+msgid "Expired Quote <span class=\"count\">(%s)</span>"
+msgid_plural "Expired Quotes <span class=\"count\">(%s)</span>"
+msgstr[0] "Presupuesto caducado: <span class=\"count\">(%s)</span>"
+msgstr[1] "Presupuestos caducados: <span class=\"count\">(%s)</span>"
+
+#: includes/class.yith-ywraq-order-request.php:743
+#: includes/class.yith-ywraq-order-request.php:782
+#: includes/class.yith-ywraq-order-request.php:805
+msgid "Accepted Quote"
+msgstr "Presupuesto aceptado"
+
+#. translators: %s: count
+#: includes/class.yith-ywraq-order-request.php:749
+msgid "Accepted Quote <span class=\"count\">(%s)</span>"
+msgid_plural "Accepted Quote <span class=\"count\">(%s)</span>"
+msgstr[0] "Presupuesto aceptado: <span class=\"count\">(%s)</span>"
+msgstr[1] "Presupuestos aceptados: <span class=\"count\">(%s)</span>"
+
+#: includes/class.yith-ywraq-order-request.php:756
+#: includes/class.yith-ywraq-order-request.php:783
+#: includes/class.yith-ywraq-order-request.php:806
+msgid "Rejected Quote"
+msgstr "Presupuesto rechazado"
+
+#. translators: %s: count
+#: includes/class.yith-ywraq-order-request.php:762
+msgid "Rejected Quote <span class=\"count\">(%s)</span>"
+msgid_plural "Rejected Quote <span class=\"count\">(%s)</span>"
+msgstr[0] "Presupuesto rechazado: <span class=\"count\">(%s)</span>"
+msgstr[1] "Presupuestos rechazados: <span class=\"count\">(%s)</span>"
+
+#. translators: %d Error message
+#: includes/class.yith-ywraq-order-request.php:993
+msgid "Error %d: Unable to create the order. Please try again."
+msgstr ""
+"Error %d: No ha sido posible crear el pedido. Por favor, inténtalo de nuevo."
+
+#: includes/class.yith-ywraq-order-request.php:1332
+msgid "Send the Quote"
+msgstr "Enviar el presupuesto"
+
+#. translators: %s: url
+#: includes/class.yith-ywraq-order-request.php:1381
+msgid "<p><a href=\"%s\" class=\"page-title-action\">Add a new Quote</a></p>"
+msgstr ""
+"<p><a href=\"%s\" class=\"page-title-action\">Añadir un nuevo presupuesto</"
+"a></p>"
+
+#: includes/class.yith-ywraq-order-request.php:1519
+msgid "An error occurred creating your request. Please try again."
+msgstr ""
+"Ha ocurrido un error creando la solicitud. Por favor, inténtalo de nuevo."
+
+#: includes/class.yith-ywraq-order-request.php:1599
+#: includes/class.yith-ywraq-order-request.php:1631
+#: includes/class.yith-ywraq-order-request.php:1655
+msgid "An error occurred. Please, contact site administrator"
+msgstr ""
+"Ha ocurrido un error. Por favor, ponte en contacto con el administrador de "
+"la página"
+
+#: includes/class.yith-ywraq-order-request.php:1665
+#: includes/functions.yith-request-quote.php:388
+msgid "rejected"
+msgstr "rechazado"
+
+#: includes/class.yith-ywraq-order-request.php:1746
+msgid "Discount:"
+msgstr "Descuento:"
+
+#: includes/class.yith-ywraq-order-request.php:1786
+msgid "You do not have permission to read the quote"
+msgstr "No tienes permisos para leer el presupuesto"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1837
+msgid "Quote n. %d has been rejected and is not available"
+msgstr "El presupuesto nº %d ha sido rechazado y no está disponible"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1841
+#: includes/class.yith-ywraq-order-request.php:1856
+msgid "Quote n. %d has expired and is not available"
+msgstr "El presupuesto nº %d ha caducado y no está disponible"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1845
+msgid "Quote n. %1$d can't be accepted because its status is: %2$s"
+msgstr "El presupuesto n. %1$d no puede aceptarse porque su estado es: %2$s"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1853
+msgid "Quote n. %d has been rejected"
+msgstr "El presupuesto nº %d ha sido rechazado"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1859
+msgid "Quote n. %1$d can't be rejected because its status is: %2$s"
+msgstr ""
+"El presupuesto n. %1$d no puede ser rechazado porque su estado es: %2$s"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1887
+msgid "The quote n. %d has been rejected"
+msgstr "El presupuesto nº %d ha sido rechazado"
+
+#: includes/class.yith-ywraq-order-request.php:1929
+msgid "Discount applied successfully."
+msgstr "Descuento aplicado satisfactoriamente."
+
+#: includes/class.yith-ywraq-order-request.php:1931
+msgid "Discount removed successfully."
+msgstr "Descuento eliminado satisfactoriamente."
+
+#: includes/class.yith-ywraq-order-request.php:2251
+msgid ""
+"It's not possible to add products to the cart since you have already "
+"accepted a quote."
+msgstr ""
+"No es posible añadir producto al carrito ya que has aceptado un presupuesto."
+
+#: includes/class.yith-ywraq-order-request.php:2270
+msgid ""
+"It's not possible change the quantity since you have already accepted a "
+"quote."
+msgstr "No es posible cambiar la cantidad ya que has aceptado un presupuesto."
+
+#: includes/class.yith-ywraq-order-request.php:2394
+msgid "Please, fill your billing address before proceeding with the payment"
+msgstr ""
+"Por favor, rellena tu dirección de facturación antes de proceder al pago"
+
+#: includes/class.yith-ywraq-order-request.php:2405
+msgid "Please, fill your shipping address before proceeding with the payment"
+msgstr "Por favor, rellena tu dirección de envío antes de proceder al pago"
+
+#: includes/class.yith-ywraq-order-request.php:2421
+msgid "Please, fill the form before proceeding with the payment."
+msgstr "Por favor, rellene el formulario antes de proceder al pago."
+
+#: includes/class.yith-ywraq-order-request.php:2540
+msgid "This product cannot be purchased."
+msgstr "Este producto no puede ser comprado."
+
+#: includes/class.yith-ywraq-shortcodes.php:142
+#: includes/forms/default/class.yith-ywraq-default-form.php:864
+#: plugin-options/request/page-options.php:82
+msgid "Send the request"
+msgstr "Enviar la solicitud"
+
+#: includes/class.yith-ywraq-shortcodes.php:158
+#: templates/myaccount/view-quote.php:39
+msgid "This Quote doesn't exist."
+msgstr "Este presupuesto no existe."
+
+#: includes/class.yith-ywraq-shortcodes.php:163
+#: templates/myaccount/view-quote.php:86
+msgid "You do not have permission to read the quote."
+msgstr "No tienes permiso para leer este presupuesto."
+
+#: includes/class.yith-ywraq-shortcodes.php:190
+#: plugin-options/general/button-label-options.php:176
+#: plugin-options/gutenberg/blocks.php:192
+msgid "Add to quote"
+msgstr "Añadir al presupuesto"
+
+#: includes/class.yith-ywraq-shortcodes.php:244
+#: includes/class.yith-ywraq-shortcodes.php:350
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:70
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:156
+#: plugin-options/gutenberg/blocks.php:117
+msgid "item"
+msgstr "artículo"
+
+#: includes/class.yith-ywraq-shortcodes.php:245
+#: includes/class.yith-ywraq-shortcodes.php:351
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:71
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:157
+#: plugin-options/gutenberg/blocks.php:122
+msgid "items"
+msgstr "artículos"
+
+#: includes/class.yith-ywraq-shortcodes.php:319
+#: includes/class.yith-ywraq-shortcodes.php:349
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:142
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:69
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:155
+#: plugin-options/gutenberg/blocks.php:49
+#: plugin-options/gutenberg/blocks.php:112
+msgid "Quote List"
+msgstr "Lista de presupuestos"
+
+#: includes/class.yith-ywraq-shortcodes.php:357
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:72
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:72
+#: plugin-options/gutenberg/blocks.php:54
+#: plugin-options/gutenberg/blocks.php:127
+msgid "View list"
+msgstr "Ver lista"
+
+#: includes/class.yith-ywraq-shortcodes.php:423
+msgid "It is not possible to show the preview of the selected form."
+msgstr "No es posible mostrar la vista previa del formulario seleccionado."
+
+#: includes/compatibility/yith-woocommerce-advanced-product-options.php:298
+#: templates/request-quote-table.php:149
+msgid "Attached file"
+msgstr "Archivo adjunto"
+
+#: includes/compatibility/yith-woocommerce-composite-products.php:227
+#: includes/compatibility/yith-woocommerce-composite-products.php:347
+#: includes/compatibility/yith-woocommerce-composite-products.php:441
+#: templates/emails/plain/quote-table.php:28
+#: templates/emails/plain/request-quote-table.php:30
+#: templates/emails/quote-table.php:104
+#: templates/emails/request-quote-table.php:82
+#: templates/myaccount/view-quote.php:231 templates/pdf/quote-table-div.php:95
+#: templates/pdf/quote-table.php:106 templates/quote-preview.php:135
+#: templates/request-quote-table.php:278
+msgid " SKU:"
+msgstr " SKU:"
+
+#: includes/compatibility/yith-woocommerce-composite-products.php:279
+#: includes/compatibility/yith-woocommerce-composite-products.php:282
+#: includes/compatibility/yith-woocommerce-composite-products.php:506
+#: includes/compatibility/yith-woocommerce-composite-products.php:509
+msgid "Option subtotal: "
+msgstr "Opción subtotal:"
+
+#: includes/compatibility/yith-woocommerce-composite-products.php:564
+msgid "Options subtotal"
+msgstr "Opciones de subtotal"
+
+#: includes/compatibility/yith-woocommerce-deposits-and-down-payments.php:101
+msgid "Pay now:"
+msgstr "Pagar ahora:"
+
+#: includes/compatibility/yith-woocommerce-deposits-and-down-payments.php:324
+msgid "Enable Deposit"
+msgstr "Activar depósito"
+
+#: includes/compatibility/yith-woocommerce-deposits-and-down-payments.php:331
+msgid "Deposit Rate"
+msgstr "Tasa de depósito"
+
+#: includes/compatibility/yith-woocommerce-deposits-and-down-payments.php:333
+msgid "Percentage of product total price required as deposit"
+msgstr "Porcentaje del precio total del producto requerido como depósito"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:40
+msgid "[YITH Request a Quote] Accepted/rejected Quote"
+msgstr "[YITH Request a Quote] Presupuesto aceptado/rechazado"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:41
+msgid ""
+"This email is sent when a user clicks on \"Accept/Reject\" button in a "
+"Proposal"
+msgstr ""
+"Este correo electrónico se envía cuando un usuario hace clic en el botón "
+"\"Aceptar/Rechazar\" en una propuesta"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:43
+msgid "Request a quote"
+msgstr "Solicitud de presupuesto"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:44
+msgid "[Answer to quote request]"
+msgstr "[Responder a la solicitud de presupuesto]"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:214
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:270
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:261
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:283
+#: includes/emails/class.yith-ywraq-send-quote.php:291
+msgid "Enable/Disable"
+msgstr "Activar/desactivar"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:216
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:272
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:263
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:285
+#: includes/emails/class.yith-ywraq-send-quote.php:293
+msgid "Enable this email notification"
+msgstr "Activa esta notificación de correo electrónico"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:220
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:276
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:267
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:297
+#: includes/emails/class.yith-ywraq-send-quote.php:297
+msgid "\"From\" Name"
+msgstr "Nombre “De”"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:227
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:283
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:274
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:304
+#: includes/emails/class.yith-ywraq-send-quote.php:304
+msgid "\"From\" Email Address"
+msgstr "Dirección de correo electrónico “De”"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:234
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:290
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:281
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:311
+#: includes/emails/class.yith-ywraq-send-quote.php:311
+msgid "Subject"
+msgstr "Asunto"
+
+#. translators:placeholder is default subject.
+#: includes/emails/class.yith-ywraq-quote-status.php:237
+msgid ""
+"This field lets you edit email subject line. Leave it blank to use default "
+"subject text: <code>%s</code>. You can use {quote_number} as a placeholder "
+"that will show the quote number in the quote."
+msgstr ""
+"Este campo te permite editar la línea del asunto del correo electrónico. "
+"Déjalo en blanco para usar el texto predeterminado del asunto: <code>%s</"
+"code> Puedes usar {quote_number} como marcador de posición que te mostrará "
+"el número de presupuesto."
+
+#: includes/emails/class.yith-ywraq-quote-status.php:242
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:289
+msgid "Recipient(s)"
+msgstr "Destinatario(s)"
+
+#. translators:placeholder is default recipients.
+#. translators:placeholder is default recipient email.
+#: includes/emails/class.yith-ywraq-quote-status.php:245
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:292
+msgid ""
+"Enter recipients (separated by commas) for this email. Defaults to <code>%s</"
+"code>"
+msgstr ""
+"Introduce los destinatarios (separados por comas) para este correo "
+"electrónico. Predeterminado a <code>%s</code>"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:250
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:297
+msgid "Send CC copy"
+msgstr "Enviar copia"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:252
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:299
+msgid "Send a carbon copy to the user"
+msgstr "Enviar una copia al usuario"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:256
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:311
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:303
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:332
+#: includes/emails/class.yith-ywraq-send-quote.php:332
+msgid "Email Heading"
+msgstr "Encabezado del correo electrónico"
+
+#. translators:placeholder is default heading.
+#: includes/emails/class.yith-ywraq-quote-status.php:259
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:314
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:306
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:335
+#: includes/emails/class.yith-ywraq-send-quote.php:335
+msgid ""
+"This field lets you change the main heading in email notification. Leave it "
+"blank to use default heading type: <code>%s</code>."
+msgstr ""
+"Este campo te permite cambiar el encabezado principal de la notificación de "
+"correo electrónico. Déjalo en blanco para usar el tipo de encabezado "
+"predeterminado: <code>%s</code>."
+
+#: includes/emails/class.yith-ywraq-quote-status.php:264
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:319
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:311
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:346
+#: includes/emails/class.yith-ywraq-send-quote.php:346
+msgid "Email Description"
+msgstr "Descripción del correo electrónico"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:267
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:314
+msgid "You have received a request for a quote. The request is the following:"
+msgstr ""
+"Has recibido una solicitud de presupuesto. La solicitud es la siguiente:"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:270
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:325
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:329
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:352
+#: includes/emails/class.yith-ywraq-send-quote.php:352
+msgid "Email type"
+msgstr "Tipo de correo electrónico"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:272
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:327
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:331
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:354
+#: includes/emails/class.yith-ywraq-send-quote.php:354
+msgid "Choose email format."
+msgstr "Escoge el formato de correo electrónico."
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:40
+msgid "[YITH Request a Quote] Confirmation email for the customer"
+msgstr ""
+"[YITH Request a Quote] Correo electrónico de confirmación para el cliente"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:41
+msgid ""
+"This email is sent as confirmation when a user clicks on \"Request a quote\" "
+"button"
+msgstr ""
+"Este correo se envía como confirmación cuando un usuario hace clic en el "
+"botón de \"Solicitar un  presupuesto\""
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:43
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:43
+msgid "Quote request"
+msgstr "Solicitud de presupuesto"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:44
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:44
+msgid "[Quote request]"
+msgstr "[Solicitud de presupuesto]"
+
+#. translators:placeholder is default subject.
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:293
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:284
+msgid ""
+"This field lets you edit email subject line. Leave it blank to use default "
+"subject text: <code>%s</code>. You can use {quote_number} as a placeholder "
+"that will show the quote number in the quote,<br>{quote_user} to show the "
+"customer's name, {quote_email} to show the customer's email"
+msgstr ""
+"Este campo te permite editar la línea del asunto del correo electrónico. "
+"Déjalo en blanco para usar el texto predeterminado del asunto: <code>%s</"
+"code> Puedes usar {quote_number} como marcador de posición que te mostrará "
+"el número de presupuesto, <br>{quote_user} para mostrar el nombre del "
+"cliente, {quote_email} para mostrar el correo electrónico del cliente"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:298
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:319
+#: includes/emails/class.yith-ywraq-send-quote.php:325
+msgid "Bcc Recipient(s)"
+msgstr "Destinatario(s) CCC"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:300
+msgid ""
+"Enter futher recipients (separated by commas) for this email. By default "
+"email to the customer."
+msgstr ""
+"Introduce destinatarios adicionales (separados por comas) para este correo "
+"electrónico. Por defecto enviar correo electrónico al cliente."
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:305
+msgid "Enter additional recipients"
+msgstr "Introducir destinatarios adicionales"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:307
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:328
+#: includes/emails/class.yith-ywraq-send-quote.php:321
+msgid "Send a blind carbon copy to the administrator"
+msgstr "Enviar una copia oculta al administrador"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:322
+msgid "You have sent a quote request for the following products:"
+msgstr ""
+"Has enviado una solicitud de presupuesto para los siguientes productos:"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:40
+msgid "[YITH Request a Quote] Email to request a quote"
+msgstr ""
+"[YITH Request a Quote] Correo electrónico para solicitar un presupuesto"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:41
+msgid "This email is sent when a user clicks on \"Request a quote\" button"
+msgstr ""
+"Este correo se envía cuando un usuario hace clic en el botón de \"Solicitar "
+"un presupuesto\""
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:142
+msgid "There was a problem sending your request. Please try again...."
+msgstr ""
+"Ha habido un problema al enviar tu solicitud. Por favor, inténtalo de nuevo…."
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:317
+msgid "Link to quote request details to be shown in \"Request a Quote\" email"
+msgstr ""
+"Enlace a los detalles de la solicitud de presupuesto a mostrar en el correo "
+"electrónico \"Solicitar un presupuesto\""
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:323
+msgid "Quote request details"
+msgstr "Detalles de solicitud de presupuesto"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:324
+msgid "Quote creation page (admin)"
+msgstr "Página de creación de presupuesto (admin)"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:41
+msgid "[YITH Request a Quote] Reminder: expiring quote"
+msgstr "[YITH Request a Quote] Recordatorio: presupuesto por caducar"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:42
+msgid ""
+"This email is sent when to the customer when the quote is going to expire."
+msgstr ""
+"Este correo electrónico se envía al cliente cuando el presupuesto está a "
+"punto de caducar."
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:44
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:45
+msgid "Reminder: expiring quote"
+msgstr "Recordatorio: presupuesto por caducar"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:289
+msgid "Days (to pass) before sending the email: "
+msgstr "Días (que tienen que pasar) antes de enviar el correo electrónico: "
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:291
+msgid "Number of days before quote expiration to send the email"
+msgstr ""
+"Número de días antes de la caducidad del presupuesto para enviar el correo "
+"electrónico"
+
+#. translators:placeholder is default subject.
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:314
+#: includes/emails/class.yith-ywraq-send-quote.php:314
+msgid ""
+"This field lets you modify the email subject line. Leave it blank to use the "
+"default subject text: <code>%s</code>. You can use {quote_number} as a "
+"placeholder that will show the quote number in the quote."
+msgstr ""
+"Este campo te permite modificar la línea del asunto del correo electrónico. "
+"Déjalo en blanco para usar el texto de asunto predeterminado: <code>%s</"
+"code>. Puedes usar {quote_number} como un marcador de posición que mostrará "
+"el número de presupuesto."
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:321
+msgid ""
+"Enter futher recipients (separated by commas) for this email. By default "
+"email to the customer"
+msgstr ""
+"Introduce otros destinatarios (separados por comas) para este correo "
+"electrónico. Por defecto envía correo electrónico al cliente"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:326
+#: includes/emails/class.yith-ywraq-send-quote.php:319
+msgid "Send BCC copy"
+msgstr "Enviar copia"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:340
+#: includes/emails/class.yith-ywraq-send-quote.php:340
+msgid "Email Title"
+msgstr "Título del correo electrónico"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:343
+msgid "Expiring Proposal"
+msgstr "Propuesta por caducar"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:349
+msgid ""
+"You have received this email because your quote request on our store is "
+"about to expire and will be no longer available. Our best proposal is the "
+"following:"
+msgstr ""
+"Has recibido este correo porque has enviado tu solicitud de presupuesto en "
+"nuestra tienda está a punto de caducar y dejará de estar disponible. Lo "
+"mejor que podemos proponer es lo siguiente:"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:41
+msgid "[YITH Request a Quote] Email with Quote"
+msgstr "[YITH Request a Quote] Correo electrónico con presupuesto"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:42
+msgid ""
+"This email is sent when an administrator performs the action \"Send the quote"
+"\" from Order Editor"
+msgstr ""
+"Este correo electrónico se envía cuando un administrador lleva a cabo la "
+"acción \"Enviar el presupuesto\" desde el editor de pedidos"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:44
+msgid "Our Proposal"
+msgstr "Nuestra propuesta"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:45
+msgid "[Quote]"
+msgstr "[Quote]"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:327
+msgid ""
+"Enter further recipients (separated by commas) for this email. By default "
+"email to the admin"
+msgstr ""
+"Introduce los destinatarios (separados por coma) para este correo "
+"electrónico. Correo electrónico predeterminado al administrador"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:343
+msgid "Proposal"
+msgstr "Propuesta"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:349
+msgid ""
+"You have received this email because you sent a quote request to our shop. "
+"The response to your request is the following:"
+msgstr ""
+"Has recibido este correo porque has enviado una solicitud de presupuesto a "
+"nuestra tienda. La respuesta a tu solicitud es la siguiente:"
+
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:144
+msgid "Contact Form 7"
+msgstr "Contact Form 7"
+
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:161
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:779
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:191
+#: includes/forms/wpforms/ywraq-wpforms.php:162
+msgid "Create form"
+msgstr "Crear formulario"
+
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:161
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:779
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:191
+#: includes/forms/wpforms/ywraq-wpforms.php:162
+msgid "Edit form"
+msgstr "Editar formulario"
+
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:169
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:186
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:787
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:804
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:199
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:216
+#: includes/forms/wpforms/ywraq-wpforms.php:170
+#: includes/forms/wpforms/ywraq-wpforms.php:187
+msgid "Form to display"
+msgstr "Formulario para mostrar"
+
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:172
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:189
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:790
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:807
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:202
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:219
+#: includes/forms/wpforms/ywraq-wpforms.php:173
+#: includes/forms/wpforms/ywraq-wpforms.php:190
+#: includes/forms/yit-contact-form/class.yith-ywraq-yit-contact-form.php:143
+msgid "Choose the form to display"
+msgstr "Elige el formulario a mostrar"
+
+#: includes/forms/contact-form-7/functions.yith-ywraq-contact-form-7.php:53
+#: includes/forms/yit-contact-form/class.yith-ywraq-yit-contact-form.php:110
+msgid "Plugin not activated or not installed"
+msgstr "Plugin no activado o no instalado"
+
+#: includes/forms/contact-form-7/functions.yith-ywraq-contact-form-7.php:64
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:693
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:260
+#: includes/forms/wpforms/ywraq-wpforms.php:146
+#: includes/forms/yit-contact-form/class.yith-ywraq-yit-contact-form.php:126
+msgid "No contact form found"
+msgstr "No se ha encontrado ningún formulario de contacto"
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:118
+msgid "Default Form"
+msgstr "Formulario predeterminado"
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:230
+msgid "This is a required field."
+msgstr "Este es un campo necesario."
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:231
+msgid "The mail you have entered seems to be wrong."
+msgstr "El correo electrónico que has introducido parece no ser correcto."
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:232
+msgid "The file is greater than "
+msgstr "El archivo es mayor que "
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:233
+msgid "This file type is unsupported. Valid extensions: "
+msgstr "Este tipo de archivo no es compatible. Extensiones válidas: "
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:259
+#: includes/forms/default/class.yith-ywraq-default-form.php:302
+#: includes/forms/default/class.yith-ywraq-default-form.php:338
+#: includes/forms/default/class.yith-ywraq-default-form.php:371
+#: includes/forms/default/class.yith-ywraq-default-form.php:403
+msgid "required"
+msgstr "necesario"
+
+#. translators: 1. label.
+#. translators: Placeholder is the label of field.
+#: includes/forms/default/class.yith-ywraq-default-form.php:736
+#: includes/forms/default/class.yith-ywraq-default-form.php:829
+msgid "%s is required."
+msgstr "%s es necesario."
+
+#. translators: 1. label.
+#: includes/forms/default/class.yith-ywraq-default-form.php:746
+msgid " %s needs a valid email address."
+msgstr " %s necesita una dirección de correo electrónico válida."
+
+#. translators: 1. label.
+#: includes/forms/default/class.yith-ywraq-default-form.php:752
+msgid " %s is not a valid phone number."
+msgstr " %s no es un número de teléfono válido."
+
+#. translators: 1. label 2. max file size.
+#: includes/forms/default/class.yith-ywraq-default-form.php:759
+msgid " %1$s is greater than %2$s."
+msgstr " %1$s es mayor que %2$s."
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:949
+#: templates/emails/plain/request-quote.php:99
+#: templates/emails/request-quote.php:155
+msgid "Accepted"
+msgstr "Aceptado"
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:949
+#: templates/emails/plain/request-quote.php:99
+#: templates/emails/request-quote.php:155
+msgid "Not Accepted"
+msgstr "No aceptado"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:39
+#: includes/forms/wpforms/ywraq-wpforms.php:225
+msgid "First Name"
+msgstr "Nombre"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:50
+msgid "Last Name"
+msgstr "Apellidos"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:60
+#: includes/forms/default/functions.yith-ywraq-default-form.php:300
+#: views/panel/types/customer-request.php:33
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:71
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:629
+#: views/panel/types/customer-request.php:41
+msgid "Message"
+msgstr "Mensaje"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:298
+msgid "No validation"
+msgstr "Sin validación"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:299
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:637
+msgid "Phone"
+msgstr "Teléfono"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:301
+msgid "File"
+msgstr "Archivo"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:319
+msgid "First"
+msgstr "Primero"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:320
+msgid "Last"
+msgstr "Último"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:321
+msgid "Wide"
+msgstr "Ancho"
+
+#: includes/forms/default/yit-plugin-default-form.php:103
+#: views/panel/types/default-form.php:218
+msgid "Add field"
+msgstr "Añadir campo"
+
+#: includes/forms/default/yit-plugin-default-form.php:104
+msgid "Edit field"
+msgstr "Editar campo"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:240
+msgid "YITH Quote List"
+msgstr "Lista de presupuesto de YITH"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:533
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:611
+msgid "YITH WooCommerce Request a Quote Settings"
+msgstr "Ajustes de YITH WooCommerce Request a Quote"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:537
+msgid "This is the tooltip"
+msgstr "Esta es la pista"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:538
+msgid "This is the label"
+msgstr "Esta es la etiqueta"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:559
+msgid "Choose the field"
+msgstr "Elige el campo"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:614
+msgid "Name of user *"
+msgstr "Nombre del usuario *"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:617
+msgid "Choose what field should be used for the name"
+msgstr "Elige qué campo debe ser usado para el nombre"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:621
+msgid "Email of user *"
+msgstr "Correo electrónico del usuario *"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:624
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:632
+msgid "Choose what field should be used for the email"
+msgstr "Elige qué campo debe ser usado para el correo electrónico"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:640
+msgid "Choose what field should be used for the Phone"
+msgstr "Elige qué campo debe ser usado para el Teléfono"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:645
+#: plugin-options/metabox/ywraq-metabox-order.php:63
+msgid "Billing Address"
+msgstr "Dirección de facturación"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:648
+msgid "Choose what field should be used for the Address"
+msgstr "Elige qué campo debe ser usado para la Dirección"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:653
+msgid "Shipping Address"
+msgstr "Dirección de envío"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:656
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:663
+msgid "Choose what field should be used for the Shipping Address"
+msgstr "Elige qué campo debe ser usado para la Dirección de envío"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:660
+msgid "Product List"
+msgstr "Lista de producto"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:680
+msgid "Plugin Gravity Forms not activated or not installed"
+msgstr "El plugin Gravity Forms no está activado o no está instalado"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:762
+msgid "Gravity Forms"
+msgstr "Gravity Forms"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:851
+msgid "Component"
+msgstr "Componente"
+
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:141
+msgid "Connect to"
+msgstr "Conectar a"
+
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:275
+msgid "Ninja Forms"
+msgstr "Ninja Forms"
+
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:368
+#: includes/forms/wpforms/ywraq-wpforms.php:497
+msgid "Guest"
+msgstr "Invitado"
+
+#: includes/forms/wpforms/ywraq-wpforms.php:120
+msgid "WPForms"
+msgstr "WPForms"
+
+#: includes/forms/wpforms/ywraq-wpforms.php:270
+msgid "Connect Last Name to WooCommerce field"
+msgstr "Conectar el Apellido con el campo de WooCommerce"
+
+#: includes/forms/yit-contact-form/class.yith-ywraq-yit-contact-form.php:89
+msgid "YIT Contact Form"
+msgstr "Formulario de contacto de YITH"
+
+#: includes/forms/yit-contact-form/class.yith-ywraq-yit-contact-form.php:222
+msgid "An error has occurred. Please, contact site administrator."
+msgstr ""
+"Ha ocurrido un error. Por favor, ponte en contacto con el administrador del "
+"sitio."
+
+#: includes/functions.yith-request-quote.php:163
+msgid "All"
+msgstr "Todos"
+
+#: includes/functions.yith-request-quote.php:232
+msgid "Product added to the list!"
+msgstr "¡Producto añadido a la lista!"
+
+#: includes/functions.yith-request-quote.php:235
+#: plugin-options/general/button-label-options.php:213
+msgid "Browse the list"
+msgstr "Explorar la lista"
+
+#: includes/functions.yith-request-quote.php:238
+msgid "Add to Quote"
+msgstr "Añadir al presupuesto"
+
+#: includes/functions.yith-request-quote.php:244
+#: plugin-options/quote/settings-options.php:163
+msgid "Accept"
+msgstr "Aceptar"
+
+#: includes/functions.yith-request-quote.php:247
+#: plugin-options/quote/settings-options.php:199
+msgid "Reject"
+msgstr "Rechazar"
+
+#: includes/functions.yith-request-quote.php:379
+msgid "new"
+msgstr "nuevo"
+
+#: includes/functions.yith-request-quote.php:382
+msgid "pending"
+msgstr "pendiente"
+
+#: includes/functions.yith-request-quote.php:385
+msgid "expired"
+msgstr "caducado"
+
+#: includes/functions.yith-request-quote.php:391
+msgid "accepted"
+msgstr "aceptado"
+
+#: includes/functions.yith-request-quote.php:769
+msgid "Your list is empty, add products to the list to send a request"
+msgstr ""
+"Tu lista está vacía, añade productos a la lista para enviar una solicitud"
+
+#: includes/functions.yith-request-quote.php:1133
+msgid "Billing"
+msgstr "Facturación"
+
+#: includes/functions.yith-request-quote.php:1140
+msgid "Shipping"
+msgstr "Envío"
+
+#: includes/functions.yith-request-quote.php:1144
+msgid "Order Comments"
+msgstr "Comentarios del pedido"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:41
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:41
+msgid "Show products added to your list"
+msgstr "Mostrar productos añadidos a tu lista"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:43
+msgid "YITH WooCommerce Request a Quote List"
+msgstr "YITH WooCommerce Request a Quote List"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:143
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:158
+msgid "View quote list"
+msgstr "Ver lista de presupuesto"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:157
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:178
+msgid "Title:"
+msgstr "Título:"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:165
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:203
+msgid "Button Label:"
+msgstr "Etiqueta de botón:"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:177
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:224
+msgid "Show Thumbnail"
+msgstr "Mostrar miniatura"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:186
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:233
+msgid "Show Price"
+msgstr "Mostrar precio"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:195
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:242
+msgid "Show Quantity"
+msgstr "Mostrar cantidad"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:204
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:251
+msgid "Show Variations"
+msgstr "Mostrar variaciones"
+
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:43
+msgid "YITH WooCommerce Mini Request a Quote List"
+msgstr "YITH WooCommerce Mini Request a Quote List"
+
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:186
+msgid "Item Name:"
+msgstr "Nombre del artículo:"
+
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:194
+msgid "Item Plural Name:"
+msgstr "Nombre plural del artículo:"
+
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:215
+msgid "Show widget title inside"
+msgstr "Mostrar título del widget en el interior"
+
+#: init.php:70
+msgid ""
+"YITH Woocommerce Request A Quote is enabled but not effective. It requires "
+"WooCommerce in order to work."
+msgstr ""
+"YITH Woocommerce Request A Quote está activado pero no es efectivo. Necesita "
+"WooCommerce para funcionar."
+
+#: plugin-options/general/button-label-options.php:66
+msgid "Button & Labels"
+msgstr "Botón y etiquetas"
+
+#: plugin-options/general/button-label-options.php:72
+msgid "\"Add to quote\" style"
+msgstr "Estilo de ''Añadir al presupuesto''"
+
+#: plugin-options/general/button-label-options.php:73
+msgid "Choose the style for the \"Add to quote\" button or link."
+msgstr "Escoge el estilo para el botón o enlace ''Añadir al presupuesto''."
+
+#: plugin-options/general/button-label-options.php:78
+#: plugin-options/general/button-label-options.php:127
+#: plugin-options/gutenberg/blocks.php:204
+msgid "Button"
+msgstr "Botón"
+
+#: plugin-options/general/button-label-options.php:79
+#: plugin-options/general/button-label-options.php:128
+#: plugin-options/gutenberg/blocks.php:205
+msgid "Text Link"
+msgstr "Enlace de texto"
+
+#: plugin-options/general/button-label-options.php:85
+msgid "\"Add to quote\" colors"
+msgstr "Colores de ''Añadir al presupuesto''"
+
+#: plugin-options/general/button-label-options.php:93
+#: plugin-options/general/button-label-options.php:142
+msgid "Background"
+msgstr "Fondo"
+
+#: plugin-options/general/button-label-options.php:98
+#: plugin-options/general/button-label-options.php:147
+msgid "Background hover"
+msgstr "Fondo al pasar el cursor"
+
+#: plugin-options/general/button-label-options.php:103
+#: plugin-options/general/button-label-options.php:152
+msgid "Text"
+msgstr "Texto"
+
+#: plugin-options/general/button-label-options.php:108
+#: plugin-options/general/button-label-options.php:157
+msgid "Text Hover"
+msgstr "Texto al pasar el cursor"
+
+#: plugin-options/general/button-label-options.php:121
+msgid "\"Request a quote\" style"
+msgstr "Estilo de ''Solicitar un presupuesto''."
+
+#: plugin-options/general/button-label-options.php:122
+msgid "Choose the style for the \"Request a quote\" button or link."
+msgstr ""
+"Escoge el estilo para el botón o enlace de ''Solicitar un presupuesto''."
+
+#: plugin-options/general/button-label-options.php:134
+msgid "\"Request a quote\" colors"
+msgstr "Colores de ''Solicitar un presupuesto''"
+
+#: plugin-options/general/button-label-options.php:171
+msgid "\"Add to Quote\" label"
+msgstr "Etiqueta de ''Añadir al presupuesto''"
+
+#: plugin-options/general/button-label-options.php:172
+msgid ""
+"Enter the label to show within the \"Add to quote\" button on a single "
+"product page."
+msgstr ""
+"Introduce la etiqueta en el botón de ''Añadir al presupuesto'' o en una "
+"página de producto individual."
+
+#: plugin-options/general/button-label-options.php:180
+msgid "\"Request a quote\" label"
+msgstr "Etiqueta de ''Solicitar un presupuesto''"
+
+#: plugin-options/general/button-label-options.php:181
+msgid ""
+"Enter the text to show within the \"request a quote\" button on the Checkout "
+"page."
+msgstr ""
+"Introduce el texto a mostrar en el botón de ''solicitar un presupuesto'' en "
+"la página de Proceso de pago."
+
+#: plugin-options/general/button-label-options.php:189
+msgid "\"Product added to the list\" label"
+msgstr "Etiqueta de ''Producto añadido a la lista''"
+
+#: plugin-options/general/button-label-options.php:190
+msgid "Enter the label to show when a product is added to a quote list."
+msgstr ""
+"Introduce la etiqueta a mostrar cuando un producto es añadido a la lista de "
+"presupuesto."
+
+#: plugin-options/general/button-label-options.php:194
+msgid "Product added to the list"
+msgstr "Producto añadido a la lista"
+
+#: plugin-options/general/button-label-options.php:198
+msgid "\"Product already in the list\" label"
+msgstr "Etiqueta de ''El producto ya está en la lista''"
+
+#: plugin-options/general/button-label-options.php:199
+msgid ""
+"Enter the label to show when a product is already in the quote request list."
+msgstr ""
+"Introduce la etiqueta a mostrar cuando un producto ya ha sido añadido a la "
+"lista de solicitud de presupuesto."
+
+#: plugin-options/general/button-label-options.php:203
+msgid "This product is already in your quote request list."
+msgstr "Este producto ya está en la lista de solicitud de presupuesto."
+
+#: plugin-options/general/button-label-options.php:208
+msgid "\"Browse the list\" label"
+msgstr "Etiqueta de ''Echar un vistazo a la lista''"
+
+#: plugin-options/general/button-label-options.php:209
+msgid ""
+"Enter the text to show in the link that redirects users to the quote request "
+"list."
+msgstr ""
+"Introduce el texto a mostrar en el enlace que redirecciona a los usuarios a "
+"la lista de solicitud de presupuesto."
+
+#: plugin-options/general/button-label-options.php:217
+msgid "Loader style"
+msgstr "Estilo del cargador"
+
+#: plugin-options/general/button-label-options.php:218
+msgid "Choose to use the default loader or upload a custom one."
+msgstr "Escoge usar el cargador predeterminado o sube uno personalizado."
+
+#: plugin-options/general/button-label-options.php:223
+#: plugin-options/request/form-options.php:37
+msgid "Default"
+msgstr "Predeterminado"
+
+#: plugin-options/general/button-label-options.php:224
+msgid "Upload a custom loader"
+msgstr "Subir un cargador personalizado"
+
+#: plugin-options/general/button-label-options.php:230
+msgid "Loader"
+msgstr "Cargador"
+
+#: plugin-options/general/button-label-options.php:231
+msgid "Upload a custom loader."
+msgstr "Subir un cargador personalizado."
+
+#: plugin-options/general/button-label-options.php:244
+msgid "Enable AJAX Loading"
+msgstr "Activar carga de AJAX"
+
+#: plugin-options/general/button-label-options.php:245
+msgid "Load any cacheable quote item via AJAX"
+msgstr "Carga cualquier artículo de presupuesto cacheable via AJAX"
+
+#: plugin-options/general/settings-options.php:30
+msgid "Show \"Add to quote\" button to:"
+msgstr "Mostrar el botón de ''Añadir al presupuesto'' a:"
+
+#: plugin-options/general/settings-options.php:31
+msgid ""
+"Choose to show the quote button to all users or only to logged or guest "
+"users."
+msgstr ""
+"Escoge mostrar el botón de presupuesto a todos los usuarios o solo a los "
+"usuarios registrados o no registrados."
+
+#: plugin-options/general/settings-options.php:36
+msgid "All users"
+msgstr "Todos los usuarios"
+
+#: plugin-options/general/settings-options.php:37
+msgid "Only logged users"
+msgstr "Solo usuarios registrados"
+
+#: plugin-options/general/settings-options.php:38
+msgid "Only guest users"
+msgstr "Solo usuarios no registrados"
+
+#: plugin-options/general/settings-options.php:44
+msgid "Selected user roles that can see the \"Add to quote\" button:"
+msgstr ""
+"Los roles de usuario seleccionados que pueden ver el botón ''Añadir al "
+"presupuesto'':"
+
+#: plugin-options/general/settings-options.php:45
+msgid ""
+"Choose to show the quote button to all users or only to specific user roles."
+msgstr ""
+"Escoge mostrar el botón de presupuesto a todos los usuarios o solo a roles "
+"de usuario específicos."
+
+#: plugin-options/general/settings-options.php:50
+msgid "All user roles"
+msgstr "Todos los roles de usuario"
+
+#: plugin-options/general/settings-options.php:51
+msgid "Only specific user roles"
+msgstr "Solo roles de usuario específicos"
+
+#: plugin-options/general/settings-options.php:61
+msgid "User roles that can see the \"Add to quote\" button:"
+msgstr "Roles de usuario que pueden ver el botón ''Añadir al presupuesto'':"
+
+#: plugin-options/general/settings-options.php:62
+msgid "Choose the user roles that can see the \"Add to quote\" button."
+msgstr ""
+"Escoge los roles de usuario que pueden ver el botón de ''Añadir al "
+"presupuesto''."
+
+#: plugin-options/general/settings-options.php:78
+msgid "Show \"Add to quote\" on:"
+msgstr "Mostrar ''Añadir al presupuesto'' en:"
+
+#: plugin-options/general/settings-options.php:79
+msgid ""
+"Choose how to manage the Exclusion List: if you choose \"All products\" then "
+"all products will show the \"Add to quote\" button. If you choose \"Product "
+"in the Exclusion List only\" then only those added to the list will display "
+"\"Add to quote\""
+msgstr ""
+"Elige como gestionar la Lista de exclusión: Si escoges ''Todos los "
+"productos'' entonces todos los productos mostrarán el botón ''Añadir al "
+"presupuesto''. Si eliges ''Solo productos en la Lista de exclusión'', "
+"entonces solo los productos añadidos a la lista mostrarán el botón ''Añadir "
+"al presupuesto''"
+
+#: plugin-options/general/settings-options.php:84
+msgid "All products (except the ones in the Exclusion List)"
+msgstr "Todos los productos (excepto los que estén en la Lista de exclusión)"
+
+#: plugin-options/general/settings-options.php:85
+msgid "Product in the Exclusion List only."
+msgstr "Solo productos en la Lista de exclusión."
+
+#: plugin-options/general/settings-options.php:91
+msgid "\"Add to quote\" in out of stock products:"
+msgstr "''Añadir al presupuesto'' en productos agotados:"
+
+#: plugin-options/general/settings-options.php:92
+msgid ""
+"Choose how to manage the \"Add to quote\" button on out of stock products."
+msgstr ""
+"Mostrar cómo gestionar el botón ''Añadir al presupuesto'' en productos "
+"agotados."
+
+#: plugin-options/general/settings-options.php:97
+msgid "Show \"Add to quote\" in all products (also out of stock)"
+msgstr ""
+"Mostrar ''Añadir al presupuesto'' en todos los productos (también en "
+"productos agotados)"
+
+#: plugin-options/general/settings-options.php:98
+msgid "Show \"Add to quote\" only on out of stock products"
+msgstr "Mostrar ''Añadir al presupuesto'' solo en productos agotados"
+
+#: plugin-options/general/settings-options.php:99
+msgid "Hide \"Add to quote\" on out of stock products"
+msgstr "Ocultar ''Añadir al presupuesto'' en productos agotados"
+
+#: plugin-options/general/settings-options.php:105
+msgid "Show \"Add to quote\" on single product pages"
+msgstr "Mostrar ''Añadir al presupuesto'' en páginas de producto"
+
+#: plugin-options/general/settings-options.php:106
+msgid "Enable to show the \"Add to quote\" button on single product pages."
+msgstr ""
+"Activa mostrar el botón ''Añadir al presupuesto'' en las páginas de producto."
+
+#: plugin-options/general/settings-options.php:114
+msgid "\"Add to quote\" position on single product page"
+msgstr "Posición de ''Añadir al presupuesto'' en la página de producto"
+
+#: plugin-options/general/settings-options.php:115
+msgid ""
+"Choose where to show the \"Add to quote\" button on single product pages."
+msgstr ""
+"Escoge dónde mostrar el botón ''Añadir al presupuesto'' en las páginas de "
+"producto."
+
+#: plugin-options/general/settings-options.php:120
+msgid "Inline with \"Add to cart\""
+msgstr "Alineado con ''Añadir al carrito''"
+
+#: plugin-options/general/settings-options.php:121
+msgid "Underneath \"Add to cart\" button"
+msgstr "Bajo el botón ''Añadir al carrito''"
+
+#: plugin-options/general/settings-options.php:131
+msgid "Hide \"Add to cart\" buttons"
+msgstr "Ocultar botones de \"Añadir al carrito\""
+
+#: plugin-options/general/settings-options.php:132
+msgid "Enable to hide the \"Add to cart\" buttons on all products."
+msgstr "Activa mostrar ''Añadir al carrito'' en  todos los productos."
+
+#: plugin-options/general/settings-options.php:141
+msgid "Hide prices"
+msgstr "Ocultar precios"
+
+#: plugin-options/general/settings-options.php:142
+msgid "Enable to hide prices on all products."
+msgstr "Activa ocultar los precios en todos los productos."
+
+#: plugin-options/general/settings-options.php:152
+msgid "Show \"Add to quote\" in other WooCommerce pages"
+msgstr "Mostrar ''Añadir al presupuesto'' en otras páginas de WooCommerce"
+
+#: plugin-options/general/settings-options.php:153
+msgid ""
+"Enable to show the \"Add to quote\" button in category pages, shop pages, "
+"etc."
+msgstr ""
+"Activa mostrar el botón ''Añadir al presupuesto'' en páginas de categoría, "
+"páginas de tienda, etc."
+
+#: plugin-options/general/settings-options.php:161
+msgid "Show \"Add to quote\" in WooCommerce Blocks"
+msgstr "Mostrar ''Añadir al presupuesto'' en Bloques de WooCommerce"
+
+#: plugin-options/general/settings-options.php:162
+msgid ""
+"Enable to show the \"Add to quote\" button in WooCommerce Gutenberg Blocks."
+msgstr ""
+"Activa mostrar el botón de ''Añadir al presupuesto'' en los Bloques de "
+"Gutenberg WooCommerce."
+
+#: plugin-options/general/settings-options.php:170
+msgid "Show \"Add to quote\" on the Checkout page"
+msgstr "Mostrar ''Añadir al presupuesto'' en la página de Proceso de pago"
+
+#: plugin-options/general/settings-options.php:171
+msgid ""
+"Enable to show the \"Add to quote\" button on the Checkout page. This option "
+"lets your users convert the cart content into a quote request. We suggest "
+"enabling this option only if users are not automatically directed to the "
+"quote page."
+msgstr ""
+"Activa mostrar el botón ''Añadir al presupuesto'' en la página de Proceso de "
+"pago. Esta opción permite a tus usuarios convertir el contenido del carrito "
+"en una solicitud de presupuesto. Sugerimos activar esta opción solo si los "
+"usuarios no son redirigidos automáticamente a la página de presupuesto."
+
+#: plugin-options/general/settings-options.php:179
+msgid "After click on \"Add to quote\" the user:"
+msgstr "Tras hacer clic en ''Añadir al presupuesto'' el usuario:"
+
+#: plugin-options/general/settings-options.php:180
+msgid ""
+"Choose what happens after the user clicks on the \"Add to quote\" button."
+msgstr ""
+"Escoge qué ocurre cuando el usuario hace clic en el botón ''Añadir al "
+"carrito''."
+
+#: plugin-options/general/settings-options.php:185
+msgid "Sees a link to access the quote request list"
+msgstr "Ve un enlace para acceder a la lista de solicitud de presupuesto"
+
+#: plugin-options/general/settings-options.php:186
+msgid "Is automatically redirected to the quote request list."
+msgstr ""
+"Es automáticamente redireccionado a la lista de solicitud de presupuesto."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:71
+msgid "Billing Vat"
+msgstr "CIF"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:130
+msgid "Quote options"
+msgstr "Opciones de Presupuesto"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:136
+#: plugin-options/metabox/ywraq-metabox.php:25
+msgid "Settings"
+msgstr "Ajustes"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:145
+msgid "Customer's request:"
+msgstr "Solicitud del cliente:"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:165
+msgid "Additional email content"
+msgstr "Contenido adicional del correo electrónico"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:174
+#: plugin-options/metabox/ywraq-metabox-order.php:182
+#: plugin-options/metabox/ywraq-metabox-order.php:190
+msgid "Customer's additional field"
+msgstr "Campo adicional del cliente"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:200
+msgid "Quote general options"
+msgstr "Opciones generales de Presupuesto"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:205
+msgid "Show custom text in email content"
+msgstr "Mostrar texto personalizado en el contenido del correo electrónico"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:207
+msgid "Enable to add custom messages to the default email template."
+msgstr ""
+"Activa añadir mensajes personalizados en la plantilla predeterminada de "
+"correo electrónico."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:213
+msgid "Custom text before product list:"
+msgstr "Texto personalizado antes de la lista de productos:"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:215
+msgid ""
+"Enter a custom message to show before the product list in the quote email."
+msgstr ""
+"Introduce un mensaje personalizado a mostrar antes de la lista de productos "
+"en el correo electrónico del presupuesto."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:225
+msgid "Custom text after product list:"
+msgstr "Texto personalizado a continuación de la lista de productos:"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:227
+msgid ""
+"Enter a custom message to show after the product list in the quote email."
+msgstr ""
+"Introduce un mensaje personalizado a mostrar a continuación de la lista de "
+"productos en el correo electrónico del presupuesto."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:237
+msgid "Upload an optional Attachment"
+msgstr "Subir un archivo adjunto opcional"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:239
+msgid "Upload a file to attach to the quote email."
+msgstr ""
+"Sube un archivo para adjuntar en el correo electrónico del presupuesto."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:246
+msgid "Set a specific expiry date for this quote"
+msgstr "Establece una caducidad específica para este presupuesto"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:250
+msgid "Enable if you want to set a specific expiry date for this quote."
+msgstr ""
+"Activa si quieres establecer una fecha de caducidad específica para este "
+"presupuesto."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:251
+msgid "This will override the \"Quote options\" settings."
+msgstr "Esto sobrescribirá los ajustes de ''Opciones de presupuesto''."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:258
+msgid "This quote will expire on"
+msgstr "Este presupuesto caducará el"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:259
+msgid "Choose an expiry date for this quote."
+msgstr "Escoge una fecha de caducidad para este presupuesto."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:270
+msgid "Message to show in \"My account > Quote detail\""
+msgstr "Mensaje a mostrar en ''Mi cuenta > Detalles del pedido''"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:272
+msgid ""
+"Enter an optional message to show in the customer's  \"My account > Quote "
+"detail\" page."
+msgstr ""
+"Introduce un mensaje opcional a mostrar en la página ''Mi cuenta > Detalles "
+"del presupuesto'' del cliente."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:278
+msgid "Quote payment options"
+msgstr "Opciones de pago del presupuesto"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:283
+msgid "Override quote payment options"
+msgstr "Sobrescribir las opciones de pago del presupuesto"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:285
+msgid ""
+"Enable to set specific quote payment options for this quote. It will "
+"override the quote payment options in the general settings."
+msgstr ""
+"Activar para establecer opciones de pago específicas para este presupuesto. "
+"Anulará las opciones de pago del presupuesto en los ajustes generales."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:291
+#: plugin-options/quote/payment-options.php:29
+msgid "Redirect the user to \"Pay for Quote\" page"
+msgstr "Redireccionar al usuario a la página ''Pagar presupuesto''"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:295
+msgid ""
+"If billing and shipping fields are filled, you can send the customer to "
+"\"Pay for Quote\" Page."
+msgstr ""
+"Si los campos de facturación y envió han sido rellenados, puedes enviar al "
+"cliente a la página ''Pagar presupuesto''."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:296
+#: plugin-options/quote/payment-options.php:33
+msgid ""
+"In this page, neither billing nor shipping information will be requested."
+msgstr ""
+"En esta página, ni la información de facturación ni de envío serán "
+"solicitadas."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:297
+msgid ""
+"If billing and shipping are empty, the user will be redirect to the default "
+"Checkout page."
+msgstr ""
+"Si Facturación y Envío están vacíos, el usuario será redirigido a la página "
+"de Proceso de pago."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:308
+msgid ""
+"Override checkout fields with the billing and shipping info of this order"
+msgstr ""
+"Sobrescribir campos del proceso de pago con la información de facturación y "
+"envío de este pedido"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:311
+msgid ""
+"Choose whether to override the billing and shipping checkout fields of this "
+"order."
+msgstr ""
+"Escoge si sobrescribir los campos del proceso de pago de Facturación y Envío "
+"de este pedido."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:314
+#: plugin-options/quote/payment-options.php:51
+msgid "Do not override billing and shipping info"
+msgstr "No sobrescribir la información de facturación y envío"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:315
+#: plugin-options/quote/payment-options.php:52
+msgid "Override billing and shipping info"
+msgstr "Sobrescribir información de facturación y envío"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:316
+#: plugin-options/quote/payment-options.php:53
+msgid "Override billing info"
+msgstr "Sobrescribir información de facturación"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:317
+#: plugin-options/quote/payment-options.php:54
+msgid "Override shipping info"
+msgstr "Sobrescribir información de envío"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:327
+#: plugin-options/quote/payment-options.php:59
+msgid "Override shipping costs"
+msgstr "Sobrescribir gastos de envío"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:329
+msgid ""
+"Enable if you want to apply the shipping costs applied in this quote and not "
+"the default shipping."
+msgstr ""
+"Activa si quieres aplicar los gastos de envío aplicados en este presupuesto "
+"y no los gastos de envío predeterminados."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:339
+#: plugin-options/quote/payment-options.php:69
+msgid "Lock the editing of checkout fields"
+msgstr "Bloquear la edición de campos del proceso de pago"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:341
+msgid "If enabled, the customer will be not able to edit the checkout fields."
+msgstr ""
+"Si está activado, el cliente no podrá editar los campos del proceso de pago."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:354
+msgid "Set an expiration date for this quote"
+msgstr "Establece una fecha de caducidad para este presupuesto"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:370
+msgid "Check quote before sending"
+msgstr "Comprobar presupuesto antes de enviarlo"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:376
+msgid "Send a test email to:"
+msgstr "Enviar correo electrónico de prueba a:"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:377
+msgid "The email has been sent."
+msgstr "El correo electrónico ha sido enviado."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:377
+msgid "Please add a valid email address."
+msgstr "Por favor, introduce una dirección de correo electrónico válida."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:377
+msgid ""
+"Send a test email to check the content of the quote before sending it to the "
+"customer."
+msgstr ""
+"Enviar un correo electrónico de prueba para comprobar el contenido del "
+"presupuesto antes de enviarlo al cliente."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:387
+msgid "Send email"
+msgstr "Enviar correo electrónico"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:403
+msgid "See a PDF preview"
+msgstr "Ver vista previa en PDF"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:404
+msgid "Click to see a PDF preview of this quote."
+msgstr "Haz clic para una vista previa en PDF de este presupuesto."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:407
+msgid "PDF preview"
+msgstr "Vista previa del PDF"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:421
+msgid "Send Quote"
+msgstr "Enviar presupuesto"
+
+#: plugin-options/metabox/ywraq-metabox.php:19
+msgid "Single Product Settings for quote requests"
+msgstr "Ajustes de producto para solicitudes de presupuesto"
+
+#: plugin-options/metabox/ywraq-metabox.php:30
+msgid "\"Add to quote\" button"
+msgstr "Botón \"Añadir al presupuesto\""
+
+#: plugin-options/metabox/ywraq-metabox.php:31
+msgid "Exclude this product from showing \"Add to quote\" button"
+msgstr "Excluir este producto de mostrar el botón \"Añadir al presupuesto\""
+
+#: plugin-options/quote/endpoint-options.php:23
+msgid "Quote options in \"My Account\""
+msgstr "Opciones de Presupuesto en ''Mi cuenta''"
+
+#: plugin-options/quote/endpoint-options.php:29
+msgid "Quotes endpoint label"
+msgstr "Etiqueta de endpoint de Presupuestos"
+
+#: plugin-options/quote/endpoint-options.php:30
+msgid ""
+"Enter the text to identify the \"Quotes\" endpoint in the user's \"My Account"
+"\" page."
+msgstr ""
+"Introduce el texto para identificar el endpoint de ''Presupuestos'' en la "
+"página ''Mi cuenta'' del usuario."
+
+#: plugin-options/quote/endpoint-options.php:38
+msgid "Additional label for the \"New quote requests\" status"
+msgstr ""
+"Etiqueta adicional para el estado de ''Nuevas solicitudes de presupuesto''"
+
+#: plugin-options/quote/endpoint-options.php:39
+msgid "Enter an optional text to show near the \"New quote request\" status."
+msgstr ""
+"Introduce un texto opcional a mostrar cerca del estado ''Nueva solicitud de "
+"presupuesto''."
+
+#: plugin-options/quote/endpoint-options.php:47
+msgid "Default text to show in all new quotes requests"
+msgstr ""
+"Texto predeterminado a mostrar en todas las solicitudes de presupuesto nuevas"
+
+#: plugin-options/quote/endpoint-options.php:48
+msgid "Enter an additional text to show in My Account, in all new quotes."
+msgstr ""
+"Introduce un texto adicional a mostrar en Mi cuenta, en todos los nuevos "
+"presupuestos."
+
+#: plugin-options/quote/endpoint-options.php:53
+msgid ""
+"Hi, and thank you for your request.\n"
+"We usually reply to all quote requests in 3 working days.\n"
+"Feel free to contact our Customer Service if you need additional info or "
+"help.\n"
+"\n"
+"Regards,\n"
+"Site name staff"
+msgstr ""
+"Hola, y gracias por tu solicitud.\n"
+"Solemos responder todas las solicitudes en un plazo de 3 días laborables.\n"
+"Siéntete libre de contacta con nuestra Atención al cliente si necesitas "
+"información o ayuda adicional.\n"
+"Saludos,\n"
+"Nombre del sitio staff"
+
+#: plugin-options/quote/endpoint-options.php:65
+msgid "Hide product prices in all new quote details"
+msgstr ""
+"Ocultar precios de producto en todos los detalles del nuevo presupuesto"
+
+#: plugin-options/quote/endpoint-options.php:66
+msgid ""
+"Enable to hide the product prices in the new quote requests in \"My Account"
+"\"."
+msgstr ""
+"Activa ocultar los precios de producto en las nuevas solicitudes de "
+"presupuesto en ''Mi cuenta''."
+
+#: plugin-options/quote/endpoint-options.php:75
+msgid "Show \"Reorder\" button on \"My Account\" page"
+msgstr "Mostrar botón ''Comprar de nuevo'' en la página ''Mi cuenta''"
+
+#: plugin-options/quote/endpoint-options.php:76
+msgid "Enable to show the button order again on \"My Account\" page"
+msgstr "Activa mostrar el botón de comprar de nuevo en la página ''Mi cuenta''"
+
+#: plugin-options/quote/endpoint-options.php:84
+msgid "\"Reorder\" label"
+msgstr "Etiqueta ''Comprar de nuevo''"
+
+#: plugin-options/quote/endpoint-options.php:85
+#: plugin-options/request/page-options.php:149
+#: plugin-options/request/page-options.php:171
+msgid "Enter the button's label."
+msgstr "Introduce la etiqueta del botón."
+
+#: plugin-options/quote/payment-options.php:23
+msgid "Quote Payment"
+msgstr "Pago del presupuesto"
+
+#: plugin-options/quote/payment-options.php:24
+msgid ""
+"These options apply to all new quote requests, but can be overridden on the "
+"quote detail page."
+msgstr ""
+"Estas opciones aplican a todas las nuevas solicitudes de presupuesto, pero "
+"pueden sobrescribirse en la página de detalles del presupuesto."
+
+#: plugin-options/quote/payment-options.php:32
+msgid ""
+"If billing and shipping fields are filled, you can send the customer to the "
+"\"Pay for Quote\" Page."
+msgstr ""
+"Si los campos de facturación y envío están rellenados, puede enviar al "
+"cliente a la página \"Pagar el presupuesto\"."
+
+#: plugin-options/quote/payment-options.php:34
+msgid ""
+"If billing and shipping are empty, the user will be redirected to the "
+"default Checkout page."
+msgstr ""
+"Si la facturación y el envío están vacíos, el usuario será redirigido a la "
+"página de pago por defecto."
+
+#: plugin-options/quote/payment-options.php:43
+msgid ""
+"Override checkout fields with the billing and shipping info of all orders"
+msgstr ""
+"Sobrescribir los campos de la página de pago con la información de "
+"facturación y envío de todos los pedidos"
+
+#: plugin-options/quote/payment-options.php:48
+msgid ""
+"Choose whether to override the billing and shipping checkout fields of all "
+"orders."
+msgstr ""
+"Seleccione si desea sobrescribir los campos de facturación y envío de todos "
+"los pedidos."
+
+#: plugin-options/quote/payment-options.php:63
+msgid ""
+"Enable if you want to apply the shipping costs applied in the quote, and not "
+"the default shipping costs."
+msgstr ""
+"Active esta opción si desea aplicar los gastos de envío aplicados en el "
+"presupuesto, y no los gastos de envío por defecto."
+
+#: plugin-options/quote/payment-options.php:73
+msgid "If enabled, the customer can not edit the checkout fields."
+msgstr ""
+"Si se activa, el cliente no puede editar los campos de la página de pago."
+
+#: plugin-options/quote/pdf-options.php:23
+msgid "Quote PDF"
+msgstr "PDF de presupuesto"
+
+#: plugin-options/quote/pdf-options.php:29
+msgid "Allow quotes to be downloaded as PDF"
+msgstr "Permitir la descarga de presupuestos en PDF"
+
+#: plugin-options/quote/pdf-options.php:30
+msgid ""
+"If enabled, users can download the quote in a PDF version from \"My Account"
+"\"."
+msgstr ""
+"Si está activado, los usuarios pueden descargar el presupuesto en versión "
+"PDF desde ''Mi cuenta''."
+
+#: plugin-options/quote/pdf-options.php:37
+msgid "PDF file name"
+msgstr "Nombre del archivo PDF"
+
+#: plugin-options/quote/pdf-options.php:38
+msgid ""
+"Enter a name to identify the PDF quote. Customers will see this name when "
+"they download or open the file. It is possible to use %quote_number% to use "
+"the number of the quote and %rand% to add a random number."
+msgstr ""
+"Introduzca un nombre para identificar el presupuesto en PDF. Los clientes "
+"verán este nombre cuando descarguen o abran el archivo. Es posible utilizar "
+"%quote_number% para utilizar el número del presupuesto y %rand% para añadir "
+"un número aleatorio."
+
+#: plugin-options/quote/pdf-options.php:45
+msgid "Enable pagination in PDF"
+msgstr "Activar paginación en PDF"
+
+#: plugin-options/quote/pdf-options.php:46
+msgid ""
+"Enable to add pagination numbers at the end of the PDF quote, if the quote "
+"has more pages."
+msgstr ""
+"Activa añadir números de paginación al final del PDF del presupuesto, si el "
+"presupuesto tiene más páginas."
+
+#: plugin-options/quote/pdf-options.php:53
+msgid "Attach a PDF version to the quote email"
+msgstr "Adjuntar una versión PDF al correo electrónico del presupuesto"
+
+#: plugin-options/quote/pdf-options.php:54
+msgid "If enabled, users can download a PDF version of the quotes."
+msgstr ""
+"Si está activado, los usuarios podrán descargar una versión PDF de sus "
+"presupuestos."
+
+#: plugin-options/quote/pdf-options.php:67
+msgid "PDF Layout"
+msgstr "Diseño del PDF"
+
+#: plugin-options/quote/pdf-options.php:73
+msgid "PDF layout based on a"
+msgstr "Diseño del PDF en base a"
+
+#: plugin-options/quote/pdf-options.php:74
+msgid "Table allows adding content to the HTML table."
+msgstr "La tabla permite añadir contenido a la tabla de HTML."
+
+#: plugin-options/quote/pdf-options.php:74
+msgid ""
+"DIV replaces the HTML table with DIVs (use this to avoid some issues with "
+"pagination)."
+msgstr ""
+"DIV reemplaza la tabla de HTML por la de DIV (usa esta opción para prevenir "
+"errores de paginación)."
+
+#: plugin-options/quote/pdf-options.php:79
+msgid "Table"
+msgstr "Tabla"
+
+#: plugin-options/quote/pdf-options.php:80
+msgid "DIV"
+msgstr "DIV"
+
+#: plugin-options/quote/pdf-options.php:87
+msgid "Logo"
+msgstr "Logotipo"
+
+#: plugin-options/quote/pdf-options.php:88
+msgid "Upload a logo to identify your shop in PDF quote"
+msgstr "Sube un logo para identificar tu tienda en el PDF del presupuesto"
+
+#: plugin-options/quote/pdf-options.php:96
+msgid "Sender Info text PDF quote"
+msgstr "Texto de Información del transportista en el PDF del presupuesto"
+
+#: plugin-options/quote/pdf-options.php:97
+msgid "Enter sender information that will be shown in the PDF quote"
+msgstr ""
+"Introduce la información del transportista que será mostrada en el PDF del "
+"presupuesto"
+
+#: plugin-options/quote/pdf-options.php:105
+msgid "Show quote author"
+msgstr "Mostrar autor del presupuesto"
+
+#: plugin-options/quote/pdf-options.php:106
+msgid "Enable to show information about the user that sent the quote"
+msgstr ""
+"Activa mostrar la información sobre el usuario que ha enviado el presupuesto"
+
+#: plugin-options/quote/pdf-options.php:114
+msgid "In product table show this info:"
+msgstr "Mostrar esta información en la tabla de producto:"
+
+#: plugin-options/quote/pdf-options.php:115
+msgid "Choose the information to show in the product list."
+msgstr "Escoge la información a mostrar en la lista de productos."
+
+#: plugin-options/quote/pdf-options.php:141
+msgid "Hide \"Total Price\" row"
+msgstr "Ocultar renglón de ''Precio total''"
+
+#: plugin-options/quote/pdf-options.php:142
+msgid "Enable to hide the \"Total Price\" row in the product list."
+msgstr ""
+"Activa ocultar el renglón de ''Precio total'' en la lista de productos."
+
+#: plugin-options/quote/pdf-options.php:150
+msgid "Show \"Accept | Reject\" links"
+msgstr "Mostrar enlaces ''Aceptar | Rechazar''"
+
+#: plugin-options/quote/pdf-options.php:151
+msgid "Enable to add the link to accept or reject the quote into the PDF."
+msgstr ""
+"Activa añadir el enlace para aceptar o rechazar el presupuesto en el PDF."
+
+#: plugin-options/quote/pdf-options.php:151
+msgid ""
+"To show both links be sure to enable also the option in \"Quote option\" tab."
+msgstr ""
+"Mostrar ambos enlaces para asegurarte activar también la opción en la "
+"pestaña ''Opción de presupuesto''."
+
+#: plugin-options/quote/pdf-options.php:159
+msgid "Optional text in PDF quote footer"
+msgstr "Texto opcional en el pie de página de PDF del presupuesto"
+
+#: plugin-options/quote/pdf-options.php:160
+msgid ""
+"Enter an additional text content to show in the footer area of the PDF Quote."
+msgstr ""
+"Introduce un contenido de texto adicional en el área de pie de página de PDF "
+"del presupuesto."
+
+#: plugin-options/quote/pdf-options.php:168
+msgid "Hide product list in the email content when a PDF quote is attached"
+msgstr ""
+"Ocultar lista de producto en el contenido del correo electrónico cuando un "
+"presupuesto en PDF es adjuntado"
+
+#: plugin-options/quote/pdf-options.php:169
+msgid ""
+"Hide product list in the content if the PDF version is attached to the email."
+msgstr ""
+"Ocultar lista de producto en el contenido si la versión PDF ha sido "
+"adjuntada al correo electrónico."
+
+#: plugin-options/quote/settings-options.php:42
+msgid "Set an expiry time for quotes"
+msgstr "Establece una caducidad para los presupuestos"
+
+#: plugin-options/quote/settings-options.php:43
+msgid "Enable if you want set an expiry time for all quotes sent."
+msgstr ""
+"Activa si quiere establecer una caducidad para todos los presupuestos "
+"enviados."
+
+#: plugin-options/quote/settings-options.php:51
+msgid "All quote will expire after"
+msgstr "Todos los presupuestos caducarán tras"
+
+#: plugin-options/quote/settings-options.php:52
+msgid "Choose after how many days quotes will expire."
+msgstr "Escoge en cuántos días caducarán los presupuestos."
+
+#: plugin-options/quote/settings-options.php:66
+msgid "days"
+msgstr "días"
+
+#: plugin-options/quote/settings-options.php:78
+msgid "Strikethrough on original prices on discounted quote"
+msgstr "Precios originales tachados en presupuestos descontados"
+
+#: plugin-options/quote/settings-options.php:79
+msgid ""
+"Enable to show the original price with a strikethrough if a discounted price "
+"is shown on all quotes."
+msgstr ""
+"Activa si mostrar el precio original tachado si se muestra un precio "
+"descontado en todos los preupuestos."
+
+#: plugin-options/quote/settings-options.php:87
+msgid "Add default shipping fee to quote"
+msgstr "Añadir gastos de envío predeterminados al presupuesto"
+
+#: plugin-options/quote/settings-options.php:88
+msgid "Enable to add default shipping cost to the quote."
+msgstr "Activa añadir los gastos de envío predeterminados al presupuesto."
+
+#: plugin-options/quote/settings-options.php:96
+msgid "Enable the option to add multiple shipping costs"
+msgstr "Activar la opción para añadir múltiples costes de envío"
+
+#: plugin-options/quote/settings-options.php:97
+msgid ""
+"If enabled, it will be possible to manually add more shipping costs by the "
+"admin which will show as a total at checkout."
+msgstr ""
+"Si está activado, será posible añadir manualmente más gastos de envío por el "
+"administrador que será mostrado como un total en el proceso de pago."
+
+#: plugin-options/quote/settings-options.php:105
+msgid "Generate and send quotes automatically"
+msgstr "Generar y enviar presupuestos automáticamente"
+
+#: plugin-options/quote/settings-options.php:106
+msgid ""
+"Enable to send an automatic quote with product prices. This option is useful "
+"if you hide prices in your shop and want to send a quote with all prices "
+"only to users that sends a quote request."
+msgstr ""
+"Activa mostrar un presupuesto automático con precios de producto. Esta "
+"opción es útil si ocultas los precios en tu tienda y quieres enviar un "
+"presupuesto con todos los precios a los usuarios que han enviado la "
+"solicitud de presupuesto."
+
+#: plugin-options/quote/settings-options.php:115
+msgid "Send automatically the quote after"
+msgstr "Enviar automáticamente el presupuesto tras"
+
+#: plugin-options/quote/settings-options.php:116
+msgid "Choose when to send the quote automatically."
+msgstr "Escoge cuando enviar el presupuesto automáticamente."
+
+#: plugin-options/quote/settings-options.php:130
+msgid "Minutes"
+msgstr "Minutos"
+
+#: plugin-options/quote/settings-options.php:131
+msgid "Hours"
+msgstr "Horas"
+
+#: plugin-options/quote/settings-options.php:132
+msgid "Days"
+msgstr "Días"
+
+#: plugin-options/quote/settings-options.php:145
+msgid "Show \"Accept\" button on quote"
+msgstr "Mostrar botón ''Aceptar'' en el presupuesto"
+
+#: plugin-options/quote/settings-options.php:146
+msgid ""
+"Enable to show the \"Accept\" button in the email received by the user and "
+"in \"My Account\" page."
+msgstr ""
+"Activa mostrar el botón ''Aceptar'' en el correo electrónico recibido por el "
+"usuario y en la página ''Mi cuenta''."
+
+#: plugin-options/quote/settings-options.php:154
+msgid "\"Accept\" label"
+msgstr "Etiqueta ''Aceptar''"
+
+#: plugin-options/quote/settings-options.php:155
+#: plugin-options/quote/settings-options.php:191
+#: plugin-options/request/page-options.php:114
+#: plugin-options/request/page-options.php:211
+msgid "Enter the button's label"
+msgstr "Introduce la etiqueta del botón"
+
+#: plugin-options/quote/settings-options.php:167
+msgid "Redirect after accepting quote:"
+msgstr "Redireccionar tras aceptar el presupuesto:"
+
+#: plugin-options/quote/settings-options.php:168
+msgid ""
+"Once a user clicked the \"Accept\" link, choose to which page the user will "
+"be redirected."
+msgstr ""
+"Cuando el usuario hace clic en el enlace ''Aceptar'', elige a qué página "
+"será redirigido."
+
+#: plugin-options/quote/settings-options.php:182
+msgid "Show \"Reject\" button on quote"
+msgstr "Mostrar botón ''Rechazar'' en el presupuesto"
+
+#: plugin-options/quote/settings-options.php:183
+msgid ""
+"Enable to show the \"Reject\" button in the email received by the user and "
+"in \"My Account\" page."
+msgstr ""
+"Activa mostrar el botón ''Rechazar'' en el correo electrónico recibido por "
+"el usuario y en la página ''Mi cuenta''."
+
+#: plugin-options/quote/settings-options.php:190
+msgid "\"Reject\" label"
+msgstr "Etiqueta de ''Rechazar''"
+
+#: plugin-options/quote/settings-options.php:202
+msgid "Block cart content after accepting a quote"
+msgstr "Bloquear el contenido del carrito después de aceptar un presupuesto"
+
+#: plugin-options/quote/settings-options.php:203
+msgid ""
+"If enabled, the user that accept a quote can't add additional products to "
+"the cart or change items quantity."
+msgstr ""
+"Si se activa, el usuario que acepta un presupuesto no puede añadir productos "
+"adicionales al carrito ni cambiar la cantidad de artículos."
+
+#: plugin-options/quote/settings-options.php:228
+msgid "Accepted quote payment gateways"
+msgstr "Pasarelas de pago aceptadas para los presupuestos"
+
+#: plugin-options/request/form-options.php:22
+msgid "Request quote form"
+msgstr "Formulario de Solicitar presupuesto"
+
+#: plugin-options/request/form-options.php:28
+msgid "Choose the form to show in \"Request quote\" page"
+msgstr "Escoge el formulario a mostrar en la página ''Solicitar presupuesto''"
+
+#: plugin-options/request/form-options.php:29
+msgid ""
+"Choose the form to show to request quote details. You can also add Contact "
+"Form 7, Gravity Form, Ninja forms or WPForms, which must be installed and "
+"activated."
+msgstr ""
+"Seleccione el formulario a mostrar para solicitar detalles del presupuesto. "
+"También puedes añadir Contact Form 7, Gravity Form, Ninja forms o WPForms, "
+"que deben ser instalados y activados."
+
+#: plugin-options/request/form-options.php:79
+msgid "User registration"
+msgstr "Registro de usuario"
+
+#: plugin-options/request/form-options.php:80
+msgid "Choose whether to register a user or make this option."
+msgstr "Escoge si registrar un usuario o utilizar esta opción."
+
+#: plugin-options/request/form-options.php:85
+msgid "Don't show a registration option in this form"
+msgstr "No mostrar opción de registro en este formulario"
+
+#: plugin-options/request/form-options.php:86
+msgid "Show an optional checkbox to allow registration"
+msgstr "Mostrar una casilla de verificación opcional para permitir el registro"
+
+#: plugin-options/request/form-options.php:87
+msgid "Force user registration"
+msgstr "Forzar registro de usuario"
+
+#: plugin-options/request/form-options.php:98
+msgid "Add a reCAPTCHA to the default form"
+msgstr "Añade un reCAPTCHA al formulario predeterminado"
+
+#: plugin-options/request/form-options.php:115
+msgid "Site key"
+msgstr "Clave del sitio"
+
+#: plugin-options/request/form-options.php:116
+msgid "Enter the reCAPTCHA site key"
+msgstr "Introduce la clave del sitio reCAPTCHA"
+
+#: plugin-options/request/form-options.php:128
+msgid "Secret key"
+msgstr "Clave secreta"
+
+#: plugin-options/request/form-options.php:129
+msgid "Enter reCAPTCHA secret key"
+msgstr "Introducir clave secreta de reCAPTCHA"
+
+#: plugin-options/request/form-options.php:142
+msgid "Autocomplete Form"
+msgstr "Auto-completar formulario"
+
+#: plugin-options/request/form-options.php:143
+msgid ""
+"If enabled, the fields connected to WooCommerce will be filled automatically."
+msgstr ""
+"Si está activado, los campos conectados a WooCommerce serán rellenados "
+"automáticamente."
+
+#: plugin-options/request/form-options.php:156
+msgid "Date picker format"
+msgstr "Formato de selector de fecha"
+
+#: plugin-options/request/form-options.php:157
+msgid "Choose the format for the date picker in the default form."
+msgstr ""
+"Escoge el formato de selector de fecha en el formulario predeterminado."
+
+#: plugin-options/request/form-options.php:170
+msgid "Time picker format"
+msgstr "Formato de selector de fecha"
+
+#: plugin-options/request/form-options.php:171
+msgid "Choose the format for the time picker in default form."
+msgstr ""
+"Escoge el formato para el selector de tiempo en el formulario predeterminado."
+
+#: plugin-options/request/page-options.php:22
+msgid "\"Request quote\" page options"
+msgstr "Opciones de página ''Solicitar presupuesto''"
+
+#: plugin-options/request/page-options.php:27
+msgid "\"Request a quote\" page"
+msgstr "Página ''Solicitar presupuesto''"
+
+#: plugin-options/request/page-options.php:30
+msgid ""
+"Choose from this list the page on which users will see the list of products "
+"added to the quote and send the request."
+msgstr ""
+"Escoge desde esta lista la página en la que los usuarios verán la lista de "
+"productos añadidos al presupuesto y enviar la solicitud."
+
+#: plugin-options/request/page-options.php:31
+msgid ""
+"Please note: if you choose a page different from the default one (request "
+"quote) you need to insert"
+msgstr ""
+"Por favor, ten en cuenta: si escoges una página diferente a la "
+"predeterminada (Solicitar presupuesto) debes insertar"
+
+#: plugin-options/request/page-options.php:32
+msgid "in the page the following shortcode: [yith_ywraq_request_quote] "
+msgstr "en la página el siguiente shortcode: [yith_ywraq_request_quote] "
+
+#: plugin-options/request/page-options.php:50
+msgid "Create a page"
+msgstr "Crear página"
+
+#: plugin-options/request/page-options.php:55
+msgid "Page Layout"
+msgstr "Diseño de página"
+
+#: plugin-options/request/page-options.php:56
+msgid "Choose the layout for \"Request a quote\" page."
+msgstr "Elegir el diseño para página ''Solicitar presupuesto''."
+
+#: plugin-options/request/page-options.php:61
+msgid "Product list on left side, form on right side"
+msgstr ""
+"Lista de productos en la parte izquierda, formulario en la parte derecha"
+
+#: plugin-options/request/page-options.php:62
+msgid "Product list above, form below"
+msgstr "Lista de productos en parte superior, formulario a continuación"
+
+#: plugin-options/request/page-options.php:68
+msgid "Show form even with empty list"
+msgstr "Mostrar el formulario incluso con la lista vacía"
+
+#: plugin-options/request/page-options.php:69
+msgid ""
+"Enable to show the form in request quote page also with an empty list of "
+"products."
+msgstr ""
+"Activar la visualización del formulario en la página de solicitud de "
+"presupuesto también con una lista de productos vacía."
+
+#: plugin-options/request/page-options.php:77
+msgid "Title before form"
+msgstr "Título antes del formulario"
+
+#: plugin-options/request/page-options.php:78
+msgid "Enter an optional title to show above the form"
+msgstr "Introduzca un título opcional que se mostrará encima del formulario"
+
+#: plugin-options/request/page-options.php:87
+msgid "In product table, show:"
+msgstr "En la tabla del producto mostrar:"
+
+#: plugin-options/request/page-options.php:88
+msgid "Choose which info to show in the product table."
+msgstr "Escoge qué información mostrar en la tabla del producto."
+
+#: plugin-options/request/page-options.php:93
+msgid "Products images"
+msgstr "Imágenes de productos"
+
+#: plugin-options/request/page-options.php:94
+msgid "Products prices"
+msgstr "Precios de productos"
+
+#: plugin-options/request/page-options.php:95
+msgid "Products SKU"
+msgstr "SKU de productos"
+
+#: plugin-options/request/page-options.php:96
+#: templates/emails/quote-table.php:52
+#: templates/emails/request-quote-table.php:60
+#: templates/pdf/quote-table-div.php:66 templates/pdf/quote-table.php:70
+#: templates/request-quote-table.php:89 templates/request-quote-table.php:188
+#: templates/request-quote-table.php:363
+msgid "Quantity"
+msgstr "Cantidad"
+
+#: plugin-options/request/page-options.php:97
+msgid "Total amount of single products"
+msgstr "Cantidad total de productos individuales"
+
+#: plugin-options/request/page-options.php:98
+msgid "Total amount of all products"
+msgstr "Cantidad total de todos los productos"
+
+#: plugin-options/request/page-options.php:104
+msgid "Show \"Return to Shop\" button"
+msgstr "Mostrar el botón \"Volver a la tienda\""
+
+#: plugin-options/request/page-options.php:105
+msgid "Enable to show the \"Return to shop\" button."
+msgstr "Activa mostrar el botón ''Volver a la tienda''"
+
+#: plugin-options/request/page-options.php:113
+msgid "\"Return to Shop\" label"
+msgstr "Etiqueta de ''Volver a la tienda''"
+
+#: plugin-options/request/page-options.php:122
+#: plugin-options/request/page-options.php:219
+msgid "Return to Shop"
+msgstr "Volver a la tienda"
+
+#: plugin-options/request/page-options.php:126
+#: plugin-options/request/page-options.php:223
+msgid "\"Return to Shop\" URL"
+msgstr "URL de \"Volver a la tienda\""
+
+#: plugin-options/request/page-options.php:127
+#: plugin-options/request/page-options.php:224
+msgid "Enter the URL to assign to the button."
+msgstr "Introduce la URL a asignar al botón."
+
+#: plugin-options/request/page-options.php:139
+msgid "Show \"Update List\" button"
+msgstr "Mostrar el botón ‘’Actualizar lista’’"
+
+#: plugin-options/request/page-options.php:140
+msgid "Enable to show the \"Update list\" button."
+msgstr "Activa mostrar el botón ''Actualizar lista''."
+
+#: plugin-options/request/page-options.php:148
+msgid "\"Update List\" label"
+msgstr "Etiqueta de ''Actualizar lista''"
+
+#: plugin-options/request/page-options.php:157
+msgid "Update List"
+msgstr "Actualizar lista"
+
+#: plugin-options/request/page-options.php:161
+msgid "Show \"Clear list\" button"
+msgstr "Mostrar botón ''Vaciar lista''"
+
+#: plugin-options/request/page-options.php:162
+msgid "Enable to show the \"Clear list\" button."
+msgstr "Activa mostrar el botón ''Vaciar lista''."
+
+#: plugin-options/request/page-options.php:170
+msgid "\"Clear List\" label"
+msgstr "Etiqueta de ''Vaciar lista''"
+
+#: plugin-options/request/page-options.php:183
+msgid "After request sending, show:"
+msgstr "Tras enviar el presupuesto, mostrar:"
+
+#: plugin-options/request/page-options.php:184
+msgid "Choose what to show after a quote request has been sent."
+msgstr "Escoge qué mostrar tras enviar la solicitud de presupuesto."
+
+#: plugin-options/request/page-options.php:189
+msgid "A simple text message"
+msgstr "Un simple mensaje de texto"
+
+#: plugin-options/request/page-options.php:190
+msgid "A detail page of quote request"
+msgstr "Una página con detalles de la solicitud de presupuesto"
+
+#: plugin-options/request/page-options.php:191
+msgid "A specific \"Thank you\" page"
+msgstr "Una página específica de ''Agradecimiento''"
+
+#: plugin-options/request/page-options.php:197
+msgid "Text to show after request sending"
+msgstr "Texto a mostrar tras enviar la solicitud"
+
+#: plugin-options/request/page-options.php:198
+msgid ""
+"Choose what message to show to the user after the request is sent. It is "
+"possible to use %quote_number% to show the link to the quote details."
+msgstr ""
+"Escoge qué mensaje mostrar al usuario tras enviar la solicitud. Es posible "
+"usar %quote_number% para mostrar el enlace en los detalles del presupuesto."
+
+#: plugin-options/request/page-options.php:202
+msgid ""
+"Your request has been sent successfully. You can see details at: "
+"%quote_number%"
+msgstr ""
+"Tu solicitud ha sido enviada con éxito. Puedes ver los detalles en: "
+"%quote_number%"
+
+#: plugin-options/request/page-options.php:210
+msgid "“Return to shop” label after request sending"
+msgstr "Etiqueta de ''Volver a la tienda'' tras enviar la solicitud"
+
+#: plugin-options/request/page-options.php:236
+msgid "Choose the \"Thank you\" page"
+msgstr "Escoge la página de ''Agradecimiento''"
+
+#: plugin-options/request/page-options.php:237
+msgid "Choose the page to show to the user after the request is sent."
+msgstr "Escoge la página a mostrar al usuario tras enviar la solicitud."
+
+#. translators: number of quote.
+#: templates/emails/change-status.php:41
+msgid "The Proposal #%s has been accepted"
+msgstr "La propuesta #%s ha sido aceptada"
+
+#. translators: number of quote.
+#: templates/emails/change-status.php:48
+msgid "The Proposal #%s has been rejected."
+msgstr "La propuesta #%s ha sido rechazada."
+
+#: templates/emails/change-status.php:54
+#: templates/emails/request-quote-customer.php:58
+#: templates/emails/request-quote.php:52
+msgid "You can see details here:"
+msgstr "Puedes ver los detalles aquí:"
+
+#. translators: number of quote .
+#: templates/emails/plain/change-status.php:25
+msgid "The Proposal #%d has been accepted"
+msgstr "La propuesta #%d ha sido aceptada"
+
+#. translators: number of quote and reason .
+#: templates/emails/plain/change-status.php:28
+msgid "The Proposal #%1$d has been rejected. %2$s"
+msgstr "La propuesta #%1$d ha sido rechazada. %2$s"
+
+#. translators: email title and quote number.
+#. translators: Email title and number of quote.
+#: templates/emails/plain/quote-reminder.php:19
+#: templates/emails/plain/quote.php:19
+msgid "%1$s n. %2$d"
+msgstr "%1$s n. %2$d"
+
+#. translators: date of quote.
+#. translators: Request a quote date.
+#: templates/emails/plain/quote-reminder.php:23
+#: templates/emails/plain/quote.php:23
+msgid "Request date: %s"
+msgstr "Fecha de solicitud: %s"
+
+#. translators: expiration date of quote.
+#. translators: Expiration date.
+#: templates/emails/plain/quote-reminder.php:27
+#: templates/emails/plain/quote.php:27
+msgid "Expiration date: %s"
+msgstr "Fecha de caducidad: %s"
+
+#: templates/emails/plain/quote-reminder.php:90
+#: templates/emails/plain/quote.php:90
+#: templates/emails/plain/request-quote.php:38
+#: templates/emails/quote-reminder.php:109 templates/emails/quote.php:106
+#: templates/emails/request-quote.php:60 templates/myaccount/view-quote.php:367
+#: templates/quote-preview.php:244
+msgid "Customer's details"
+msgstr "Detalles de cliente"
+
+#: templates/emails/plain/quote-reminder.php:92
+#: templates/emails/plain/quote.php:92
+#: templates/emails/plain/request-quote-customer.php:40
+#: templates/emails/plain/request-quote.php:40
+#: templates/emails/quote-reminder.php:112 templates/emails/quote.php:109
+#: templates/myaccount/view-quote.php:404 templates/quote-preview.php:270
+msgid "Name:"
+msgstr "Nombre:"
+
+#: templates/emails/plain/quote-reminder.php:96
+#: templates/emails/plain/quote.php:96 templates/myaccount/view-quote.php:407
+#: templates/quote-preview.php:273
+msgid "Company:"
+msgstr "Empresa:"
+
+#: templates/emails/plain/quote-reminder.php:100
+#: templates/emails/plain/quote.php:100 templates/myaccount/view-quote.php:413
+#: templates/quote-preview.php:278
+msgid "Address:"
+msgstr "Dirección:"
+
+#: templates/emails/plain/quote-reminder.php:104
+#: templates/emails/plain/quote.php:104 templates/myaccount/view-quote.php:417
+#: templates/quote-preview.php:282
+msgid "City:"
+msgstr "Ciudad:"
+
+#: templates/emails/plain/quote-reminder.php:108
+#: templates/emails/plain/quote.php:108 templates/myaccount/view-quote.php:421
+#: templates/quote-preview.php:286
+msgid "Postcode:"
+msgstr "Código postal:"
+
+#: templates/emails/plain/quote-reminder.php:118
+#: templates/emails/plain/quote.php:118
+msgid "State:"
+msgstr "Estado:"
+
+#: templates/emails/plain/quote-reminder.php:125
+#: templates/emails/plain/quote.php:125 templates/myaccount/view-quote.php:433
+#: templates/quote-preview.php:298
+msgid "Country:"
+msgstr "País:"
+
+#: templates/emails/plain/quote-reminder.php:129
+#: templates/emails/plain/quote.php:129
+#: templates/emails/plain/request-quote-customer.php:42
+#: templates/emails/plain/request-quote.php:42
+#: templates/emails/quote-reminder.php:118 templates/emails/quote.php:115
+#: templates/myaccount/view-quote.php:437 templates/quote-preview.php:302
+msgid "Email:"
+msgstr "Correo electrónico:"
+
+#: templates/emails/plain/quote-reminder.php:133
+#: templates/emails/plain/quote.php:133 templates/emails/quote-reminder.php:130
+#: templates/emails/quote.php:127
+msgid "Billing Phone:"
+msgstr "Teléfono de facturación:"
+
+#: templates/emails/plain/quote-reminder.php:138
+#: templates/emails/plain/quote.php:138 templates/emails/quote-reminder.php:124
+#: templates/emails/quote.php:121
+msgid "Billing VAT:"
+msgstr "CIF de facturación:"
+
+#: templates/emails/plain/request-quote-customer.php:33
+#: templates/emails/request-quote-customer.php:65
+msgid "Your message"
+msgstr "Tu mensaje"
+
+#: templates/emails/plain/request-quote-customer.php:38
+#: templates/emails/request-quote-customer.php:68
+msgid "Your details"
+msgstr "Tus detalles"
+
+#: templates/emails/plain/request-quote-customer.php:91
+#: templates/emails/plain/request-quote.php:91
+msgid "No"
+msgstr "No"
+
+#: templates/emails/plain/request-quote-customer.php:105
+#: templates/emails/plain/request-quote.php:110
+#: templates/emails/request-quote.php:178
+msgid "Customer's additional fields"
+msgstr "Campos adicionales de cliente"
+
+#: templates/emails/plain/request-quote.php:33
+#: templates/emails/request-quote.php:57
+msgid "Customer's message"
+msgstr "Mensaje del cliente"
+
+#: templates/emails/quote-reminder.php:46
+msgid "in"
+msgstr "en"
+
+#: templates/emails/quote-reminder.php:52 templates/emails/quote.php:49
+msgid "Request date"
+msgstr "Fecha de solicitud"
+
+#: templates/emails/quote-reminder.php:56 templates/emails/quote.php:53
+#: templates/pdf/quote-header.php:147
+msgid "Expiration date"
+msgstr "Fecha de caducidad"
+
+#: templates/emails/quote-table.php:47
+#: templates/emails/request-quote-table.php:57
+msgid "Preview"
+msgstr "Vista previa"
+
+#: templates/emails/quote-table.php:54
+#: templates/emails/request-quote-table.php:62
+#: templates/pdf/quote-table-div.php:69 templates/pdf/quote-table.php:76
+#: templates/request-quote-table.php:92 templates/request-quote-table.php:194
+msgid "Subtotal"
+msgstr "Subtotal"
+
+#: templates/emails/request-quote-customer.php:167
+msgid "Your additional fields"
+msgstr "Tus campos adicionales"
+
+#: templates/emails/request-quote-table.php:203
+#: templates/request-quote-table.php:422
+msgid "Total:"
+msgstr "Total:"
+
+#: templates/emails/request-quote-table.php:210
+#: templates/request-quote-table.php:429
+msgid "includes"
+msgstr "incluye"
+
+#: templates/myaccount/my-quotes.php:49
+msgid "My Quotes"
+msgstr "Mis presupuestos"
+
+#: templates/myaccount/my-quotes.php:58
+msgid "Quote number"
+msgstr "Número de presupuesto"
+
+#: templates/myaccount/my-quotes.php:93
+msgid "Order Number"
+msgstr "Número de pedido"
+
+#: templates/myaccount/my-quotes.php:109
+msgid "Pay Now"
+msgstr "Pagar ahora"
+
+#: templates/myaccount/my-quotes.php:128
+msgid "No quote request available."
+msgstr "No hay ninguna solicitud de presupuesto disponible."
+
+#: templates/myaccount/view-quote.php:91 templates/quote-preview.php:42
+msgid "This Quote was deleted by administrator."
+msgstr "Este presupuesto ha sido eliminado por el administrador."
+
+#: templates/myaccount/view-quote.php:114
+msgid "< Back to quote list"
+msgstr "< Volver a la lista de presupuesto"
+
+#. translators: Number of quote.
+#. translators: number of quote.
+#: templates/myaccount/view-quote.php:120 templates/quote-preview.php:81
+msgid "Quote #%d details"
+msgstr " Detalles del presupuesto #%d"
+
+#: templates/myaccount/view-quote.php:128 templates/quote-preview.php:91
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/myaccount/view-quote.php:133 templates/quote-preview.php:96
+msgid "Request date:"
+msgstr "Fecha de solicitud:"
+
+#: templates/myaccount/view-quote.php:136 templates/quote-preview.php:99
+msgid "Status:"
+msgstr "Estado:"
+
+#: templates/myaccount/view-quote.php:141 templates/quote-preview.php:104
+msgid "Quote expires on:"
+msgstr "El presupuesto caduca el:"
+
+#: templates/myaccount/view-quote.php:148
+msgid "Checkout"
+msgstr "Proceso de pago"
+
+#: templates/myaccount/view-quote.php:197
+msgid "Customer reason:"
+msgstr "Motivo del cliente:"
+
+#: templates/myaccount/view-quote.php:208 templates/quote-preview.php:112
+msgid "Product in your request"
+msgid_plural "Products in your request"
+msgstr[0] "Producto en tu solicitud"
+msgstr[1] "Productos en tu solicitud"
+
+#: templates/myaccount/view-quote.php:210 templates/quote-preview.php:114
+msgid "Quote Total"
+msgstr "Total del presupuesto"
+
+#: templates/myaccount/view-quote.php:338
+msgid "Reject Quote."
+msgstr "Rechazar presupuesto."
+
+#: templates/myaccount/view-quote.php:347
+#: templates/request-quote-message.php:45
+msgid "Please feel free to enter here your reason or provide us your feedback:"
+msgstr ""
+"Por favor, siéntete libre de introducir aquí el motivo o proporciona tu "
+"opinión:"
+
+#: templates/myaccount/view-quote.php:357
+#: templates/request-quote-message.php:48
+msgid "Reject the quote"
+msgstr "Rechazar el presupuesto"
+
+#: templates/myaccount/view-quote.php:428 templates/quote-preview.php:293
+msgid "State/Province:"
+msgstr "Estado/Provincia:"
+
+#: templates/myaccount/view-quote.php:442 templates/quote-preview.php:306
+msgid "Telephone:"
+msgstr "Teléfono:"
+
+#: templates/myaccount/view-quote.php:446 templates/quote-preview.php:310
+msgid "VAT:"
+msgstr "CIF:"
+
+#: templates/myaccount/view-quote.php:476 templates/quote-preview.php:339
+msgid "Message:"
+msgstr "Mensaje:"
+
+#: templates/myaccount/view-quote.php:485 templates/quote-preview.php:348
+msgid "Admin reply:"
+msgstr "Respuesta del administrador:"
+
+#: templates/pdf/quote-footer.php:33
+msgid "Page"
+msgstr "Página"
+
+#: templates/pdf/quote-header.php:79
+msgid "From"
+msgstr "De"
+
+#: templates/pdf/quote-header.php:110
+msgid "Customer"
+msgstr "Cliente"
+
+#: templates/pdf/quote-header.php:137
+msgid "Date created"
+msgstr "Fecha de creación"
+
+#: templates/pdf/quote-table-div.php:63 templates/pdf/quote-table.php:64
+msgid "Unit Price"
+msgstr "Precio por unidad"
+
+#: templates/quote-cross-sells.php:17
+msgid "You may be interested in&hellip;"
+msgstr "Puede que también te interese&hellip;"
+
+#: templates/request-quote-default-form.php:58
+msgid "Create an account?"
+msgstr "¿Crear una cuenta?"
+
+#: templates/request-quote-default-form.php:86
+msgid "Send Your Request"
+msgstr "Enviar tu solicitud"
+
+#. translators: quote number.
+#: templates/request-quote-message.php:34
+msgid "You are about to reject the quote #%d"
+msgstr "Estás rechazando el presupuesto #%d"
+
+#: templates/request-quote-table.php:86 templates/request-quote-table.php:180
+#: templates/request-quote-table.php:354 templates/request-quote-table.php:391
+msgid "Price"
+msgstr "Precio"
+
+#: templates/request-quote-table.php:255
+#: templates/widgets/mini-quote-list.php:93 templates/widgets/quote-list.php:67
+msgid "Remove this item"
+msgstr "Eliminar este artículo"
+
+#: templates/request-quote.php:34
+msgid "You do not have access to this page"
+msgstr "No tienes acceso a esta página"
+
+#: templates/widgets/mini-quote-list.php:77 templates/widgets/quote-list.php:50
+msgid "No products in the list"
+msgstr "No hay productos en la lista"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:51
+msgid "+ Add exclusion"
+msgstr "+ Añadir excepción"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:81
+msgid "Remove item"
+msgstr "Quitar el artículo"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:83
+msgid "This item will be removed from the list."
+msgstr "Este artículo será eliminado de la lista."
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:85
+#: views/panel/types/default-form.php:341
+#: views/panel/types/default-form.php:348
+msgid "Do you wish to continue?"
+msgstr "¿Deseas continuar?"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:93
+msgid "Exclusion type"
+msgstr "Tipo de excepción"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:106
+msgid "Choose if you want to add a product, a category or a tag."
+msgstr "Seleccione si desea añadir un producto, una categoría o una etiqueta."
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:111
+msgid "Choose products to add"
+msgstr "Seleccione los productos que desea añadir"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:120
+msgid "Search product..."
+msgstr "Buscar producto…"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:128
+msgid "Choose the products to add to the exclusion list"
+msgstr "Seleccione los productos que desea añadir a la lista de excepciones"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:133
+msgid "Choose categories to add"
+msgstr "Seleccione las categorías a añadir"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:142
+msgid "Search category..."
+msgstr "Buscar categorías…"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:150
+msgid "Choose the categories to add to the exclusion list"
+msgstr "Seleccione las categorías que desea añadir a la lista de excepciones"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:155
+msgid "Choose tags to add"
+msgstr "Seleccione las etiquetas que desea añadir"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:164
+msgid "Search tag..."
+msgstr "Buscar etiqueta…"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:172
+msgid "Choose the tags to add to the exclusion list"
+msgstr "Seleccione las etiquetas que desea añadir a la lista de excepciones"
+
+#: views/panel/custom-tabs/ywraq-request-list-table.php:30
+msgid "Quote requests"
+msgstr "Solicitudes de presupuesto"
+
+#: views/panel/custom-tabs/ywraq-request-list-table.php:44
+msgid "+ Add quote"
+msgstr "+ Añadir presupuesto"
+
+#: views/panel/custom-tabs/ywraq-request-list-table.php:49
+msgid "Export CSV"
+msgstr "Exportar a CSV"
+
+#: views/panel/types/default-form.php:220
+msgid "Restore Default"
+msgstr "Restablecer predeterminado"
+
+#: views/panel/types/default-form.php:337
+msgid "Remove field"
+msgstr "Eliminar campo"
+
+#: views/panel/types/default-form.php:339
+msgid "This field will be removed from the form."
+msgstr "Este campo será eliminado del formulario."
+
+#: views/panel/types/default-form.php:344
+msgid "Restore default"
+msgstr "Restablecer valores predeterminados"
+
+#: views/panel/types/default-form.php:346
+msgid ""
+"All fields will be removed from the form and will be replaced with the "
+"default form fields."
+msgstr ""
+"Todos los campos serán eliminados del formulario y serán reemplazados con "
+"los campos del formulario predeterminado."
+
+#: views/panel/types/default-form.php:425
+msgid "This field is already defined"
+msgstr "Este campo ya ha sido definido"
+
+#: views/panel/types/default-form.php:428
+msgid "This field is required"
+msgstr "Este campo es obligatorio"
+
+#. Description of the plugin/theme
+msgid ""
+"The <code><strong>YITH WooCommerce Request A Quote</strong></code> plugin "
+"lets your customers ask for an estimate of a list of products they are "
+"interested into. It allows hiding price and/or add to cart button so that "
+"your customers can request a quote on every product page. <a href=\"https://"
+"yithemes.com/\" target=\"_blank\">Get more plugins for your e-commerce shop "
+"on <strong>YITH</strong></a>."
+msgstr ""
+"<code><strong>YITH WooCommerce Request A Quote</strong></code> permite a tus "
+"clientes solicitar un presupuesto de una lista de productos en la que estén "
+"interesados. Permite ocultar el precio y/o el botón añadir al carrito y tus "
+"clientes podrán solicitar un presupuesto en cada página de producto. <a href="
+"\"https://yithemes.com/\" target=\"_blank\">Obtén más plugins para tu "
+"comercio electrónico en <strong>YITH</strong></a>."
+
+#. translators: 1: first name 2: last name
+#: includes/admin/class.ywraq-request-list-table.php:107
+msgctxt "full name"
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#. translators: %s: human-readable time difference
+#: includes/admin/class.ywraq-request-list-table.php:367
+msgctxt "%s = human-readable time difference"
+msgid "%s ago"
+msgstr "Hace %s"
+
+#: includes/class.yith-request-quote-admin.php:300
+msgctxt "page_slug"
+msgid "request-quote"
+msgstr "request-quote"
+
+#: includes/class.yith-request-quote-assets.php:113
+#: includes/forms/default/yit-plugin-default-form.php:106
+msgctxt "Label button of a dialog popup"
+msgid "Continue"
+msgstr "Continuar"
+
+#: includes/class.yith-request-quote-assets.php:114
+#: includes/forms/default/yit-plugin-default-form.php:107
+msgctxt "Label button of a dialog popup"
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: includes/class.yith-request-quote-privacy-dpa.php:30
+msgctxt "Privacy Policy Content"
+msgid "YITH Woocommerce Request A Quote Premium"
+msgstr "YITH WooCommerce Request a Quote Premium"
+
+#: includes/compatibility/yith-woocommerce-advanced-product-options.php:627
+msgctxt "notice on admin order item meta"
+msgid "* Sold invidually"
+msgstr "* Vendido individualmente"
+
+#: includes/compatibility/yith-woocommerce-composite-products.php:553
+msgctxt "cart price advice"
+msgid "Base Price:"
+msgstr "Precio base:"
+
+#: includes/compatibility/yith-woocommerce-composite-products.php:553
+msgctxt "cart price advice"
+msgid "Total Price:"
+msgstr "Precio total:"
+
+#. translators: 1. deposit value 2. total amount.
+#: includes/compatibility/yith-woocommerce-deposits-and-down-payments.php:99
+msgctxt "1. deposit value 2. total amount."
+msgid "%1$s (of %2$s)"
+msgstr "%1$s (de %2$s)"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:338
+#: includes/forms/default/yit-plugin-default-form.php:320
+msgctxt "Text field"
+msgid "Text"
+msgstr "Texto"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:339
+#: includes/forms/default/yit-plugin-default-form.php:321
+msgctxt "Email field"
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:340
+#: includes/forms/default/yit-plugin-default-form.php:322
+msgctxt "Phone number field"
+msgid "Phone"
+msgstr "Teléfono"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:341
+#: includes/forms/default/yit-plugin-default-form.php:323
+msgctxt "Textarea field"
+msgid "Textarea"
+msgstr "Área de texto"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:342
+#: includes/forms/default/yit-plugin-default-form.php:324
+msgctxt "Radio button field"
+msgid "Radio"
+msgstr "Radio"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:343
+#: includes/forms/default/yit-plugin-default-form.php:325
+msgctxt "Checkbox field"
+msgid "Checkbox"
+msgstr "Casilla de verificación"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:344
+#: includes/forms/default/yit-plugin-default-form.php:326
+msgctxt "Select field"
+msgid "Select"
+msgstr "Seleccionar"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:345
+#: includes/forms/default/yit-plugin-default-form.php:327
+msgctxt "Select field for country"
+msgid "Country"
+msgstr "País"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:346
+#: includes/forms/default/yit-plugin-default-form.php:328
+msgctxt "Field for State"
+msgid "State"
+msgstr "Estado"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:347
+msgctxt "Input file field"
+msgid "Upload"
+msgstr "Subir"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:348
+msgctxt "Multiselect field"
+msgid "Multi select"
+msgstr "Múltiple selección"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:349
+msgctxt "Date field"
+msgid "Date"
+msgstr "Fecha"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:350
+msgctxt "Time field"
+msgid "Time"
+msgstr "Hora"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:351
+msgctxt "Field to add the Acceptance on form"
+msgid "Acceptance"
+msgstr "Aceptación"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:352
+msgctxt "Field to add an heading to the form"
+msgid "Heading"
+msgstr "Encabezado"
+
+#: includes/forms/ninja-forms/ywraq-ninja-forms-tag.php:48
+msgctxt "Ninja form tag to add the request quote list inside the email"
+msgid "List Table"
+msgstr "Tabla de listas"
+
+#. translators: placeholder is the name of the field.
+#: includes/forms/wpforms/ywraq-wpforms.php:231
+msgctxt "placeholder is the name of the field"
+msgid "Connect %s to a WooCommerce field"
+msgstr "Conectar %s a un campo de WooCommerce"
+
+#: includes/forms/wpforms/ywraq-wpforms.php:232
+msgctxt "description of field in wpforms integration"
+msgid ""
+"Connect a WooCommerce field: the information entered by customers on the "
+"Request a Quote page will automatically fill the billing and shipping fields "
+"in the quote order."
+msgstr ""
+"Conectar un campo de WooCommerce: la información introducida por los "
+"clientes en la página de solicitud de presupuesto rellenará automáticamente "
+"los campos de facturación y envío en el pedido de presupuesto."
+
+#: includes/forms/wpforms/ywraq-wpforms.php:344
+msgctxt "add a new smart tag to wpform email editor"
+msgid "YITH WooCommerce Request a Quote: List of products"
+msgstr "YITH WooCommerce Request a Quote: Lista de productos"
+
+#: plugin-options/general-options.php:26
+msgctxt "Admin title of tab"
+msgid "General options"
+msgstr "Opciones generales"
+
+#: plugin-options/general-options.php:29
+msgctxt "Admin title of tab"
+msgid "Buttons & Labels"
+msgstr "Botones y etiquetas"
+
+#: plugin-options/quote-options.php:26
+msgctxt "Admin title of tab"
+msgid "Quote options"
+msgstr "Opciones de presupuesto"
+
+#: plugin-options/quote-options.php:29
+msgctxt "Admin title of tab"
+msgid "Quote PDF"
+msgstr "PDF del presupuesto"
+
+#: plugin-options/quote-options.php:32
+msgctxt "Admin title of tab"
+msgid "Quotes in My Account"
+msgstr "Presupuestos en Mi cuenta"
+
+#: plugin-options/quote-options.php:35
+msgctxt "Admin title of tab"
+msgid "Quote Payment"
+msgstr "Pago del presupuesto"
+
+#: plugin-options/request-options.php:26
+msgctxt "Admin title of tab"
+msgid "Page options"
+msgstr "Opciones de página"
+
+#: plugin-options/request-options.php:29
+msgctxt "Admin title of tab"
+msgid "Form options"
+msgstr "Opciones de formulario"
+
+#: plugin-options/gutenberg/blocks.php:35
+msgctxt "[gutenberg]: block name"
+msgid "Widget Quote List"
+msgstr "Widget Quote List"
+
+#: plugin-options/gutenberg/blocks.php:98
+msgctxt "[gutenberg]: block name"
+msgid "Mini Widget Quote List"
+msgstr "Mini Widget Quote List"
+
+#: plugin-options/gutenberg/blocks.php:178
+msgctxt "[gutenberg]: block name"
+msgid "Quote button"
+msgstr "Botón de presupuesto"
+
+#: plugin-options/gutenberg/blocks.php:36
+#: plugin-options/gutenberg/blocks.php:99
+msgctxt "[gutenberg]: block description"
+msgid "Show products added to your list."
+msgstr "Mostrar productos añadidos a tu lista."
+
+#: plugin-options/gutenberg/blocks.php:179
+msgctxt "[gutenberg]: block description"
+msgid "Show the quote button of a product"
+msgstr "Mostrar el botón de presupuesto de un producto"
+
+#: plugin-options/gutenberg/blocks.php:42
+#: plugin-options/gutenberg/blocks.php:105
+msgctxt "[gutenberg]: keywords"
+msgid "Quote"
+msgstr "Presupuesto"
+
+#: plugin-options/gutenberg/blocks.php:43
+msgctxt "[gutenberg]: keywords"
+msgid "Quote Widget"
+msgstr "Widget de presupuesto"
+
+#: plugin-options/gutenberg/blocks.php:106
+msgctxt "[gutenberg]: keywords"
+msgid "Mini Quote Widget"
+msgstr "Mini Quote Widget"
+
+#: plugin-options/gutenberg/blocks.php:185
+msgctxt "[gutenberg]: keywords"
+msgid "Button Quote"
+msgstr "Botón de presupuesto"
+
+#: plugin-options/gutenberg/blocks.php:186
+msgctxt "[gutenberg]: keywords"
+msgid "Quote request"
+msgstr "Solicitud de presupuesto"
+
+#: plugin-options/gutenberg/blocks.php:48
+#: plugin-options/gutenberg/blocks.php:111
+msgctxt "[gutenberg]: title of widget"
+msgid "Title"
+msgstr "Título"
+
+#: plugin-options/gutenberg/blocks.php:116
+msgctxt "[gutenberg]: title of widget"
+msgid "Item name"
+msgstr "Nombre del artículo"
+
+#: plugin-options/gutenberg/blocks.php:121
+msgctxt "[gutenberg]: title of widget"
+msgid "Item plural name"
+msgstr "Nombre plural del artículo"
+
+#: plugin-options/gutenberg/blocks.php:191
+msgctxt "[gutenberg]: title of widget"
+msgid "Label"
+msgstr "Etiqueta"
+
+#: plugin-options/gutenberg/blocks.php:196
+msgctxt "[gutenberg]: title of widget"
+msgid "Product id"
+msgstr "ID del producto"
+
+#: plugin-options/gutenberg/blocks.php:201
+msgctxt "[gutenberg]: title of widget"
+msgid "Style button"
+msgstr "Estilo del botón"
+
+#: plugin-options/gutenberg/blocks.php:210
+msgctxt "[gutenberg]: title of widget"
+msgid "Color"
+msgstr "Color"
+
+#: plugin-options/gutenberg/blocks.php:219
+msgctxt "[gutenberg]: title of widget"
+msgid "Color on hover"
+msgstr "Color al pasar el cursor por encima"
+
+#: plugin-options/gutenberg/blocks.php:228
+msgctxt "[gutenberg]: title of widget"
+msgid "Background Color"
+msgstr "Color de Fondo"
+
+#: plugin-options/gutenberg/blocks.php:237
+msgctxt "[gutenberg]: title of widget"
+msgid "Background Color on hover"
+msgstr "Color de Fondo al pasar el cursor por encima"
+
+#: plugin-options/gutenberg/blocks.php:53
+#: plugin-options/gutenberg/blocks.php:126
+msgctxt "[gutenberg]: label of button"
+msgid "Button Label"
+msgstr "Etiqueta de botón"
+
+#: plugin-options/gutenberg/blocks.php:58
+#: plugin-options/gutenberg/blocks.php:140
+msgctxt "[gutenberg]: show or hide the thumbnail"
+msgid "Show Thumbnail"
+msgstr "Mostrar miniatura"
+
+#: plugin-options/gutenberg/blocks.php:61
+#: plugin-options/gutenberg/blocks.php:143
+msgctxt "[gutenberg]: Help to show thumbnail"
+msgid "Show it"
+msgstr "Mostrar"
+
+#: plugin-options/gutenberg/blocks.php:62
+#: plugin-options/gutenberg/blocks.php:144
+msgctxt "[gutenberg]: Help to hide thumbnail"
+msgid "Hide it"
+msgstr "Ocultar"
+
+#: plugin-options/gutenberg/blocks.php:67
+#: plugin-options/gutenberg/blocks.php:149
+msgctxt "[gutenberg]: show or hide the price"
+msgid "Show Price"
+msgstr "Mostrar precio"
+
+#: plugin-options/gutenberg/blocks.php:70
+#: plugin-options/gutenberg/blocks.php:152
+msgctxt "[gutenberg]: Help to show price"
+msgid "Show it"
+msgstr "Mostrar"
+
+#: plugin-options/gutenberg/blocks.php:71
+#: plugin-options/gutenberg/blocks.php:153
+msgctxt "[gutenberg]: Help to hide price"
+msgid "Hide it"
+msgstr "Ocultar"
+
+#: plugin-options/gutenberg/blocks.php:76
+#: plugin-options/gutenberg/blocks.php:158
+msgctxt "[gutenberg]: show or hide the quantity"
+msgid "Show Quantity"
+msgstr "Mostrar cantidad"
+
+#: plugin-options/gutenberg/blocks.php:79
+#: plugin-options/gutenberg/blocks.php:161
+msgctxt "[gutenberg]: Help to show quantity"
+msgid "Show it"
+msgstr "Mostrar"
+
+#: plugin-options/gutenberg/blocks.php:80
+#: plugin-options/gutenberg/blocks.php:162
+msgctxt "[gutenberg]: Help to hide quantity"
+msgid "Hide it"
+msgstr "Ocultar"
+
+#: plugin-options/gutenberg/blocks.php:85
+#: plugin-options/gutenberg/blocks.php:167
+msgctxt "[gutenberg]: show or hide the variations"
+msgid "Show Variations"
+msgstr "Mostrar variaciones"
+
+#: plugin-options/gutenberg/blocks.php:88
+#: plugin-options/gutenberg/blocks.php:170
+msgctxt "[gutenberg]: Help to show variations"
+msgid "Show it"
+msgstr "Mostrar"
+
+#: plugin-options/gutenberg/blocks.php:89
+#: plugin-options/gutenberg/blocks.php:171
+msgctxt "[gutenberg]: Help to hide variations"
+msgid "Hide it"
+msgstr "Ocultar"
+
+#: plugin-options/gutenberg/blocks.php:131
+msgctxt ""
+"[gutenberg]: Choose whether to show the title inside (visible when the "
+"widget is open) or outside next to the item counter (visible when it is "
+"collapsed)."
+msgid "Show widget title inside"
+msgstr "Mostrar título del widget en el interior"
+
+#: plugin-options/gutenberg/blocks.php:134
+msgctxt "[gutenberg]: Help to set title position"
+msgid "Show the title inside the widget dropdown"
+msgstr "Mostrar el título en el interior del la pestaña desplegable del widget"
+
+#: plugin-options/gutenberg/blocks.php:135
+msgctxt "[gutenberg]: Help to set the title position"
+msgid "Show the title outside next to the item counter"
+msgstr "Mostrar el título en el exterior junto al contador de artículos"
+
+#: plugin-options/quote/endpoint-options.php:34
+msgctxt "Endpoint label on My account"
+msgid "Quotes"
+msgstr "Presupuestos"
+
+#: plugin-options/quote/endpoint-options.php:43
+#: templates/myaccount/view-quote.php:107 templates/quote-preview.php:72
+msgctxt "Endpoint label on My account"
+msgid "You will get a quote soon!"
+msgstr "¡Obtendrás un presupuesto muy pronto!"
+
+#: plugin-options/quote/pdf-options.php:123
+msgctxt "show all fields"
+msgid "All"
+msgstr "Todos"
+
+#: plugin-options/quote/settings-options.php:29
+msgctxt "Admin quote options name"
+msgid "When a user sends a quote request"
+msgstr "Cuando un usuario envía una solicitud de presupuesto"
+
+#: plugin-options/quote/settings-options.php:215
+msgctxt "Admin quote options name"
+msgid "Quote payment preference"
+msgstr " Preferencia de pago del presupuesto"
+
+#: plugin-options/quote/settings-options.php:30
+msgctxt "Admin quote options description"
+msgid ""
+"Choose to automatically generate an order when a new quote request is "
+"received or to only receive a notification email and manage the quote "
+"manually."
+msgstr ""
+"Escoge generar un pedido automáticamente cuando una nueva solicitud de "
+"presupuesto es recibida o solo recibir una notificación de correo "
+"electrónico y gestionar el presupuesto manualmente."
+
+#: plugin-options/quote/settings-options.php:216
+msgctxt "Admin quote options description"
+msgid ""
+"Choose which payment methods to accept for quote payments. You can allow all "
+"gateways enabled in WooCommerce or only specific ones."
+msgstr ""
+"Seleccione qué métodos de pago aceptar para el pago del presupuesto. Puedes "
+"permitir todas las pasarelas de pago activadas en WooCommerce o solo algunas "
+"específicas."
+
+#: plugin-options/quote/settings-options.php:35
+msgctxt "Admin quote options radio option"
+msgid ""
+"Save the request as an order with status \"New quote request\" and send an "
+"email to the site admin (Recommended)"
+msgstr ""
+"Guardar la solicitud como un pedido con estado ''Nueva solicitud de "
+"presupuesto'' y enviar un correo electrónico al administrador del sitio "
+"(Recomendado)"
+
+#: plugin-options/quote/settings-options.php:36
+msgctxt "Admin quote options radio option"
+msgid "Only send an email to the site admin"
+msgstr "Solo enviar un correo electrónico al administrador del sitio"
+
+#: plugin-options/quote/settings-options.php:221
+msgctxt "Admin quote options radio option"
+msgid "Through any enabled WooCommerce payment gateways"
+msgstr "A través de cualquier pasarela de pago activada en WooCommerce"
+
+#: plugin-options/quote/settings-options.php:222
+msgctxt "Admin quote options radio option"
+msgid "Only through specific payment methods"
+msgstr "Solo a través de métodos de pago específicos"
+
+#. translators: html tags.
+#: plugin-options/quote/settings-options.php:230
+msgctxt "Placeholder is an html tag"
+msgid ""
+"Choose the payment methods to accept for quote payment. %sLeave empty if the "
+"user can pay using all payment methods that are enabled in the store."
+msgstr ""
+"Seleccione los métodos de pago a aceptar para el pago del presupuesto. "
+"%sDéjelo vacío si el usuario puede pagar usando todos los métodos de pago "
+"que están habilitados en la tienda."
+
+#: plugin-options/request/form-options.php:51
+msgctxt "Admin options title"
+msgid "Default form fields"
+msgstr "Campos de formulario predeterminados"
+
+#: plugin-options/request/form-options.php:72
+msgctxt "Admin options title"
+msgid "Default form options"
+msgstr "Opciones de formulario predeterminadas"
+
+#. translators: html tags.
+#: plugin-options/request/form-options.php:100
+msgctxt "string with placeholder do not translate or remove it"
+msgid ""
+"Enable to add reCAPTCHA option in default form. %1$s To start using "
+"reCAPTCHA V2, you need to %2$s sign up for an API key %3$s pair for your "
+"site."
+msgstr ""
+"Activa si añadir la opción reCAPTCHA en el formulario predeterminado. %1$s "
+"Para empezar a usar reCAPTCHA V2, necesitas %2$s registrarte para una clave "
+"API %3$s para tu sitio."
+
+#: plugin-options/request/page-options.php:48
+msgctxt "part of the string (or Create a page) inside admin panel"
+msgid "or"
+msgstr "o"
+
+#. translators: Quote number.
+#: templates/myaccount/view-quote.php:344
+msgctxt "The placeholder is the quote number"
+msgid "You are about to reject the quote #%s."
+msgstr "Estás rechazando el presupuesto #%s."
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:62
+msgctxt "Text showed when the list of quotes is empty."
+msgid "You don't have any exclusion yet."
+msgstr "Aún no tienes ninguna excepción."
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:64
+msgctxt "Text showed when the list of quotes is empty."
+msgid ""
+"Click on \"Add exclusion\" button to exclude a product, a category or a tag!"
+msgstr ""
+"Haga clic en el botón \"Añadir excepción\" para excluir un producto, una "
+"categoría o una etiqueta."
+
+#: views/panel/custom-tabs/ywraq-request-list-table.php:62
+msgctxt "Text showed when the list of quotes is empty."
+msgid "You don't have any request yet."
+msgstr "Aún no tienes ninguna solicitud."
+
+#: views/panel/custom-tabs/ywraq-request-list-table.php:64
+msgctxt "Text showed when the list of quotes is empty."
+msgid "But don't worry, your request will appear here soon!"
+msgstr "Pero no te preocupes, ¡tu solicitud aparecerá aquí pronto!"
+
+#: views/panel/types/default-form.php:31
+msgctxt "Default form column"
+msgid "Name"
+msgstr "Nombre"
+
+#: views/panel/types/default-form.php:37
+msgctxt "Default form column"
+msgid "Type"
+msgstr "Tipo"
+
+#: views/panel/types/default-form.php:46
+msgctxt "Default form column"
+msgid "ID"
+msgstr "ID"
+
+#: views/panel/types/default-form.php:61
+msgctxt "Default form column"
+msgid "Class"
+msgstr "Clase"
+
+#: views/panel/types/default-form.php:68
+msgctxt "Default form column"
+msgid "Label"
+msgstr "Etiqueta"
+
+#: views/panel/types/default-form.php:74
+msgctxt "Default form column"
+msgid "Label Class"
+msgstr "Clase de etiqueta"
+
+#: views/panel/types/default-form.php:81
+msgctxt "Default form column"
+msgid "Placeholder"
+msgstr "Marcador de posición"
+
+#: views/panel/types/default-form.php:91
+msgctxt "Default form column"
+msgid "Description"
+msgstr "Descripción"
+
+#: views/panel/types/default-form.php:104
+msgctxt "Default form column"
+msgid "Allowed extensions"
+msgstr "Extensiones permitidas"
+
+#: views/panel/types/default-form.php:116
+msgctxt "Default form column"
+msgid "Max filesize (MB):"
+msgstr "Tamaño máx. de archivo (MB):"
+
+#: views/panel/types/default-form.php:128
+msgctxt "Default form column"
+msgid "Position"
+msgstr "Posición"
+
+#: views/panel/types/default-form.php:137
+msgctxt "Default form column"
+msgid "Connect to"
+msgstr "Conectar a"
+
+#: views/panel/types/default-form.php:149
+msgctxt "Default form column"
+msgid "Options"
+msgstr "Opciones"
+
+#: views/panel/types/default-form.php:161
+msgctxt "Default form column"
+msgid "Validation"
+msgstr "Validación"
+
+#: views/panel/types/default-form.php:173
+msgctxt "Default form column"
+msgid "Required"
+msgstr "Obligatoria"
+
+#: views/panel/types/default-form.php:184
+msgctxt "Default form column"
+msgid "Checked"
+msgstr "Marcada"
+
+#: views/panel/types/default-form.php:194
+msgctxt "Default form column"
+msgid "Activate"
+msgstr "Activar"
+
+#: views/panel/types/default-form.php:62 views/panel/types/default-form.php:75
+msgctxt "Default form description"
+msgid "Separate classes with commas"
+msgstr "Separar clases con comas"
+
+#: views/panel/types/default-form.php:92
+msgctxt "Default form description"
+msgid "You can use the shortcode [terms] and [privacy_policy]"
+msgstr "Puedes utilizar el shortcode [terms] y [privacy_policy]"
+
+#: views/panel/types/default-form.php:105
+msgctxt "Default form description"
+msgid "Add a list of allowed extensions comma separated."
+msgstr "Añadir a la lista de extensiones permitidas separadas por comas."
+
+#: views/panel/types/default-form.php:117
+msgctxt "Default form description"
+msgid "Add the max file size of upload file."
+msgstr "Añade el tamaño máximo de archivo para subir un archivo."
+
+#: views/panel/types/default-form.php:150
+msgctxt "Default form description"
+msgid ""
+"Separate options with pipes (|) and key from value using (::). Es. key::"
+"value|"
+msgstr ""
+"Separa las opciones con barras verticales (|) y la clave del valor usando "
+"(::). Ej. clave::valor|"
+
+#: views/panel/types/default-form.php:289
+#: views/panel/types/default-form.php:413
+msgctxt "YES/NO button: use MAX 3 characters!"
+msgid "YES"
+msgstr "SÍ"
+
+#: views/panel/types/default-form.php:290
+#: views/panel/types/default-form.php:414
+msgctxt "YES/NO button: use MAX 3 characters!"
+msgid "NO"
+msgstr "NO"

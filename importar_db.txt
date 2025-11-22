@@ -1,0 +1,3 @@
+Se debe importar la base de datos una vez ya tenga el contenedor corriendo
+docker exec -i arisma_db_1 mysql -u root -pSuperSecreto123 arisma < /root/opt/projects/ARISMA/arisma_db.sql
+

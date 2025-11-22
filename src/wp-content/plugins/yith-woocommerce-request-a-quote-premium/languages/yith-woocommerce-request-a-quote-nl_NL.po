@@ -1,0 +1,4168 @@
+# Translation of YITH WooCommerce Request a Quote in Dutch
+# This file is distributed under the same license as the YITH WooCommerce Request a Quote package.
+msgid ""
+msgstr ""
+"Project-Id-Version: YITH WooCommerce Request a Quote\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/yith-woocommerce-"
+"request-a-quote.premium\n"
+"POT-Creation-Date: 2021-09-09 12:13:14+00:00\n"
+"PO-Revision-Date: 2021-07-01 14:28:38+0000\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/3.0.0-alpha.2\n"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:58
+msgid "Remove"
+msgstr "Verwijder"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:76
+#: includes/admin/class.ywraq-request-list-table.php:273
+msgid "Filter"
+msgstr "Filter"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:96
+msgid "All types"
+msgstr "Alle types"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:97
+#: includes/class.yith-request-quote-admin.php:638
+msgid "Products"
+msgstr "Producten"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:98
+msgid "Categories"
+msgstr "Categorieën"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:99
+msgid "Tags"
+msgstr "Tags"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:193
+msgid "Delete"
+msgstr "Verwijderen"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:207
+#: plugin-options/metabox/ywraq-metabox-order.php:151
+#: views/panel/types/customer-request.php:27
+msgid "Name"
+msgstr "Naam"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:208
+msgid "Type"
+msgstr "Type"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:403
+#: templates/emails/quote-table.php:50
+#: templates/emails/request-quote-table.php:59
+#: templates/pdf/quote-table-div.php:59 templates/pdf/quote-table.php:58
+#: templates/request-quote-table.php:84 templates/request-quote-table.php:133
+#: templates/request-quote-table.php:273
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:98
+msgid "Product"
+msgstr "Product"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:404
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:100
+msgid "Category"
+msgstr "Categorie"
+
+#: includes/admin/class.ywraq-exclusions-list-table.php:405
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:102
+msgid "Tag"
+msgstr "Tag"
+
+#: includes/admin/class.ywraq-request-list-table.php:60
+msgid "Order"
+msgstr "Bestelling"
+
+#: includes/admin/class.ywraq-request-list-table.php:61
+#: templates/myaccount/my-quotes.php:61 templates/myaccount/my-quotes.php:96
+msgid "Date"
+msgstr "Datum"
+
+#: includes/admin/class.ywraq-request-list-table.php:62
+#: includes/class.yith-request-quote-admin.php:632
+#: templates/myaccount/my-quotes.php:116
+msgid "Status"
+msgstr "Status"
+
+#: includes/admin/class.ywraq-request-list-table.php:63
+#: includes/class.yith-request-quote-admin.php:641
+#: templates/myaccount/my-quotes.php:63 templates/myaccount/my-quotes.php:100
+#: templates/request-quote-table.php:425
+msgid "Total"
+msgstr "Totaal"
+
+#: includes/admin/class.ywraq-request-list-table.php:165
+msgid "Move to trash"
+msgstr "Verplaatsten naar prullenbak"
+
+#: includes/admin/class.ywraq-request-list-table.php:166
+msgid "Change status to New Quote"
+msgstr "Wijzig status in Nieuw prijsvoorstel"
+
+#: includes/admin/class.ywraq-request-list-table.php:167
+msgid "Change status to Pending Quote"
+msgstr "Wijzig status in Prijsvoorstel in behandeling"
+
+#: includes/admin/class.ywraq-request-list-table.php:168
+msgid "Change status to Expired Quote"
+msgstr "Wijzig status in Vervallen prijsvoorstel"
+
+#: includes/admin/class.ywraq-request-list-table.php:201
+msgid "All statuses"
+msgstr "Alle statussen"
+
+#: includes/admin/class.ywraq-request-list-table.php:241
+msgid "Filter by registered customers"
+msgstr "Filter op geregistreerde klanten"
+
+#. translators: 1: user display name 2: user ID 3: user email
+#: includes/admin/class.ywraq-request-list-table.php:332
+msgid "%1$s (#%2$s &ndash; %3$s)"
+msgstr "%1$s (#%2$s &ndash; %3$s)"
+
+#: includes/admin/class.ywraq-request-list-table.php:340
+msgid "Filter by registered customer"
+msgstr "Filteren op geregistreerde klant"
+
+#: includes/admin/class.ywraq-request-list-table.php:371
+msgid "M j, Y"
+msgstr "M j, Y"
+
+#: includes/class.yith-request-quote-admin.php:180
+msgid "Requests"
+msgstr "Aanvragen"
+
+#: includes/class.yith-request-quote-admin.php:181
+#: plugin-options/general/settings-options.php:24
+msgid "General Options"
+msgstr "Algemene opties"
+
+#: includes/class.yith-request-quote-admin.php:182
+msgid "Request Quote Page"
+msgstr "Prijsopgave verzoek pagina"
+
+#: includes/class.yith-request-quote-admin.php:183
+#: plugin-options/quote/settings-options.php:24
+msgid "Quote Options"
+msgstr "Prijsvoorstel opties"
+
+#: includes/class.yith-request-quote-admin.php:184
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:48
+msgid "Exclusion List"
+msgstr "Uitzonderingenlijst"
+
+#: includes/class.yith-request-quote-admin.php:301
+#: includes/class.yith-request-quote-frontend.php:223
+#: plugin-options/general/button-label-options.php:185
+#: templates/emails/request-quote-table.php:43
+#: templates/emails/request-quote-table.php:45
+msgid "Request a Quote"
+msgstr "Prijsopgave aanvragen"
+
+#: includes/class.yith-request-quote-admin.php:394
+#: includes/class.yith-request-quote-admin.php:436
+msgid "YITH WooCommerce Request a Quote"
+msgstr "YITH WooCommerce Request a Quote"
+
+#: includes/class.yith-request-quote-admin.php:398
+msgid ""
+"WooCommerce coupon system has been disabled. In order to make YITH "
+"WooCommerce Request a Quote work correctly, you have to enable coupons."
+msgstr ""
+"WooCommerce coupon systeem is uitgeschakeld. Om YITH WooCommerce Request a "
+"Quote juist te laten werken, moet u coupons inschakelen."
+
+#: includes/class.yith-request-quote-admin.php:402
+msgid "Enable the use of coupons"
+msgstr "Gebruik van coupons inschakelen"
+
+#: includes/class.yith-request-quote-admin.php:430
+msgid ""
+"The template 'request-quote-form.php' that you've override in your theme was "
+"deprecated since version 2.0 and will be ignored."
+msgstr ""
+"Het template 'request-quote-form.php' dat je in je thema hebt overschreven, "
+"is sinds versie 2.0 verouderd en zal worden genegeerd."
+
+#: includes/class.yith-request-quote-admin.php:628
+msgid "Quote ID"
+msgstr "Prijsvoorstel ID"
+
+#: includes/class.yith-request-quote-admin.php:629
+msgid "Quote Number"
+msgstr "Prijsvoorstel nummer"
+
+#: includes/class.yith-request-quote-admin.php:630
+msgid "Quote Date"
+msgstr "Datum prijsvoorstel"
+
+#: includes/class.yith-request-quote-admin.php:631
+msgid "Quote Expired Date"
+msgstr "Vervaldatum prijsvoorstel"
+
+#: includes/class.yith-request-quote-admin.php:633
+msgid "Customer ID"
+msgstr "Klant ID"
+
+#: includes/class.yith-request-quote-admin.php:634
+msgid "Customer Name"
+msgstr "Klantnaam"
+
+#: includes/class.yith-request-quote-admin.php:635
+msgid "Customer Email"
+msgstr "E-mail klant"
+
+#: includes/class.yith-request-quote-admin.php:636
+msgid "Customer Message"
+msgstr "Bericht klant"
+
+#: includes/class.yith-request-quote-admin.php:637
+msgid "Additional Email field"
+msgstr "Aanvullend e-mailveld"
+
+#: includes/class.yith-request-quote-admin.php:639
+msgid "Currency"
+msgstr "Valuta"
+
+#: includes/class.yith-request-quote-admin.php:640
+msgid "Prices Include tax"
+msgstr "Prijzen inclusief btw"
+
+#: includes/class.yith-request-quote-admin.php:642
+msgid "Total Tax"
+msgstr "Totaal btw"
+
+#: includes/class.yith-request-quote-admin.php:643
+msgid "Order Shipping"
+msgstr "Verzending bestelling"
+
+#: includes/class.yith-request-quote-admin.php:644
+msgid "Order Shipping Tax"
+msgstr "Verzendkosten btw bestelling"
+
+#: includes/class.yith-request-quote-admin.php:645
+msgid "Discount"
+msgstr "Kortin"
+
+#: includes/class.yith-request-quote-admin.php:646
+msgid "Discount Tax"
+msgstr "Btw korting"
+
+#: includes/class.yith-request-quote-admin.php:647
+msgid "Billing Country"
+msgstr "Land factuuradres"
+
+#: includes/class.yith-request-quote-admin.php:648
+msgid "Billing First Name"
+msgstr "Voornaam factuuradres"
+
+#: includes/class.yith-request-quote-admin.php:649
+msgid "Billing Last Name"
+msgstr "Achternaam factuuradres"
+
+#: includes/class.yith-request-quote-admin.php:650
+msgid "Billing Company"
+msgstr "Bedrijfsnaam factuuradres"
+
+#: includes/class.yith-request-quote-admin.php:651
+msgid "Billing Address 1"
+msgstr "Factuuradres 1"
+
+#: includes/class.yith-request-quote-admin.php:652
+msgid "Billing Address 2"
+msgstr "Factuuradres 2"
+
+#: includes/class.yith-request-quote-admin.php:653
+msgid "Billing City"
+msgstr "Stad factuuradres"
+
+#: includes/class.yith-request-quote-admin.php:654
+msgid "Billing State"
+msgstr "Staat factuuradres"
+
+#: includes/class.yith-request-quote-admin.php:655
+msgid "Billing Postcode"
+msgstr "Postcode factuuradres"
+
+#: includes/class.yith-request-quote-admin.php:656
+msgid "Billing Email"
+msgstr "E-mail factuuradres"
+
+#: includes/class.yith-request-quote-admin.php:657
+#: plugin-options/metabox/ywraq-metabox-order.php:67
+msgid "Billing Phone"
+msgstr "Factuur telefoonnummer:"
+
+#: includes/class.yith-request-quote-admin.php:658
+msgid "Shipping Country"
+msgstr "Land verzendadres"
+
+#: includes/class.yith-request-quote-admin.php:659
+msgid "Shipping First Name"
+msgstr "Voornaam verzendadres"
+
+#: includes/class.yith-request-quote-admin.php:660
+msgid "Shipping Last Name"
+msgstr "Achternaam verzendadres"
+
+#: includes/class.yith-request-quote-admin.php:661
+msgid "Shipping Company"
+msgstr "Bedrijfsnaam verzendadres"
+
+#: includes/class.yith-request-quote-admin.php:662
+msgid "Shipping Address 1"
+msgstr "Verzendadres 1"
+
+#: includes/class.yith-request-quote-admin.php:663
+msgid "Shipping Address 2"
+msgstr "Verzendadres 2"
+
+#: includes/class.yith-request-quote-admin.php:664
+msgid "Shipping City"
+msgstr "Stad verzendadres"
+
+#: includes/class.yith-request-quote-admin.php:665
+msgid "Shipping State"
+msgstr "Staat verzendadres"
+
+#: includes/class.yith-request-quote-admin.php:666
+msgid "Shipping Postcode"
+msgstr "Postcode verzendadres"
+
+#: includes/class.yith-request-quote-assets.php:111
+msgid "Add exclusion in list"
+msgstr "Uitsluiting toevoegen aan lijst"
+
+#: includes/class.yith-request-quote-assets.php:112
+msgid "Add exclusion to list"
+msgstr "Uitsluiting toevoegen aan lijst"
+
+#: includes/class.yith-request-quote-assets.php:142
+msgid "Please enter a stronger password."
+msgstr "Sterker wachtwoord invoeren."
+
+#: includes/class.yith-request-quote-assets.php:161
+msgid "Set at least the quantity for a product"
+msgstr "Minimumhoeveelheid voor een product instellen"
+
+#: includes/class.yith-request-quote-assets.php:162
+msgid ""
+"Please select some product options before adding this product to your quote "
+"list."
+msgstr ""
+"Selecteer enkele product opties voordat je dit product aan je prijsopgave "
+"lijst toevoegt."
+
+#: includes/class.yith-request-quote-assets.php:163
+msgid "This Variation is Out of Stock, please select another one."
+msgstr "Deze variatie is niet op voorraad, selecteer een andere alsjeblieft."
+
+#: includes/class.yith-request-quote-assets.php:203
+#: includes/forms/default/yit-plugin-default-form.php:105
+msgid "Add field to form"
+msgstr "Veld toevoegen aan formulier"
+
+#: includes/class.yith-request-quote-assets.php:204
+#: templates/emails/plain/request-quote-customer.php:91
+#: templates/emails/plain/request-quote.php:91
+msgid "Yes"
+msgstr "Ja"
+
+#: includes/class.yith-request-quote-frontend.php:142
+#: plugin-options/quote/endpoint-options.php:93
+msgid "Request Quote Again"
+msgstr "Prijsopgave opnieuw aanvragen"
+
+#: includes/class.yith-request-quote-frontend.php:205
+#: plugin-options/request/page-options.php:179
+msgid "Clear List"
+msgstr "Lijst wissen"
+
+#: includes/class.yith-request-quote-gateway.php:36
+#: includes/class.yith-request-quote-gateway.php:37
+msgid "YITH Request a Quote"
+msgstr "YITH Request a Quote"
+
+#: includes/class.yith-request-quote-gateway.php:38
+msgid "Allows to request a quote at checkout."
+msgstr "Maakt het mogelijk een prijsopgave aan te vragen tijdens afrekenen."
+
+#: includes/class.yith-request-quote-my-account.php:120
+#: includes/class.yith-request-quote-my-account.php:213
+msgid "Quotes"
+msgstr "Prijsopgaven"
+
+#. translators: $%s quote number
+#. translators: Quote number.
+#: includes/class.yith-request-quote-my-account.php:201
+#: templates/pdf/quote-header.php:160
+msgid "Quote #%s"
+msgstr "Prijsopgave #%s"
+
+#: includes/class.yith-request-quote-premium.php:486
+msgid "Error: Invalid request. Try again!"
+msgstr "Fout: Ongeldig verzoek. Probeer opnieuw!"
+
+#: includes/class.yith-request-quote-premium.php:763
+msgid "You must be logged in to access this page"
+msgstr "Je moet ingelogd zijn om toegang te krijgen tot deze pagina"
+
+#: includes/class.yith-request-quote-privacy-dpa.php:46
+msgid "While you visit our site, we'll track:"
+msgstr "Terwijl je onze site bezoekt, zullen wij volgen:"
+
+#: includes/class.yith-request-quote-privacy-dpa.php:48
+msgid ""
+"Products added to the quote list: these products will be used to offer you "
+"our best price."
+msgstr ""
+"Producten die zijn toegevoegd aan de prijsopgave lijst: deze producten "
+"worden gebruikt om de beste prijs te bieden."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:49
+msgid "All fields in the quote request form: name, email and message content."
+msgstr ""
+"Alle velden in het prijsopgave aanvraagformulier: naam, e-mail en inhoud "
+"bericht."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:51
+msgid ""
+"Note: you should add here all the fields that appear in the quote request "
+"form."
+msgstr ""
+"Let op: je moet hier alle velden toevoegen die verschijnen in het "
+"prijsopgave aanvraagformulier."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:52
+msgid ""
+"We'll also use cookies to keep track of request a quote list while you're "
+"browsing our site."
+msgstr ""
+"We zullen ook gebruik maken van cookies voor het bijhouden van de aanvraag "
+"verzoek lijst, terwijl je op onze site surft."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:53
+msgid ""
+"Note: you may want to further detail your cookie policy, and link to that "
+"section from here."
+msgstr ""
+"Let op: wellicht wil je je cookiebeleid nader specificeren, en vanaf hier "
+"naar die sectie linken."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:54
+msgid "Send you information about your request:"
+msgstr "Stuurt je informatie over je verzoek:"
+
+#: includes/class.yith-request-quote-privacy-dpa.php:55
+msgid "The answer to your quote request."
+msgstr "Het antwoord op je prijsopgave verzoek."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:56
+msgid ""
+"Note: all the fields in the quote request that have been filled by the user "
+"will be saved in the order details, so, they will be subject to WooCommerce "
+"plugin Privacy Policy."
+msgstr ""
+"Let op: alle velden in de prijsopgave aanvraag die zijn ingevuld door de "
+"gebruiker, zullen worden opgeslagen in de bestellingdetails, dus zij zullen "
+"vallen onder het WooCommerce plugin privacy beleid."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:59
+msgid ""
+"Members of our team have access to the information you provide us. For "
+"example, both Administrators and Shop Managers can access:"
+msgstr ""
+"Onze teamleden hebben toegang tot de informatie die je ons geeft. Voorbeeld, "
+"zowel beheerders en winkelmanagers hebben toegang tot:"
+
+#: includes/class.yith-request-quote-privacy-dpa.php:61
+msgid "- the quote request you've submitted through our store."
+msgstr "- de prijsopgave aanvraag die je hebt gestuurd via onze winkel."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:62
+msgid "- data entered in the quote request form."
+msgstr "- ingevulde gegevens in het prijsopgave aanvraagformulier."
+
+#: includes/class.yith-request-quote-privacy-dpa.php:64
+msgid ""
+"Our team members have access to this information to send you the best offer."
+msgstr ""
+"Onze teamleden hebben toegang tot deze informatie, om je de beste aanbieding "
+"te sturen."
+
+#: includes/class.yith-request-quote-privacy.php:183
+msgid "Request a quote - Customer Name"
+msgstr "Request a quote - Klantnaam"
+
+#: includes/class.yith-request-quote-privacy.php:184
+msgid "Request a quote - Customer Email"
+msgstr "Request a quote - E-mail van de klant"
+
+#: includes/class.yith-request-quote-privacy.php:185
+msgid "Request a quote - Customer Message"
+msgstr "Request a quote - Bericht klant"
+
+#: includes/class.yith-request-quote-privacy.php:186
+msgid "Request a quote - Email Content"
+msgstr "Request a quote - Inhoud E-mail"
+
+#: includes/class.yith-request-quote.php:506
+#: includes/functions.yith-request-quote.php:241
+msgid "Product already in the list."
+msgstr "Product zit al in de lijst."
+
+#: includes/class.yith-request-quote.php:731
+msgid "Error occurred while adding product to Request a Quote list."
+msgstr ""
+"Er is een fout opgetreden tijdens het toevoegen van een product aan de "
+"prijsopgave aanvraag lijst."
+
+#: includes/class.yith-request-quote.php:897
+msgid "This product is not quotable."
+msgstr "Dit product is niet beschikbaar voor prijsopgave."
+
+#: includes/class.yith-request-quote.php:1018
+msgid "Please enter a name"
+msgstr "Naam invoeren"
+
+#: includes/class.yith-request-quote.php:1022
+msgid "Please enter a valid email"
+msgstr "Geldige e-mail invoeren"
+
+#: includes/class.yith-request-quote.php:1026
+msgid "An account is already registered with your email address. Please login."
+msgstr "Er bestaat al een account met dit e-mailadres. Log in alsjeblieft."
+
+#. translators: placeholder label of field.
+#: includes/class.yith-request-quote.php:1031
+#: includes/class.yith-request-quote.php:1038
+#: includes/class.yith-request-quote.php:1045
+msgid "Please enter a value for %s"
+msgstr "Waarde invoeren voor %s"
+
+#: includes/class.yith-request-quote.php:1051
+#: includes/forms/default/class.yith-ywraq-default-form.php:551
+msgid "Please check the captcha form."
+msgstr "Controleer het captcha formulier."
+
+#: includes/class.yith-request-quote.php:1140
+msgid "There was a problem sending your request. Please try again."
+msgstr ""
+"Er is een fout opgetreden bij het versturen van je verzoek. Probeer het "
+"nogmaals."
+
+#: includes/class.yith-ywraq-cron.php:143
+msgid "YITH WooCommerce Request a Quote Cron"
+msgstr "YITH WooCommerce Request a Quote Cron"
+
+#: includes/class.yith-ywraq-order-request.php:278
+msgid ""
+"The discount has been removed because you have changed the quote contents."
+msgstr ""
+"De korting is verwijderd omdat je de inhoud van de prijsopgave hebt "
+"gewijzigd."
+
+#: includes/class.yith-ywraq-order-request.php:325
+#: includes/compatibility/yith-woocommerce-product-vendors.php:118
+msgid "This quote has been submitted from the checkout page."
+msgstr "Deze prijsopgave is ingediend vanaf de afrekenen-pagina."
+
+#: includes/class.yith-ywraq-order-request.php:704
+#: includes/class.yith-ywraq-order-request.php:779
+#: includes/class.yith-ywraq-order-request.php:802
+msgid "New Quote Request"
+msgstr "Nieuwe prijsopgave aanvraag"
+
+#. translators: %s: count
+#: includes/class.yith-ywraq-order-request.php:710
+msgid "New Quote Request <span class=\"count\">(%s)</span>"
+msgid_plural "New Quote Requests <span class=\"count\">(%s)</span>"
+msgstr[0] "Nieuwe prijsopgave aanvraag <span class=\"count\">(%s)</span>"
+msgstr[1] "Nieuwe prijsopgave aanvragen <span class=\"count\">(%s)</span>"
+
+#: includes/class.yith-ywraq-order-request.php:717
+#: includes/class.yith-ywraq-order-request.php:780
+#: includes/class.yith-ywraq-order-request.php:803
+msgid "Pending Quote"
+msgstr "Prijsopgave in behandeling"
+
+#. translators: %s: count
+#: includes/class.yith-ywraq-order-request.php:723
+msgid "Pending Quote <span class=\"count\">(%s)</span>"
+msgid_plural "Pending Quote <span class=\"count\">(%s)</span>"
+msgstr[0] "Prijsopgave in behandeling <span class=\"count\">(%s)</span>"
+msgstr[1] "Prijsopgaven in behandeling <span class=\"count\">(%s)</span>"
+
+#: includes/class.yith-ywraq-order-request.php:730
+#: includes/class.yith-ywraq-order-request.php:781
+#: includes/class.yith-ywraq-order-request.php:804
+msgid "Expired Quote"
+msgstr "Verlopen prijsopgave"
+
+#. translators: %s: count
+#: includes/class.yith-ywraq-order-request.php:736
+msgid "Expired Quote <span class=\"count\">(%s)</span>"
+msgid_plural "Expired Quotes <span class=\"count\">(%s)</span>"
+msgstr[0] "Verlopen prijsopgave <span class=\"count\">(%s)</span>"
+msgstr[1] "Verlopen prijsopgaven <span class=\"count\">(%s)</span>"
+
+#: includes/class.yith-ywraq-order-request.php:743
+#: includes/class.yith-ywraq-order-request.php:782
+#: includes/class.yith-ywraq-order-request.php:805
+msgid "Accepted Quote"
+msgstr "Geaccepteerde prijsopgave"
+
+#. translators: %s: count
+#: includes/class.yith-ywraq-order-request.php:749
+msgid "Accepted Quote <span class=\"count\">(%s)</span>"
+msgid_plural "Accepted Quote <span class=\"count\">(%s)</span>"
+msgstr[0] "Geaccepteerde prijsopgave <span class=\"count\">(%s)</span>"
+msgstr[1] "Geaccepteerde prijsopgaven <span class=\"count\">(%s)</span>"
+
+#: includes/class.yith-ywraq-order-request.php:756
+#: includes/class.yith-ywraq-order-request.php:783
+#: includes/class.yith-ywraq-order-request.php:806
+msgid "Rejected Quote"
+msgstr "Afgewezen prijsopgave"
+
+#. translators: %s: count
+#: includes/class.yith-ywraq-order-request.php:762
+msgid "Rejected Quote <span class=\"count\">(%s)</span>"
+msgid_plural "Rejected Quote <span class=\"count\">(%s)</span>"
+msgstr[0] "Afgewezen prijsopgave <span class=\"count\">(%s)</span>"
+msgstr[1] "Afgewezen prijsopgaven <span class=\"count\">(%s)</span>"
+
+#. translators: %d Error message
+#: includes/class.yith-ywraq-order-request.php:993
+msgid "Error %d: Unable to create the order. Please try again."
+msgstr ""
+"Fout %d: niet in staat om de bestelling aan te maken. Probeer het nogmaals."
+
+#: includes/class.yith-ywraq-order-request.php:1332
+msgid "Send the Quote"
+msgstr "Verstuur de prijsopgave"
+
+#. translators: %s: url
+#: includes/class.yith-ywraq-order-request.php:1381
+msgid "<p><a href=\"%s\" class=\"page-title-action\">Add a new Quote</a></p>"
+msgstr ""
+"<p><a href=\"%s\" class=\"page-title-action\">Nieuwe prijsopgave aanvraag "
+"toevoegen</a></p>"
+
+#: includes/class.yith-ywraq-order-request.php:1519
+msgid "An error occurred creating your request. Please try again."
+msgstr ""
+"Er is een fout opgetreden bij het maken van je aanvraag. Probeer het opnieuw."
+
+#: includes/class.yith-ywraq-order-request.php:1599
+#: includes/class.yith-ywraq-order-request.php:1631
+#: includes/class.yith-ywraq-order-request.php:1655
+msgid "An error occurred. Please, contact site administrator"
+msgstr ""
+"Er is een fout opgetreden, neem contact op met de beheerder van de site"
+
+#: includes/class.yith-ywraq-order-request.php:1665
+#: includes/functions.yith-request-quote.php:388
+msgid "rejected"
+msgstr "afgewezen"
+
+#: includes/class.yith-ywraq-order-request.php:1746
+msgid "Discount:"
+msgstr "Korting:"
+
+#: includes/class.yith-ywraq-order-request.php:1786
+msgid "You do not have permission to read the quote"
+msgstr "Je hebt geen recht om de prijsopgave te lezen"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1837
+msgid "Quote n. %d has been rejected and is not available"
+msgstr "Prijsopgave nr. %d is afgewezen en niet beschikbaar"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1841
+#: includes/class.yith-ywraq-order-request.php:1856
+msgid "Quote n. %d has expired and is not available"
+msgstr "Prijsopgave nr. %d is verlopen en niet beschikbaar"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1845
+msgid "Quote n. %1$d can't be accepted because its status is: %2$s"
+msgstr ""
+"Prijsopgave nr. %1$d kan niet worden geaccepteerd, want de status is: %2$s"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1853
+msgid "Quote n. %d has been rejected"
+msgstr "Prijsopgave nr. %d is afgewezen"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1859
+msgid "Quote n. %1$d can't be rejected because its status is: %2$s"
+msgstr ""
+"Prijsopgave nr. %1$d Kan niet worden afgewezen, want de status is: %2$s"
+
+#. translators: %d order id
+#: includes/class.yith-ywraq-order-request.php:1887
+msgid "The quote n. %d has been rejected"
+msgstr "Prijsopgave nr. %d is afgewezen"
+
+#: includes/class.yith-ywraq-order-request.php:1929
+msgid "Discount applied successfully."
+msgstr "Korting succesvol toegepast."
+
+#: includes/class.yith-ywraq-order-request.php:1931
+msgid "Discount removed successfully."
+msgstr "Korting succesvol verwijderd."
+
+#: includes/class.yith-ywraq-order-request.php:2251
+msgid ""
+"It's not possible to add products to the cart since you have already "
+"accepted a quote."
+msgstr ""
+"Het is niet mogelijk om producten toe te voegen aan je winkelwagen, omdat je "
+"de prijsopgave al hebt geaccepteerd."
+
+#: includes/class.yith-ywraq-order-request.php:2270
+msgid ""
+"It's not possible change the quantity since you have already accepted a "
+"quote."
+msgstr ""
+"Het is niet mogelijk de hoeveelheid te wijzigen, omdat je de prijsopgave al "
+"hebt geaccepteerd."
+
+#: includes/class.yith-ywraq-order-request.php:2394
+msgid "Please, fill your billing address before proceeding with the payment"
+msgstr "Vul je factuuradres in voordat je verdergaat met de betaling"
+
+#: includes/class.yith-ywraq-order-request.php:2405
+msgid "Please, fill your shipping address before proceeding with the payment"
+msgstr "Vul je verzendadres in voordat je verdergaat met de betaling"
+
+#: includes/class.yith-ywraq-order-request.php:2421
+msgid "Please, fill the form before proceeding with the payment."
+msgstr "Formulier invullen voordat je verdergaat met de betaling."
+
+#: includes/class.yith-ywraq-order-request.php:2540
+msgid "This product cannot be purchased."
+msgstr "Dit product kan niet worden gekocht."
+
+#: includes/class.yith-ywraq-shortcodes.php:142
+#: includes/forms/default/class.yith-ywraq-default-form.php:864
+#: plugin-options/request/page-options.php:82
+msgid "Send the request"
+msgstr "Verstuur je aanvraag"
+
+#: includes/class.yith-ywraq-shortcodes.php:158
+#: templates/myaccount/view-quote.php:39
+msgid "This Quote doesn't exist."
+msgstr "Deze prijsopgave bestaat niet."
+
+#: includes/class.yith-ywraq-shortcodes.php:163
+#: templates/myaccount/view-quote.php:86
+msgid "You do not have permission to read the quote."
+msgstr "Je hebt geen toegang om de prijsopgave te zien."
+
+#: includes/class.yith-ywraq-shortcodes.php:190
+#: plugin-options/general/button-label-options.php:176
+#: plugin-options/gutenberg/blocks.php:192
+msgid "Add to quote"
+msgstr "Toevoegen aan prijsopgave"
+
+#: includes/class.yith-ywraq-shortcodes.php:244
+#: includes/class.yith-ywraq-shortcodes.php:350
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:70
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:156
+#: plugin-options/gutenberg/blocks.php:117
+msgid "item"
+msgstr "item"
+
+#: includes/class.yith-ywraq-shortcodes.php:245
+#: includes/class.yith-ywraq-shortcodes.php:351
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:71
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:157
+#: plugin-options/gutenberg/blocks.php:122
+msgid "items"
+msgstr "Items"
+
+#: includes/class.yith-ywraq-shortcodes.php:319
+#: includes/class.yith-ywraq-shortcodes.php:349
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:142
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:69
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:155
+#: plugin-options/gutenberg/blocks.php:49
+#: plugin-options/gutenberg/blocks.php:112
+msgid "Quote List"
+msgstr "Prijsopgave lijst"
+
+#: includes/class.yith-ywraq-shortcodes.php:357
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:72
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:72
+#: plugin-options/gutenberg/blocks.php:54
+#: plugin-options/gutenberg/blocks.php:127
+msgid "View list"
+msgstr "Lijst bekijken"
+
+#: includes/class.yith-ywraq-shortcodes.php:423
+msgid "It is not possible to show the preview of the selected form."
+msgstr ""
+"Het is niet mogelijk om een voorbeeld te zien van het geselecteerde "
+"formulier."
+
+#: includes/compatibility/yith-woocommerce-advanced-product-options.php:298
+#: templates/request-quote-table.php:149
+msgid "Attached file"
+msgstr "Toegevoegde bijlage "
+
+#: includes/compatibility/yith-woocommerce-composite-products.php:227
+#: includes/compatibility/yith-woocommerce-composite-products.php:347
+#: includes/compatibility/yith-woocommerce-composite-products.php:441
+#: templates/emails/plain/quote-table.php:28
+#: templates/emails/plain/request-quote-table.php:30
+#: templates/emails/quote-table.php:104
+#: templates/emails/request-quote-table.php:82
+#: templates/myaccount/view-quote.php:231 templates/pdf/quote-table-div.php:95
+#: templates/pdf/quote-table.php:106 templates/quote-preview.php:135
+#: templates/request-quote-table.php:278
+msgid " SKU:"
+msgstr "SKU:"
+
+#: includes/compatibility/yith-woocommerce-composite-products.php:279
+#: includes/compatibility/yith-woocommerce-composite-products.php:282
+#: includes/compatibility/yith-woocommerce-composite-products.php:506
+#: includes/compatibility/yith-woocommerce-composite-products.php:509
+msgid "Option subtotal: "
+msgstr "Optie subtotaal: "
+
+#: includes/compatibility/yith-woocommerce-composite-products.php:564
+msgid "Options subtotal"
+msgstr "Opties subtotaal"
+
+#: includes/compatibility/yith-woocommerce-deposits-and-down-payments.php:101
+msgid "Pay now:"
+msgstr "Betaal nu:"
+
+#: includes/compatibility/yith-woocommerce-deposits-and-down-payments.php:324
+msgid "Enable Deposit"
+msgstr "Aanbetaling inschakelen"
+
+#: includes/compatibility/yith-woocommerce-deposits-and-down-payments.php:331
+msgid "Deposit Rate"
+msgstr "Aanbetaling tarief"
+
+#: includes/compatibility/yith-woocommerce-deposits-and-down-payments.php:333
+msgid "Percentage of product total price required as deposit"
+msgstr "Percentage van de totale productprijs vereist als aanbetaling"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:40
+msgid "[YITH Request a Quote] Accepted/rejected Quote"
+msgstr "[YITH Request a Quote] Prijsopgave geaccepteerd/afgewezen"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:41
+msgid ""
+"This email is sent when a user clicks on \"Accept/Reject\" button in a "
+"Proposal"
+msgstr ""
+"Deze e-mail wordt verstuurd als een gebruiker klikt op de \"accepteren/"
+"afwijzen\" knop in een voorstel"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:43
+msgid "Request a quote"
+msgstr "Prijsopgave aanvragen"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:44
+msgid "[Answer to quote request]"
+msgstr "[Answer to quote request]"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:214
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:270
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:261
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:283
+#: includes/emails/class.yith-ywraq-send-quote.php:291
+msgid "Enable/Disable"
+msgstr "Inschakelen/uitschakelen"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:216
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:272
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:263
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:285
+#: includes/emails/class.yith-ywraq-send-quote.php:293
+msgid "Enable this email notification"
+msgstr "Deze e-mail melding inschakelen"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:220
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:276
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:267
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:297
+#: includes/emails/class.yith-ywraq-send-quote.php:297
+msgid "\"From\" Name"
+msgstr "\"Van\" Naam"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:227
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:283
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:274
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:304
+#: includes/emails/class.yith-ywraq-send-quote.php:304
+msgid "\"From\" Email Address"
+msgstr "\"Van\" E-mailadres"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:234
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:290
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:281
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:311
+#: includes/emails/class.yith-ywraq-send-quote.php:311
+msgid "Subject"
+msgstr "Onderwerp"
+
+#. translators:placeholder is default subject.
+#: includes/emails/class.yith-ywraq-quote-status.php:237
+msgid ""
+"This field lets you edit email subject line. Leave it blank to use default "
+"subject text: <code>%s</code>. You can use {quote_number} as a placeholder "
+"that will show the quote number in the quote."
+msgstr ""
+"Hiermee wijzig je het onderwerp van de e-mail. Laat leeg om de default "
+"onderwerp tekst te gebruiken: <code>%s</code>. je kunt {quote_number} "
+"gebruiken als invulveld die het prijsopgave nummer toont in de prijsopgave."
+
+#: includes/emails/class.yith-ywraq-quote-status.php:242
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:289
+msgid "Recipient(s)"
+msgstr "Ontvanger(s)"
+
+#. translators:placeholder is default recipients.
+#. translators:placeholder is default recipient email.
+#: includes/emails/class.yith-ywraq-quote-status.php:245
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:292
+msgid ""
+"Enter recipients (separated by commas) for this email. Defaults to <code>%s</"
+"code>"
+msgstr ""
+"Voer ontvangers in (gescheiden met komma´s) voor deze e-mail. Standaard naar "
+"<code>%s</code>"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:250
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:297
+msgid "Send CC copy"
+msgstr "Verstuur CC kopie"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:252
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:299
+msgid "Send a carbon copy to the user"
+msgstr "Verstuur een carbon kopie naar gebruiker"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:256
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:311
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:303
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:332
+#: includes/emails/class.yith-ywraq-send-quote.php:332
+msgid "Email Heading"
+msgstr "E-mail hoofd"
+
+#. translators:placeholder is default heading.
+#: includes/emails/class.yith-ywraq-quote-status.php:259
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:314
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:306
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:335
+#: includes/emails/class.yith-ywraq-send-quote.php:335
+msgid ""
+"This field lets you change the main heading in email notification. Leave it "
+"blank to use default heading type: <code>%s</code>."
+msgstr ""
+"Hiermee wijzig je het e-mailhoofd in de e-mail notificatie. Laat leeg om "
+"standaard hoofd type te gebruiken: <code>%s</code>."
+
+#: includes/emails/class.yith-ywraq-quote-status.php:264
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:319
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:311
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:346
+#: includes/emails/class.yith-ywraq-send-quote.php:346
+msgid "Email Description"
+msgstr "E-mail beschrijving"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:267
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:314
+msgid "You have received a request for a quote. The request is the following:"
+msgstr ""
+"Je hebt een verzoek voor prijsopgave ontvangen. Het verzoek is als volgt:"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:270
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:325
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:329
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:352
+#: includes/emails/class.yith-ywraq-send-quote.php:352
+msgid "Email type"
+msgstr "Type e-mail"
+
+#: includes/emails/class.yith-ywraq-quote-status.php:272
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:327
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:331
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:354
+#: includes/emails/class.yith-ywraq-send-quote.php:354
+msgid "Choose email format."
+msgstr "Kies het e-mail formaat."
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:40
+msgid "[YITH Request a Quote] Confirmation email for the customer"
+msgstr "[YITH Request a Quote] Bevestigings e-mail voor de klant"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:41
+msgid ""
+"This email is sent as confirmation when a user clicks on \"Request a quote\" "
+"button"
+msgstr ""
+"Deze e-mail wordt verstuurd als een gebruiker klikt op de “Prijsopgave "
+"aanvragen” knop"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:43
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:43
+msgid "Quote request"
+msgstr "Prijsopgave verzoek"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:44
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:44
+msgid "[Quote request]"
+msgstr "[Prijsopgave verzoek]"
+
+#. translators:placeholder is default subject.
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:293
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:284
+msgid ""
+"This field lets you edit email subject line. Leave it blank to use default "
+"subject text: <code>%s</code>. You can use {quote_number} as a placeholder "
+"that will show the quote number in the quote,<br>{quote_user} to show the "
+"customer's name, {quote_email} to show the customer's email"
+msgstr ""
+"Hiermee wijzig je het onderwerp van de e-mail. Laat leeg om de standaard "
+"onderwerp tekst te gebruiken: <code>%s</code>. Je kunt {quote_number} "
+"gebruiken als invulveld die het prijsopgavenummer toont in de prijsopgave, "
+"<br>{quote_user} om de klantnaam te tonen, en {quote_email} om de klant e-"
+"mail te tonen"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:298
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:319
+#: includes/emails/class.yith-ywraq-send-quote.php:325
+msgid "Bcc Recipient(s)"
+msgstr "Bcc ontvanger(s)"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:300
+msgid ""
+"Enter futher recipients (separated by commas) for this email. By default "
+"email to the customer."
+msgstr ""
+"Voer meerdere ontvangers in (gescheiden met komma´s) voor deze e-mail. De "
+"email wordt standaard verstuurt naar de klant."
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:305
+msgid "Enter additional recipients"
+msgstr "Voer aanvullende geadresseerden in"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:307
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:328
+#: includes/emails/class.yith-ywraq-send-quote.php:321
+msgid "Send a blind carbon copy to the administrator"
+msgstr "Stuur een verborgen carbon kopie naar de beheerder"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote-customer.php:322
+msgid "You have sent a quote request for the following products:"
+msgstr "Je hebt een prijsopgave verzoek ingediend voor de volgende producten:"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:40
+msgid "[YITH Request a Quote] Email to request a quote"
+msgstr "[YITH Request a Quote] E-mail naar prijsopgave aanvragen"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:41
+msgid "This email is sent when a user clicks on \"Request a quote\" button"
+msgstr ""
+"Deze e-mail wordt verstuurd als een gebruiker klikt op “Prijsopgave "
+"Aanvragen” knop"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:142
+msgid "There was a problem sending your request. Please try again...."
+msgstr ""
+"Er is een fout opgetreden bij het versturen van je verzoek. Probeer het "
+"nogmaals...."
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:317
+msgid "Link to quote request details to be shown in \"Request a Quote\" email"
+msgstr ""
+"Link naar prijsopgave aanvraag details weergegeven in “Prijsopgave "
+"aanvragen” e-mail"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:323
+msgid "Quote request details"
+msgstr "Prijsopgave aanvraag details"
+
+#: includes/emails/class.yith-ywraq-send-email-request-quote.php:324
+msgid "Quote creation page (admin)"
+msgstr "Prijsopgave aanmaken pagina (beheerder)"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:41
+msgid "[YITH Request a Quote] Reminder: expiring quote"
+msgstr "[YITH Request a Quote] Herinnering: te vervallen prijsopgave"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:42
+msgid ""
+"This email is sent when to the customer when the quote is going to expire."
+msgstr ""
+"Deze e-mail wordt verzonden naar de klant wanneer de prijsopgave bijna gaat "
+"vervallen."
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:44
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:45
+msgid "Reminder: expiring quote"
+msgstr "Herinnering: te vervallen prijsopgave"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:289
+msgid "Days (to pass) before sending the email: "
+msgstr "Dagen (die moeten passeren) voordat de e-mail wordt verzonden:"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:291
+msgid "Number of days before quote expiration to send the email"
+msgstr "Aantal dagen voor vervaldatum prijsopgave om e-mail te versturen"
+
+#. translators:placeholder is default subject.
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:314
+#: includes/emails/class.yith-ywraq-send-quote.php:314
+msgid ""
+"This field lets you modify the email subject line. Leave it blank to use the "
+"default subject text: <code>%s</code>. You can use {quote_number} as a "
+"placeholder that will show the quote number in the quote."
+msgstr ""
+"Hiermee wijzig je het onderwerp van de e-mail. Laat leeg om de "
+"standaardonderwerp tekst te gebruiken: <code>%s</code>. Je kunt "
+"{quote_number} gebruiken als invulveld die het prijsopgave nummer toont in "
+"de prijsopgave."
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:321
+msgid ""
+"Enter futher recipients (separated by commas) for this email. By default "
+"email to the customer"
+msgstr ""
+"Voer meerdere ontvangers in (gescheiden met komma´s) voor deze e-mail. "
+"Standaard e-mail naar de klant"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:326
+#: includes/emails/class.yith-ywraq-send-quote.php:319
+msgid "Send BCC copy"
+msgstr "Verstuur BCC kopie"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:340
+#: includes/emails/class.yith-ywraq-send-quote.php:340
+msgid "Email Title"
+msgstr "E-mail titel"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:343
+msgid "Expiring Proposal"
+msgstr "Aflopend voorstel"
+
+#: includes/emails/class.yith-ywraq-send-quote-reminder.php:349
+msgid ""
+"You have received this email because your quote request on our store is "
+"about to expire and will be no longer available. Our best proposal is the "
+"following:"
+msgstr ""
+"Je hebt deze e-mail ontvangen omdat je prijsopgave aanvraag in onze winkel "
+"bijna zal verlopen en niet langer beschikbaar zal zijn. Ons beste voorstel "
+"is het volgende:"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:41
+msgid "[YITH Request a Quote] Email with Quote"
+msgstr "[YITH Request a Quote] E-mail met prijsopgave"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:42
+msgid ""
+"This email is sent when an administrator performs the action \"Send the quote"
+"\" from Order Editor"
+msgstr ""
+"Deze e-mail wordt verzonden wanneer een beheerder de actie \"Verstuur de "
+"prijsopgave\" uitvoert vanaf de Bestelling Editor"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:44
+msgid "Our Proposal"
+msgstr "Ons voorstel"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:45
+msgid "[Quote]"
+msgstr "[Quote]"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:327
+msgid ""
+"Enter further recipients (separated by commas) for this email. By default "
+"email to the admin"
+msgstr ""
+"Verdere ontvangers invoeren voor deze e-mail (gescheiden door komma's). "
+"Standaard e-mail naar de beheerder"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:343
+msgid "Proposal"
+msgstr "Voorstel"
+
+#: includes/emails/class.yith-ywraq-send-quote.php:349
+msgid ""
+"You have received this email because you sent a quote request to our shop. "
+"The response to your request is the following:"
+msgstr ""
+"Je hebt deze e-mail ontvangen omdat je een prijsopgave aanvraag hebt "
+"verzonden naar onze winkel. Je ontvangt de volgende reactie:"
+
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:144
+msgid "Contact Form 7"
+msgstr "Contact Form 7"
+
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:161
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:779
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:191
+#: includes/forms/wpforms/ywraq-wpforms.php:162
+msgid "Create form"
+msgstr "Formulier aanmaken"
+
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:161
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:779
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:191
+#: includes/forms/wpforms/ywraq-wpforms.php:162
+msgid "Edit form"
+msgstr "Formulier bewerken"
+
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:169
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:186
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:787
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:804
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:199
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:216
+#: includes/forms/wpforms/ywraq-wpforms.php:170
+#: includes/forms/wpforms/ywraq-wpforms.php:187
+msgid "Form to display"
+msgstr "Formulier om weer te geven"
+
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:172
+#: includes/forms/contact-form-7/class.yith-ywraq-contact-form-7.php:189
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:790
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:807
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:202
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:219
+#: includes/forms/wpforms/ywraq-wpforms.php:173
+#: includes/forms/wpforms/ywraq-wpforms.php:190
+#: includes/forms/yit-contact-form/class.yith-ywraq-yit-contact-form.php:143
+msgid "Choose the form to display"
+msgstr "Kies het formulier om weer te geven"
+
+#: includes/forms/contact-form-7/functions.yith-ywraq-contact-form-7.php:53
+#: includes/forms/yit-contact-form/class.yith-ywraq-yit-contact-form.php:110
+msgid "Plugin not activated or not installed"
+msgstr "Plugin niet geactiveerd of niet geïnstalleerd"
+
+#: includes/forms/contact-form-7/functions.yith-ywraq-contact-form-7.php:64
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:693
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:260
+#: includes/forms/wpforms/ywraq-wpforms.php:146
+#: includes/forms/yit-contact-form/class.yith-ywraq-yit-contact-form.php:126
+msgid "No contact form found"
+msgstr "Geen contactformulier gevonden"
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:118
+msgid "Default Form"
+msgstr "Standaard formulier"
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:230
+msgid "This is a required field."
+msgstr "Dit is een verplicht veld."
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:231
+msgid "The mail you have entered seems to be wrong."
+msgstr "De mail die je hebt ingevoerd lijkt niet te kloppen."
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:232
+msgid "The file is greater than "
+msgstr "Het bestand is groter dan "
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:233
+msgid "This file type is unsupported. Valid extensions: "
+msgstr "Dit bestandstype wordt niet ondersteund. Geldige extensies:"
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:259
+#: includes/forms/default/class.yith-ywraq-default-form.php:302
+#: includes/forms/default/class.yith-ywraq-default-form.php:338
+#: includes/forms/default/class.yith-ywraq-default-form.php:371
+#: includes/forms/default/class.yith-ywraq-default-form.php:403
+msgid "required"
+msgstr "Verplicht"
+
+#. translators: 1. label.
+#. translators: Placeholder is the label of field.
+#: includes/forms/default/class.yith-ywraq-default-form.php:736
+#: includes/forms/default/class.yith-ywraq-default-form.php:829
+msgid "%s is required."
+msgstr "%s is verplicht"
+
+#. translators: 1. label.
+#: includes/forms/default/class.yith-ywraq-default-form.php:746
+msgid " %s needs a valid email address."
+msgstr " %s heeft geldig e-mailadres nodig."
+
+#. translators: 1. label.
+#: includes/forms/default/class.yith-ywraq-default-form.php:752
+msgid " %s is not a valid phone number."
+msgstr " %s is geen geldig telefoon nummer."
+
+#. translators: 1. label 2. max file size.
+#: includes/forms/default/class.yith-ywraq-default-form.php:759
+msgid " %1$s is greater than %2$s."
+msgstr " %1$s is groter dan %2$s."
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:949
+#: templates/emails/plain/request-quote.php:99
+#: templates/emails/request-quote.php:155
+msgid "Accepted"
+msgstr "Geaccepteerd"
+
+#: includes/forms/default/class.yith-ywraq-default-form.php:949
+#: templates/emails/plain/request-quote.php:99
+#: templates/emails/request-quote.php:155
+msgid "Not Accepted"
+msgstr "Niet geaccepteerd"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:39
+#: includes/forms/wpforms/ywraq-wpforms.php:225
+msgid "First Name"
+msgstr "Voornaam"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:50
+msgid "Last Name"
+msgstr "Achternaam"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:60
+#: includes/forms/default/functions.yith-ywraq-default-form.php:300
+#: views/panel/types/customer-request.php:33
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:71
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:629
+#: views/panel/types/customer-request.php:41
+msgid "Message"
+msgstr "Bericht"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:298
+msgid "No validation"
+msgstr "Geen validatie"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:299
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:637
+msgid "Phone"
+msgstr "Telefoon"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:301
+msgid "File"
+msgstr "Bestand"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:319
+msgid "First"
+msgstr "Eerste"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:320
+msgid "Last"
+msgstr "Laatste"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:321
+msgid "Wide"
+msgstr "Breedte"
+
+#: includes/forms/default/yit-plugin-default-form.php:103
+#: views/panel/types/default-form.php:218
+msgid "Add field"
+msgstr "Veld toevoegen"
+
+#: includes/forms/default/yit-plugin-default-form.php:104
+msgid "Edit field"
+msgstr "Veld aanpassen"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:240
+msgid "YITH Quote List"
+msgstr "YITH Prijsopgave lijst"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:533
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:611
+msgid "YITH WooCommerce Request a Quote Settings"
+msgstr "YITH WooCommerce Request a Quote instellingen"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:537
+msgid "This is the tooltip"
+msgstr "Dit is de tooltip"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:538
+msgid "This is the label"
+msgstr "Dit is het label"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:559
+msgid "Choose the field"
+msgstr "Kies het veld"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:614
+msgid "Name of user *"
+msgstr "Naam van de gebruiker *"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:617
+msgid "Choose what field should be used for the name"
+msgstr "Kies welk veld moet worden gebruikt voor de naam"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:621
+msgid "Email of user *"
+msgstr "E-mail van gebruiker *"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:624
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:632
+msgid "Choose what field should be used for the email"
+msgstr "Kies welk veld moet worden gebruikt voor de e-mail"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:640
+msgid "Choose what field should be used for the Phone"
+msgstr "Kies welk veld moet worden gebruikt voor de telefoon"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:645
+#: plugin-options/metabox/ywraq-metabox-order.php:63
+msgid "Billing Address"
+msgstr "Factuuradres"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:648
+msgid "Choose what field should be used for the Address"
+msgstr "Kies welk veld moet worden gebruikt voor het adres"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:653
+msgid "Shipping Address"
+msgstr "Verzendadres"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:656
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:663
+msgid "Choose what field should be used for the Shipping Address"
+msgstr "Kies welk veld moet worden gebruikt voor het verzendadres"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:660
+msgid "Product List"
+msgstr "Product lijst"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:680
+msgid "Plugin Gravity Forms not activated or not installed"
+msgstr "Plugin Gravity Forms zijn niet geactiveerd of niet geïnstalleerd"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:762
+msgid "Gravity Forms"
+msgstr "Gravity Forms"
+
+#: includes/forms/gravity-forms/ywraq-gravity-form-addons.php:851
+msgid "Component"
+msgstr "Component"
+
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:141
+msgid "Connect to"
+msgstr "Verbonden met"
+
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:275
+msgid "Ninja Forms"
+msgstr "Ninja Forms"
+
+#: includes/forms/ninja-forms/ywraq-ninja-forms.php:368
+#: includes/forms/wpforms/ywraq-wpforms.php:497
+msgid "Guest"
+msgstr "Gast"
+
+#: includes/forms/wpforms/ywraq-wpforms.php:120
+msgid "WPForms"
+msgstr "WPForms"
+
+#: includes/forms/wpforms/ywraq-wpforms.php:270
+msgid "Connect Last Name to WooCommerce field"
+msgstr "Achternaam verbinden aan WooCommerce veld"
+
+#: includes/forms/yit-contact-form/class.yith-ywraq-yit-contact-form.php:89
+msgid "YIT Contact Form"
+msgstr "YIT Contact Formulier"
+
+#: includes/forms/yit-contact-form/class.yith-ywraq-yit-contact-form.php:222
+msgid "An error has occurred. Please, contact site administrator."
+msgstr ""
+"Er is een fout opgetreden, neem contact op met de beheerder van de site."
+
+#: includes/functions.yith-request-quote.php:163
+msgid "All"
+msgstr "Alle"
+
+#: includes/functions.yith-request-quote.php:232
+msgid "Product added to the list!"
+msgstr "Product toegevoegd aan lijst!"
+
+#: includes/functions.yith-request-quote.php:235
+#: plugin-options/general/button-label-options.php:213
+msgid "Browse the list"
+msgstr "Bladeren in lijst"
+
+#: includes/functions.yith-request-quote.php:238
+msgid "Add to Quote"
+msgstr "Toevoegen aan prijsopgave"
+
+#: includes/functions.yith-request-quote.php:244
+#: plugin-options/quote/settings-options.php:163
+msgid "Accept"
+msgstr "Accepteren"
+
+#: includes/functions.yith-request-quote.php:247
+#: plugin-options/quote/settings-options.php:199
+msgid "Reject"
+msgstr "Afwijzen"
+
+#: includes/functions.yith-request-quote.php:379
+msgid "new"
+msgstr "nieuw"
+
+#: includes/functions.yith-request-quote.php:382
+msgid "pending"
+msgstr "in behandeling"
+
+#: includes/functions.yith-request-quote.php:385
+msgid "expired"
+msgstr "verlopen"
+
+#: includes/functions.yith-request-quote.php:391
+msgid "accepted"
+msgstr "geaccepteerd"
+
+#: includes/functions.yith-request-quote.php:769
+msgid "Your list is empty, add products to the list to send a request"
+msgstr ""
+"Je lijst is leeg, voeg nieuwe producten toe aan de lijst om een aanvraag te "
+"versturen"
+
+#: includes/functions.yith-request-quote.php:1133
+msgid "Billing"
+msgstr "Factuur"
+
+#: includes/functions.yith-request-quote.php:1140
+msgid "Shipping"
+msgstr "Verzend"
+
+#: includes/functions.yith-request-quote.php:1144
+msgid "Order Comments"
+msgstr "Andere opmerkingen"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:41
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:41
+msgid "Show products added to your list"
+msgstr "Toon de producten die zijn toegevoegd aan je lijst"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:43
+msgid "YITH WooCommerce Request a Quote List"
+msgstr "YITH WooCommerce Request a Quote List"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:143
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:158
+msgid "View quote list"
+msgstr "Bekijk prijsopgave lijst"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:157
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:178
+msgid "Title:"
+msgstr "Titel:"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:165
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:203
+msgid "Button Label:"
+msgstr "Knop Label:"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:177
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:224
+msgid "Show Thumbnail"
+msgstr "Toon Thumbnail"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:186
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:233
+msgid "Show Price"
+msgstr "Toon Prijs"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:195
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:242
+msgid "Show Quantity"
+msgstr "Toon Hoeveelheid"
+
+#: includes/widgets/class.yith-ywraq-list-quote-widget.php:204
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:251
+msgid "Show Variations"
+msgstr "Toon Variaties"
+
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:43
+msgid "YITH WooCommerce Mini Request a Quote List"
+msgstr "YITH WooCommerce Mini Request a Quote List"
+
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:186
+msgid "Item Name:"
+msgstr "Item Naam:"
+
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:194
+msgid "Item Plural Name:"
+msgstr "Item Meervoud Naam:"
+
+#: includes/widgets/class.yith-ywraq-mini-list-quote-widget.php:215
+msgid "Show widget title inside"
+msgstr "Toon widgettitel binnenin"
+
+#: init.php:70
+msgid ""
+"YITH Woocommerce Request A Quote is enabled but not effective. It requires "
+"WooCommerce in order to work."
+msgstr ""
+"YITH WooCommerce Request A Quote is ingeschakeld maar niet werkend. Het "
+"heeft WooCommerce nodig om te werken."
+
+#: plugin-options/general/button-label-options.php:66
+msgid "Button & Labels"
+msgstr "Knop & labels"
+
+#: plugin-options/general/button-label-options.php:72
+msgid "\"Add to quote\" style"
+msgstr "\"Toevoegen aan prijsopgave\" stijl"
+
+#: plugin-options/general/button-label-options.php:73
+msgid "Choose the style for the \"Add to quote\" button or link."
+msgstr "Kies de stijl voor de \"Toevoegen aan prijsopgave\" knop of link."
+
+#: plugin-options/general/button-label-options.php:78
+#: plugin-options/general/button-label-options.php:127
+#: plugin-options/gutenberg/blocks.php:204
+msgid "Button"
+msgstr "Knop"
+
+#: plugin-options/general/button-label-options.php:79
+#: plugin-options/general/button-label-options.php:128
+#: plugin-options/gutenberg/blocks.php:205
+msgid "Text Link"
+msgstr "Tekst link"
+
+#: plugin-options/general/button-label-options.php:85
+msgid "\"Add to quote\" colors"
+msgstr "\"Toevoegen aan prijsopgave\" kleuren"
+
+#: plugin-options/general/button-label-options.php:93
+#: plugin-options/general/button-label-options.php:142
+msgid "Background"
+msgstr "Achtergrond"
+
+#: plugin-options/general/button-label-options.php:98
+#: plugin-options/general/button-label-options.php:147
+msgid "Background hover"
+msgstr "Achtergrond hoveren"
+
+#: plugin-options/general/button-label-options.php:103
+#: plugin-options/general/button-label-options.php:152
+msgid "Text"
+msgstr "Tekst"
+
+#: plugin-options/general/button-label-options.php:108
+#: plugin-options/general/button-label-options.php:157
+msgid "Text Hover"
+msgstr "Tekst hoveren"
+
+#: plugin-options/general/button-label-options.php:121
+msgid "\"Request a quote\" style"
+msgstr "\"Toevoegen aan prijsopgave\" stijl"
+
+#: plugin-options/general/button-label-options.php:122
+msgid "Choose the style for the \"Request a quote\" button or link."
+msgstr "Kies de stijl voor de \"Toevoegen aan prijsopgave\" knop of link."
+
+#: plugin-options/general/button-label-options.php:134
+msgid "\"Request a quote\" colors"
+msgstr "\"Toevoegen aan prijsopgave\" kleuren"
+
+#: plugin-options/general/button-label-options.php:171
+msgid "\"Add to Quote\" label"
+msgstr "\"Toevoegen aan prijsopgave\" label"
+
+#: plugin-options/general/button-label-options.php:172
+msgid ""
+"Enter the label to show within the \"Add to quote\" button on a single "
+"product page."
+msgstr ""
+"Label tekst invoeren van de \"Toevoegen aan prijsopgave\" knop op de single "
+"product pagina."
+
+#: plugin-options/general/button-label-options.php:180
+msgid "\"Request a quote\" label"
+msgstr "\"Prijsopgave verzoeken\" knop"
+
+#: plugin-options/general/button-label-options.php:181
+msgid ""
+"Enter the text to show within the \"request a quote\" button on the Checkout "
+"page."
+msgstr ""
+"Tekst invoeren van de \"Prijsopgave verzoeken\" knop in de afrekenpagina. "
+
+#: plugin-options/general/button-label-options.php:189
+msgid "\"Product added to the list\" label"
+msgstr "\"Product is toegevoegd aan de lijst\" label"
+
+#: plugin-options/general/button-label-options.php:190
+msgid "Enter the label to show when a product is added to a quote list."
+msgstr ""
+"Label invoeren die wordt getoond wanneer een product is toegevoegd aan de "
+"prijsopgave lijst."
+
+#: plugin-options/general/button-label-options.php:194
+msgid "Product added to the list"
+msgstr "Product is toegevoegd aan de lijst"
+
+#: plugin-options/general/button-label-options.php:198
+msgid "\"Product already in the list\" label"
+msgstr "\"Product bevindt zich al in de lijst\" label"
+
+#: plugin-options/general/button-label-options.php:199
+msgid ""
+"Enter the label to show when a product is already in the quote request list."
+msgstr ""
+"Label invoeren die wordt getoond wanneer een product zich al in de "
+"prijsopgave lijst bevindt."
+
+#: plugin-options/general/button-label-options.php:203
+msgid "This product is already in your quote request list."
+msgstr "Dit product is al toegevoegd aan de prijsopgave verzoek lijst."
+
+#: plugin-options/general/button-label-options.php:208
+msgid "\"Browse the list\" label"
+msgstr "\"Zoeken in lijst\" label"
+
+#: plugin-options/general/button-label-options.php:209
+msgid ""
+"Enter the text to show in the link that redirects users to the quote request "
+"list."
+msgstr ""
+"Tekst invoeren die wordt getoond in de link die de klant doorstuurt naar de "
+"prijsopgave verzoek lijst"
+
+#: plugin-options/general/button-label-options.php:217
+msgid "Loader style"
+msgstr "Lader stijl"
+
+#: plugin-options/general/button-label-options.php:218
+msgid "Choose to use the default loader or upload a custom one."
+msgstr "Kies een standaardlader of upload een aangepaste lader."
+
+#: plugin-options/general/button-label-options.php:223
+#: plugin-options/request/form-options.php:37
+msgid "Default"
+msgstr "Standaard"
+
+#: plugin-options/general/button-label-options.php:224
+msgid "Upload a custom loader"
+msgstr "Aangepaste lader uploaden"
+
+#: plugin-options/general/button-label-options.php:230
+msgid "Loader"
+msgstr "Lader"
+
+#: plugin-options/general/button-label-options.php:231
+msgid "Upload a custom loader."
+msgstr "Aangepaste lader uploaden."
+
+#: plugin-options/general/button-label-options.php:244
+msgid "Enable AJAX Loading"
+msgstr "AJAX laden inschakelen"
+
+#: plugin-options/general/button-label-options.php:245
+msgid "Load any cacheable quote item via AJAX"
+msgstr "Laad elke cacheable prijsopgave item via AJAX"
+
+#: plugin-options/general/settings-options.php:30
+msgid "Show \"Add to quote\" button to:"
+msgstr "Toon \"toevoegen aan prijsopgave\" knop aan:"
+
+#: plugin-options/general/settings-options.php:31
+msgid ""
+"Choose to show the quote button to all users or only to logged or guest "
+"users."
+msgstr ""
+"Bepaal of je de prijsopgave knop wilt tonen aan alle gebruikers, alleen "
+"ingelogde gebruikers of gast gebruikers."
+
+#: plugin-options/general/settings-options.php:36
+msgid "All users"
+msgstr "Alle gebruikers"
+
+#: plugin-options/general/settings-options.php:37
+msgid "Only logged users"
+msgstr "Alleen ingelogde gebruikers"
+
+#: plugin-options/general/settings-options.php:38
+msgid "Only guest users"
+msgstr "Alleen gast gebruikers"
+
+#: plugin-options/general/settings-options.php:44
+msgid "Selected user roles that can see the \"Add to quote\" button:"
+msgstr ""
+"Geselecteerde gebruikersrollen die de \"Toevoegen aan prijsopgave\" knop "
+"kunnen zien:"
+
+#: plugin-options/general/settings-options.php:45
+msgid ""
+"Choose to show the quote button to all users or only to specific user roles."
+msgstr ""
+"Bepaal of je de prijsopgave knop wilt tonen aan alle gebruikers of alleen "
+"aan specifieke gebruikersrollen."
+
+#: plugin-options/general/settings-options.php:50
+msgid "All user roles"
+msgstr "Alle gebruikersrollen"
+
+#: plugin-options/general/settings-options.php:51
+msgid "Only specific user roles"
+msgstr "Alleen specifieke gebruikersrollen"
+
+#: plugin-options/general/settings-options.php:61
+msgid "User roles that can see the \"Add to quote\" button:"
+msgstr ""
+"Gebruikersrollen die de \"Toevoegen aan prijsopgave\" knop kunnen zien:"
+
+#: plugin-options/general/settings-options.php:62
+msgid "Choose the user roles that can see the \"Add to quote\" button."
+msgstr ""
+"Bepaal welke gebruikersrollen de \"Toevoegen aan prijsopgave\" knop kunnen "
+"zien."
+
+#: plugin-options/general/settings-options.php:78
+msgid "Show \"Add to quote\" on:"
+msgstr "\"Toevoegen aan prijsopgave\" tonen op:"
+
+#: plugin-options/general/settings-options.php:79
+msgid ""
+"Choose how to manage the Exclusion List: if you choose \"All products\" then "
+"all products will show the \"Add to quote\" button. If you choose \"Product "
+"in the Exclusion List only\" then only those added to the list will display "
+"\"Add to quote\""
+msgstr ""
+"Bepaal hoe je de uitzonderingen lijst wilt beheren: als je kiest voor \"Alle "
+"producten\" dan zullen alle producten een \"Toevoegen aan prijsopgave\" knop "
+"tonen. Als je kiest voor \"Alleen producten in de uitzonderingen lijst\" dan "
+"zullen alleen de producten toegevoegd aan de lijst een \"Toevoegen aan "
+"prijsopgave\" knop tonen."
+
+#: plugin-options/general/settings-options.php:84
+msgid "All products (except the ones in the Exclusion List)"
+msgstr "Alle producten (behalve de producten in de uitzonderingen lijst)"
+
+#: plugin-options/general/settings-options.php:85
+msgid "Product in the Exclusion List only."
+msgstr "Alleen producten in de uitzonderingen lijst."
+
+#: plugin-options/general/settings-options.php:91
+msgid "\"Add to quote\" in out of stock products:"
+msgstr "\"Toevoegen aan prijsopgave\" bij producten die niet op voorraad zijn:"
+
+#: plugin-options/general/settings-options.php:92
+msgid ""
+"Choose how to manage the \"Add to quote\" button on out of stock products."
+msgstr ""
+"Bepaal hoe je de \"Toevoegen aan prijsopgave\" knop wilt beheren op "
+"producten die niet op voorraad zijn."
+
+#: plugin-options/general/settings-options.php:97
+msgid "Show \"Add to quote\" in all products (also out of stock)"
+msgstr ""
+"\"Toevoegen aan prijsopgave\" tonen in alle producten (ook die niet op "
+"voorraad zijn)"
+
+#: plugin-options/general/settings-options.php:98
+msgid "Show \"Add to quote\" only on out of stock products"
+msgstr ""
+"\"Toevoegen aan prijsopgave\" alleen tonen op producten die niet op voorraad "
+"zijn"
+
+#: plugin-options/general/settings-options.php:99
+msgid "Hide \"Add to quote\" on out of stock products"
+msgstr ""
+"\"Toevoegen aan prijsopgave\" verbergen op producten die niet op voorraad "
+"zijn"
+
+#: plugin-options/general/settings-options.php:105
+msgid "Show \"Add to quote\" on single product pages"
+msgstr "\"Toevoegen aan prijsopgave\" tonen op single product pagina's"
+
+#: plugin-options/general/settings-options.php:106
+msgid "Enable to show the \"Add to quote\" button on single product pages."
+msgstr ""
+"Inschakelen om de \"Toevoegen aan prijsopgave\" knop te tonen op single "
+"product pagina's."
+
+#: plugin-options/general/settings-options.php:114
+msgid "\"Add to quote\" position on single product page"
+msgstr "\"Toevoegen aan prijsopgave\" positie op single product pagina"
+
+#: plugin-options/general/settings-options.php:115
+msgid ""
+"Choose where to show the \"Add to quote\" button on single product pages."
+msgstr ""
+"Bepaal waar je de \"Toevoegen aan prijsopgave\" knop wilt tonen in single "
+"product pagina's."
+
+#: plugin-options/general/settings-options.php:120
+msgid "Inline with \"Add to cart\""
+msgstr "In lijn met \"Toevoegen aan winkelwagen\""
+
+#: plugin-options/general/settings-options.php:121
+msgid "Underneath \"Add to cart\" button"
+msgstr "Onder 'Toevoegen aan winkelwagen\" knop"
+
+#: plugin-options/general/settings-options.php:131
+msgid "Hide \"Add to cart\" buttons"
+msgstr "“Toevoegen aan winkelwagen” knop verbergen"
+
+#: plugin-options/general/settings-options.php:132
+msgid "Enable to hide the \"Add to cart\" buttons on all products."
+msgstr ""
+"Inschakelen om de \"Toevoegen aan winkelwagen\" knoppen te verbergen op alle "
+"producten."
+
+#: plugin-options/general/settings-options.php:141
+msgid "Hide prices"
+msgstr "Prijzen verbergen"
+
+#: plugin-options/general/settings-options.php:142
+msgid "Enable to hide prices on all products."
+msgstr "Inschakelen om prijzen te verbergen op alle producten."
+
+#: plugin-options/general/settings-options.php:152
+msgid "Show \"Add to quote\" in other WooCommerce pages"
+msgstr "\"Toevoegen aan prijsopgave\" tonen in andere WooCommerce pagina's"
+
+#: plugin-options/general/settings-options.php:153
+msgid ""
+"Enable to show the \"Add to quote\" button in category pages, shop pages, "
+"etc."
+msgstr ""
+"Inschakelen om de \"Toevoegen aan prijsopgave\" knop te tonen in categorie "
+"pagina's, winkelpagina's, etc."
+
+#: plugin-options/general/settings-options.php:161
+msgid "Show \"Add to quote\" in WooCommerce Blocks"
+msgstr "\"Toevoegen aan prijsopgave\" tonen in WooCommerce Blocks"
+
+#: plugin-options/general/settings-options.php:162
+msgid ""
+"Enable to show the \"Add to quote\" button in WooCommerce Gutenberg Blocks."
+msgstr ""
+"Inschakelen om de \"Toevoegen aan prijsopgave\" knop te tonen in WooCommerce "
+"Gutenberg Blocks."
+
+#: plugin-options/general/settings-options.php:170
+msgid "Show \"Add to quote\" on the Checkout page"
+msgstr "\"Toevoegen aan prijsopgave\" tonen in afrekenpagina"
+
+#: plugin-options/general/settings-options.php:171
+msgid ""
+"Enable to show the \"Add to quote\" button on the Checkout page. This option "
+"lets your users convert the cart content into a quote request. We suggest "
+"enabling this option only if users are not automatically directed to the "
+"quote page."
+msgstr ""
+"Inschakelen om de knop \"Toevoegen aan prijsopgave\" op de afrekenpagina "
+"weer te geven. Met deze optie kunnen je gebruikers de inhoud van de "
+"winkelwagen omzetten in een prijsopgave verzoek. We raden aan deze optie "
+"alleen in te schakelen als gebruikers niet automatisch naar de prijsopgave "
+"verzoek pagina worden geleid."
+
+#: plugin-options/general/settings-options.php:179
+msgid "After click on \"Add to quote\" the user:"
+msgstr "Na het klikken op de \"Toevoegen aan prijsopgave' knop:"
+
+#: plugin-options/general/settings-options.php:180
+msgid ""
+"Choose what happens after the user clicks on the \"Add to quote\" button."
+msgstr ""
+"Bepaal wat er gebeurt nadat de gebruiker op de \"Toevoegen aan prijsopgave\" "
+"knop klikt."
+
+#: plugin-options/general/settings-options.php:185
+msgid "Sees a link to access the quote request list"
+msgstr ""
+"Ziet de gebruiker een link die toegang geeft tot de prijsopgave verzoek lijst"
+
+#: plugin-options/general/settings-options.php:186
+msgid "Is automatically redirected to the quote request list."
+msgstr ""
+"Wordt de gebruiker automatisch doorgestuurd naar de prijsopgave verzoek "
+"lijst."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:71
+msgid "Billing Vat"
+msgstr "Factuur BTW"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:130
+msgid "Quote options"
+msgstr "Prijsvoorstel opties"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:136
+#: plugin-options/metabox/ywraq-metabox.php:25
+msgid "Settings"
+msgstr "Instellingen"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:145
+msgid "Customer's request:"
+msgstr "Klantverzoek:"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:165
+msgid "Additional email content"
+msgstr "Aanvullende e-mail inhoud"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:174
+#: plugin-options/metabox/ywraq-metabox-order.php:182
+#: plugin-options/metabox/ywraq-metabox-order.php:190
+msgid "Customer's additional field"
+msgstr "Aanvullend veld klant"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:200
+msgid "Quote general options"
+msgstr "Algemene prijsvoorstel opties"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:205
+msgid "Show custom text in email content"
+msgstr "Toon aangepaste tekst in e-mail inhoud"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:207
+msgid "Enable to add custom messages to the default email template."
+msgstr ""
+"Inschakelen om een aangepast bericht toe te voegen aan de standaard e-mail "
+"template."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:213
+msgid "Custom text before product list:"
+msgstr "Aangepaste tekst vóór productlijst:"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:215
+msgid ""
+"Enter a custom message to show before the product list in the quote email."
+msgstr ""
+"Aangepast bericht invoeren om te tonen vóór de productlijst in de "
+"prijsvoorstel e-mail."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:225
+msgid "Custom text after product list:"
+msgstr "Aangepaste tekst na productlijst:"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:227
+msgid ""
+"Enter a custom message to show after the product list in the quote email."
+msgstr ""
+"Aangepast bericht invoeren om te tonen na de productlijst in de "
+"prijsvoorstel e-mail."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:237
+msgid "Upload an optional Attachment"
+msgstr "Optionele bijlage uploaden"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:239
+msgid "Upload a file to attach to the quote email."
+msgstr "Bestand uploaden om toe te voegen aan de prijsvoorstel e-mail."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:246
+msgid "Set a specific expiry date for this quote"
+msgstr "Specifieke vervaldatum voor dit prijsvoorstel"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:250
+msgid "Enable if you want to set a specific expiry date for this quote."
+msgstr ""
+"Inschakelen als je een specifieke vervaldatum wilt instellen voor dit "
+"prijsvoorstel."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:251
+msgid "This will override the \"Quote options\" settings."
+msgstr "Dit zal de \"Prijsopgave opties\" instellingen overschrijven."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:258
+msgid "This quote will expire on"
+msgstr "Dit prijsvoorstel vervalt op"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:259
+msgid "Choose an expiry date for this quote."
+msgstr "Bepaal een vervaldatum voor het prijsvoorstel"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:270
+msgid "Message to show in \"My account > Quote detail\""
+msgstr "Bericht om te tonen in \"Mijn account > Prijsopgave detail\""
+
+#: plugin-options/metabox/ywraq-metabox-order.php:272
+msgid ""
+"Enter an optional message to show in the customer's  \"My account > Quote "
+"detail\" page."
+msgstr ""
+"Optioneel bericht invoeren om te tonen in de \"Mijn account > Prijsopgave "
+"detail\" pagina."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:278
+msgid "Quote payment options"
+msgstr "Betaaloptie voor prijsvoorstel"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:283
+msgid "Override quote payment options"
+msgstr "Prijsvoorstel betalingsopties overschrijven"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:285
+msgid ""
+"Enable to set specific quote payment options for this quote. It will "
+"override the quote payment options in the general settings."
+msgstr ""
+"Inschakelen om een specifieke betaalmethode in te stellen voor het betalen "
+"van dit prijsvoorstel. Het overschrijft de betaalmethode voor "
+"prijsvoorstellen in de algemene instellingen."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:291
+#: plugin-options/quote/payment-options.php:29
+msgid "Redirect the user to \"Pay for Quote\" page"
+msgstr "Gebruiker doorsturen naar \"Betalen voor prijsvoorstel\" pagina"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:295
+msgid ""
+"If billing and shipping fields are filled, you can send the customer to "
+"\"Pay for Quote\" Page."
+msgstr ""
+"Als factuur- en verzendvelden zijn ingevuld, kun je de klant doorsturen naar "
+"de \"Betalen voor prijsvoorstel\" pagina."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:296
+#: plugin-options/quote/payment-options.php:33
+msgid ""
+"In this page, neither billing nor shipping information will be requested."
+msgstr ""
+"Op deze pagina, zal noch om factuur- noch om verzendinformatie worden "
+"gevraagd."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:297
+msgid ""
+"If billing and shipping are empty, the user will be redirect to the default "
+"Checkout page."
+msgstr ""
+"Als factuur- en verzendvelden leeg zijn, zal de gebruiker worden "
+"doorverwezen naar de standaard afrekenpagina."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:308
+msgid ""
+"Override checkout fields with the billing and shipping info of this order"
+msgstr ""
+"Afrekenvelden overschrijven met de factuur- en verzendinformatie van deze "
+"bestelling"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:311
+msgid ""
+"Choose whether to override the billing and shipping checkout fields of this "
+"order."
+msgstr ""
+"Bepaal of je de factuur- en verzendvelden tijdens afrekenen wilt "
+"overschrijven."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:314
+#: plugin-options/quote/payment-options.php:51
+msgid "Do not override billing and shipping info"
+msgstr "Factuur- en verzendinformatie niet overschrijven"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:315
+#: plugin-options/quote/payment-options.php:52
+msgid "Override billing and shipping info"
+msgstr "Factuur- en verzendinformatie overschrijven"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:316
+#: plugin-options/quote/payment-options.php:53
+msgid "Override billing info"
+msgstr "Factuurinformatie overschrijven"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:317
+#: plugin-options/quote/payment-options.php:54
+msgid "Override shipping info"
+msgstr "Verzendinformatie overschrijven"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:327
+#: plugin-options/quote/payment-options.php:59
+msgid "Override shipping costs"
+msgstr "Verzendkosten overschrijven"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:329
+msgid ""
+"Enable if you want to apply the shipping costs applied in this quote and not "
+"the default shipping."
+msgstr ""
+"Inschakelen als je de verzendkosten wilt toepassen die in deze offerte zijn "
+"toegevoegd en niet de standaardverzending."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:339
+#: plugin-options/quote/payment-options.php:69
+msgid "Lock the editing of checkout fields"
+msgstr "Blokkeer het wijzigen van velden tijdens afrekenen"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:341
+msgid "If enabled, the customer will be not able to edit the checkout fields."
+msgstr ""
+"Indien ingeschakeld, zal de klant de afrekenvelden niet kunnen wijzigen."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:354
+msgid "Set an expiration date for this quote"
+msgstr "Vervaldatum instellen voor deze prijsopgave"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:370
+msgid "Check quote before sending"
+msgstr "Controleer prijsvoorstel v'o'or versturen"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:376
+msgid "Send a test email to:"
+msgstr "Test e-mail sturen naar:"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:377
+msgid "The email has been sent."
+msgstr "De e-mail is verzonden."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:377
+msgid "Please add a valid email address."
+msgstr "Een geldig e-mailadres invoeren."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:377
+msgid ""
+"Send a test email to check the content of the quote before sending it to the "
+"customer."
+msgstr ""
+"Stuur een teste-mail om te controleren of de inhoud van het prijsvoorstel "
+"goed is, voordat je hem naar de klant stuurt."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:387
+msgid "Send email"
+msgstr "E-mail versturen"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:403
+msgid "See a PDF preview"
+msgstr "Bekijk een PDF voorbeeld"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:404
+msgid "Click to see a PDF preview of this quote."
+msgstr "Klik om een PDF voorbeeld te zien van dit prijsvoorstel."
+
+#: plugin-options/metabox/ywraq-metabox-order.php:407
+msgid "PDF preview"
+msgstr "PDF voorbeeld"
+
+#: plugin-options/metabox/ywraq-metabox-order.php:421
+msgid "Send Quote"
+msgstr "Verstuur de prijsopgave"
+
+#: plugin-options/metabox/ywraq-metabox.php:19
+msgid "Single Product Settings for quote requests"
+msgstr "Single product instellingen voor prijsopgave verzoeken"
+
+#: plugin-options/metabox/ywraq-metabox.php:30
+msgid "\"Add to quote\" button"
+msgstr "“Toevoegen aan prijsopgave” knop"
+
+#: plugin-options/metabox/ywraq-metabox.php:31
+msgid "Exclude this product from showing \"Add to quote\" button"
+msgstr "Voor dit product geen “Toevoegen aan prijsopgave” knop tonen"
+
+#: plugin-options/quote/endpoint-options.php:23
+msgid "Quote options in \"My Account\""
+msgstr "Prijsopgave opties in \"Mijn account\""
+
+#: plugin-options/quote/endpoint-options.php:29
+msgid "Quotes endpoint label"
+msgstr "Prijsopgaven endpoint label"
+
+#: plugin-options/quote/endpoint-options.php:30
+msgid ""
+"Enter the text to identify the \"Quotes\" endpoint in the user's \"My Account"
+"\" page."
+msgstr ""
+"Tekst invoeren voor het \"Prijsopgaven\"  endpoint in de \"Mijn account\" "
+"pagina van de gebruiker"
+
+#: plugin-options/quote/endpoint-options.php:38
+msgid "Additional label for the \"New quote requests\" status"
+msgstr "Aanvullend label voor de \"Nieuwe prijsopgave verzoeken\" status"
+
+#: plugin-options/quote/endpoint-options.php:39
+msgid "Enter an optional text to show near the \"New quote request\" status."
+msgstr ""
+"Optionele tekst invoeren om te tonen naast de \"Nieuw prijsopgave verzoek\" "
+"status."
+
+#: plugin-options/quote/endpoint-options.php:47
+msgid "Default text to show in all new quotes requests"
+msgstr "Standaard tekst om weer te geven in alle nieuwe prijsopgave verzoeken"
+
+#: plugin-options/quote/endpoint-options.php:48
+msgid "Enter an additional text to show in My Account, in all new quotes."
+msgstr ""
+"Aanvullende tekst invoeren om te tonen in mijn account, in alle nieuwe "
+"prijsopgave verzoeken."
+
+#: plugin-options/quote/endpoint-options.php:53
+msgid ""
+"Hi, and thank you for your request.\n"
+"We usually reply to all quote requests in 3 working days.\n"
+"Feel free to contact our Customer Service if you need additional info or "
+"help.\n"
+"\n"
+"Regards,\n"
+"Site name staff"
+msgstr ""
+"Hoi, bedankt voor je prijsopgave verzoek.\n"
+"We beantwoorden je verzoek binnen 3 werkdagen.\n"
+"Mocht het nodig zijn kun je altijd contact opnemen met onze klantenservice "
+"voor aanvullende vragen.\n"
+"\n"
+"Met vriendelijke groet,\n"
+"Site naam team"
+
+#: plugin-options/quote/endpoint-options.php:65
+msgid "Hide product prices in all new quote details"
+msgstr "Productprijzen verbergen in alle nieuwe prijsopgave details"
+
+#: plugin-options/quote/endpoint-options.php:66
+msgid ""
+"Enable to hide the product prices in the new quote requests in \"My Account"
+"\"."
+msgstr ""
+"Inschakelen om productprijzen te verbergen in nieuwe prijsopgave verzoeken "
+"in \"Mijn account\"."
+
+#: plugin-options/quote/endpoint-options.php:75
+msgid "Show \"Reorder\" button on \"My Account\" page"
+msgstr "Toon \"Opnieuw bestellen\" knop in de \"Mijn account\" pagina"
+
+#: plugin-options/quote/endpoint-options.php:76
+msgid "Enable to show the button order again on \"My Account\" page"
+msgstr ""
+"Inschakelen om de knop 'opnieuw bestellen' te tonen in de \"Mijn account\" "
+"pagina"
+
+#: plugin-options/quote/endpoint-options.php:84
+msgid "\"Reorder\" label"
+msgstr "\"Opnieuw bestellen\" label"
+
+#: plugin-options/quote/endpoint-options.php:85
+#: plugin-options/request/page-options.php:149
+#: plugin-options/request/page-options.php:171
+msgid "Enter the button's label."
+msgstr "Knoplabel invoeren."
+
+#: plugin-options/quote/payment-options.php:23
+msgid "Quote Payment"
+msgstr "Prijsvoorstel betaling"
+
+#: plugin-options/quote/payment-options.php:24
+msgid ""
+"These options apply to all new quote requests, but can be overridden on the "
+"quote detail page."
+msgstr ""
+"Deze opties worden toegepast op alle nieuwe prijsopgave verzoeken, maar "
+"kunnen worden overschreven op in de prijsvoorstel detail pagina."
+
+#: plugin-options/quote/payment-options.php:32
+msgid ""
+"If billing and shipping fields are filled, you can send the customer to the "
+"\"Pay for Quote\" Page."
+msgstr ""
+"Als verzend- en factuurvelden gevuld zijn, kun je de klant doorsturen naar "
+"de \"Prijsvoorstel betalen\" pagina."
+
+#: plugin-options/quote/payment-options.php:34
+msgid ""
+"If billing and shipping are empty, the user will be redirected to the "
+"default Checkout page."
+msgstr ""
+"Als verzend- en factuurvelden leeg zijn, wordt de gebruiker doorgestuurd "
+"naar de standaard afreken pagina."
+
+#: plugin-options/quote/payment-options.php:43
+msgid ""
+"Override checkout fields with the billing and shipping info of all orders"
+msgstr ""
+"Afrekenvelden overschrijven met de verzend- en factuurinformatie voor alle "
+"bestellingen"
+
+#: plugin-options/quote/payment-options.php:48
+msgid ""
+"Choose whether to override the billing and shipping checkout fields of all "
+"orders."
+msgstr ""
+"Bepaal of je de verzend- en factuuradres afrekenvelden wilt overschrijven "
+"voor alle bestellingen."
+
+#: plugin-options/quote/payment-options.php:63
+msgid ""
+"Enable if you want to apply the shipping costs applied in the quote, and not "
+"the default shipping costs."
+msgstr ""
+"Inschakelen als je verzendkosten wilt toepassen op het prijsvoorstel, en "
+"niet de standaard verzendkosten wilt gebruiken."
+
+#: plugin-options/quote/payment-options.php:73
+msgid "If enabled, the customer can not edit the checkout fields."
+msgstr "Indien ingeschakeld, kan de klant de afreken-velden niet bewerken."
+
+#: plugin-options/quote/pdf-options.php:23
+msgid "Quote PDF"
+msgstr "Prijsvoorstel PDF"
+
+#: plugin-options/quote/pdf-options.php:29
+msgid "Allow quotes to be downloaded as PDF"
+msgstr "Toestaan dat prijsvoorstellen worden gedownload als PDF"
+
+#: plugin-options/quote/pdf-options.php:30
+msgid ""
+"If enabled, users can download the quote in a PDF version from \"My Account"
+"\"."
+msgstr ""
+"Indien ingeschakeld kunnen gebruikers het prijsvoorstel downloaden in een "
+"PDF versie vanaf \"Mijn account\"."
+
+#: plugin-options/quote/pdf-options.php:37
+msgid "PDF file name"
+msgstr "Bestandsnaam PDF"
+
+#: plugin-options/quote/pdf-options.php:38
+msgid ""
+"Enter a name to identify the PDF quote. Customers will see this name when "
+"they download or open the file. It is possible to use %quote_number% to use "
+"the number of the quote and %rand% to add a random number."
+msgstr ""
+"Naam invoeren voor het PDF prijsvoorstel. De klant ziet deze naam wanneer ze "
+"de PDF downloaden of openen. Het is mogelijk om %quote_number% te gebruiken "
+"voor het tonen van het prijsvoorstel nummer, en %rand% als je een "
+"willekeurig nummer wilt toevoegen."
+
+#: plugin-options/quote/pdf-options.php:45
+msgid "Enable pagination in PDF"
+msgstr "Paginering in PDF inschakelen"
+
+#: plugin-options/quote/pdf-options.php:46
+msgid ""
+"Enable to add pagination numbers at the end of the PDF quote, if the quote "
+"has more pages."
+msgstr ""
+"Inschakelen om paginering nummers toe te voegen onderaan het PDF "
+"prijsvoorstel, als het prijsvoorstel meerdere pagina's heeft."
+
+#: plugin-options/quote/pdf-options.php:53
+msgid "Attach a PDF version to the quote email"
+msgstr "PDF versie toevoegen aan de prijsvoorstel e-mail"
+
+#: plugin-options/quote/pdf-options.php:54
+msgid "If enabled, users can download a PDF version of the quotes."
+msgstr ""
+"Indien ingeschakeld, kunnen gebruikers een PDF versie downloaden van de "
+"prijsvoorstellen."
+
+#: plugin-options/quote/pdf-options.php:67
+msgid "PDF Layout"
+msgstr "PDF Lay-out"
+
+#: plugin-options/quote/pdf-options.php:73
+msgid "PDF layout based on a"
+msgstr "PDF lay-out gebaseerd op een"
+
+#: plugin-options/quote/pdf-options.php:74
+msgid "Table allows adding content to the HTML table."
+msgstr "Tabel staat toe dat inhoud wordt toegevoegd aan HTML tabel."
+
+#: plugin-options/quote/pdf-options.php:74
+msgid ""
+"DIV replaces the HTML table with DIVs (use this to avoid some issues with "
+"pagination)."
+msgstr ""
+"DIV vervangt de HTML tabel met DIVs (gebruik dit om enkele problemen met "
+"paginering te voorkomen)."
+
+#: plugin-options/quote/pdf-options.php:79
+msgid "Table"
+msgstr "Tabel"
+
+#: plugin-options/quote/pdf-options.php:80
+msgid "DIV"
+msgstr "DIV"
+
+#: plugin-options/quote/pdf-options.php:87
+msgid "Logo"
+msgstr "Logo"
+
+#: plugin-options/quote/pdf-options.php:88
+msgid "Upload a logo to identify your shop in PDF quote"
+msgstr "Logo uploaden om je bedrijf te identificeren in het PDF prijsvoorstel"
+
+#: plugin-options/quote/pdf-options.php:96
+msgid "Sender Info text PDF quote"
+msgstr "Informatie afzender tekst PDF prijsvoorstel"
+
+#: plugin-options/quote/pdf-options.php:97
+msgid "Enter sender information that will be shown in the PDF quote"
+msgstr ""
+"Informatie afzender invoeren, welke wordt weergegeven in het PDF "
+"prijsvoorstel"
+
+#: plugin-options/quote/pdf-options.php:105
+msgid "Show quote author"
+msgstr "Auteur prijsopgave tonen"
+
+#: plugin-options/quote/pdf-options.php:106
+msgid "Enable to show information about the user that sent the quote"
+msgstr ""
+"Inschakelen om informatie te tonen over de gebruiker die de prijsopgave "
+"heeft verzonden"
+
+#: plugin-options/quote/pdf-options.php:114
+msgid "In product table show this info:"
+msgstr "Toon de volgende info in de producttabel:"
+
+#: plugin-options/quote/pdf-options.php:115
+msgid "Choose the information to show in the product list."
+msgstr "Bepaal welke informatie wordt getoond in de productlijst."
+
+#: plugin-options/quote/pdf-options.php:141
+msgid "Hide \"Total Price\" row"
+msgstr "\"Totale prijs\" rij verbergen"
+
+#: plugin-options/quote/pdf-options.php:142
+msgid "Enable to hide the \"Total Price\" row in the product list."
+msgstr ""
+"Inschakelen om de \"Totale prijs\" rij te verbergen in de productlijst."
+
+#: plugin-options/quote/pdf-options.php:150
+msgid "Show \"Accept | Reject\" links"
+msgstr "Toon \"Accepteren | Afwijzen\" links"
+
+#: plugin-options/quote/pdf-options.php:151
+msgid "Enable to add the link to accept or reject the quote into the PDF."
+msgstr ""
+"Inschakelen voor het toevoegen van de link voor het accepteren of afwijzen "
+"van het prijsvoorstel  in de PDF."
+
+#: plugin-options/quote/pdf-options.php:151
+msgid ""
+"To show both links be sure to enable also the option in \"Quote option\" tab."
+msgstr ""
+"Om beide links te tonen, zorg ervoor dat je ook de optie inschakelt in het "
+"\"Prijsopgave optie\" tabblad."
+
+#: plugin-options/quote/pdf-options.php:159
+msgid "Optional text in PDF quote footer"
+msgstr "Optionele tekst in PDF prijsvoorstel footer"
+
+#: plugin-options/quote/pdf-options.php:160
+msgid ""
+"Enter an additional text content to show in the footer area of the PDF Quote."
+msgstr ""
+"Een aanvullende tekst invoeren om te tonen in het footer gebied van het PDF "
+"prijsvoorstel."
+
+#: plugin-options/quote/pdf-options.php:168
+msgid "Hide product list in the email content when a PDF quote is attached"
+msgstr ""
+"Productlijst verbergen in e-mail inhoud wanneer PDF prijsvoorstel is "
+"bijgevoegd"
+
+#: plugin-options/quote/pdf-options.php:169
+msgid ""
+"Hide product list in the content if the PDF version is attached to the email."
+msgstr ""
+"Productlijst verbergen in de inhoud, als de PDF versie is bijgevoegd aan de "
+"e-mail."
+
+#: plugin-options/quote/settings-options.php:42
+msgid "Set an expiry time for quotes"
+msgstr "Vervaltijd instellen voor prijsvoorstellen"
+
+#: plugin-options/quote/settings-options.php:43
+msgid "Enable if you want set an expiry time for all quotes sent."
+msgstr ""
+"Inschakelen als je een vervaltijd wilt invoeren voor alle verstuurde "
+"prijsvoorstellen."
+
+#: plugin-options/quote/settings-options.php:51
+msgid "All quote will expire after"
+msgstr "Alle prijsvoorstellen vervallen na"
+
+#: plugin-options/quote/settings-options.php:52
+msgid "Choose after how many days quotes will expire."
+msgstr "Bepaal na hoeveel dagen het prijsvoorstel vervalt."
+
+#: plugin-options/quote/settings-options.php:66
+msgid "days"
+msgstr "dagen"
+
+#: plugin-options/quote/settings-options.php:78
+msgid "Strikethrough on original prices on discounted quote"
+msgstr "Originele prijs doorhalen bij afgeprijsde prijsopgave"
+
+#: plugin-options/quote/settings-options.php:79
+msgid ""
+"Enable to show the original price with a strikethrough if a discounted price "
+"is shown on all quotes."
+msgstr ""
+"Inschakelen om de oorspronkelijke prijs doorgestreept te tonen, wanneer een "
+"kortingsprijs wordt weergegeven op alle prijsopgaven."
+
+#: plugin-options/quote/settings-options.php:87
+msgid "Add default shipping fee to quote"
+msgstr "Standaard verzendkosten toevoegen aan prijsvoorstel"
+
+#: plugin-options/quote/settings-options.php:88
+msgid "Enable to add default shipping cost to the quote."
+msgstr ""
+"Inschakelen om aangepaste verzendkosten toe te voegen aan de prijsopgave."
+
+#: plugin-options/quote/settings-options.php:96
+msgid "Enable the option to add multiple shipping costs"
+msgstr "Optie voor toevoegen van meerdere verzendkosten inschakelen"
+
+#: plugin-options/quote/settings-options.php:97
+msgid ""
+"If enabled, it will be possible to manually add more shipping costs by the "
+"admin which will show as a total at checkout."
+msgstr ""
+"Indien ingeschakeld, is het mogelijk om handmatig meer verzendkosten toe te "
+"voegen door de beheerder, welke worden getoond als een totaal tijdens het "
+"afrekenen."
+
+#: plugin-options/quote/settings-options.php:105
+msgid "Generate and send quotes automatically"
+msgstr "Prijsvoorstellen automatisch genereren en versturen"
+
+#: plugin-options/quote/settings-options.php:106
+msgid ""
+"Enable to send an automatic quote with product prices. This option is useful "
+"if you hide prices in your shop and want to send a quote with all prices "
+"only to users that sends a quote request."
+msgstr ""
+"Inschakelen om een automatisch prijsvoorstel met productprijzen te sturen. "
+"Deze optie is bruikbaar als je prijzen verbergt in je winkel en een "
+"prijsvoorstel wilt sturen met alle prijzen, alleen naar gebruikers die en "
+"prijsopgave verzoek hebben verzonden."
+
+#: plugin-options/quote/settings-options.php:115
+msgid "Send automatically the quote after"
+msgstr "Stuur het prijsvoorstel automatisch na"
+
+#: plugin-options/quote/settings-options.php:116
+msgid "Choose when to send the quote automatically."
+msgstr "Kies wanneer het prijsvoorstel automatisch wordt verzonden"
+
+#: plugin-options/quote/settings-options.php:130
+msgid "Minutes"
+msgstr "Minuten"
+
+#: plugin-options/quote/settings-options.php:131
+msgid "Hours"
+msgstr "Uren"
+
+#: plugin-options/quote/settings-options.php:132
+msgid "Days"
+msgstr "Dagen"
+
+#: plugin-options/quote/settings-options.php:145
+msgid "Show \"Accept\" button on quote"
+msgstr "Toon \"Accepteren\" knop op prijsopgave"
+
+#: plugin-options/quote/settings-options.php:146
+msgid ""
+"Enable to show the \"Accept\" button in the email received by the user and "
+"in \"My Account\" page."
+msgstr ""
+"Inschakelen om de \"Accepteren\" knop te tonen in de e-mail die wordt "
+"ontvangen door de gebruiker en in \"Mijn account\" pagina."
+
+#: plugin-options/quote/settings-options.php:154
+msgid "\"Accept\" label"
+msgstr "\"Accepteren\" label"
+
+#: plugin-options/quote/settings-options.php:155
+#: plugin-options/quote/settings-options.php:191
+#: plugin-options/request/page-options.php:114
+#: plugin-options/request/page-options.php:211
+msgid "Enter the button's label"
+msgstr "Knop label invoeren"
+
+#: plugin-options/quote/settings-options.php:167
+msgid "Redirect after accepting quote:"
+msgstr "Doorsturen na accepteren prijsopgave:"
+
+#: plugin-options/quote/settings-options.php:168
+msgid ""
+"Once a user clicked the \"Accept\" link, choose to which page the user will "
+"be redirected."
+msgstr ""
+"Zodra een gebruiker op de \"Accepteren\" link klikt, bepaal naar welke "
+"pagina de gebruiker wordt doorgestuurd."
+
+#: plugin-options/quote/settings-options.php:182
+msgid "Show \"Reject\" button on quote"
+msgstr "Toon \"Afwijzen\" knop op prijsopgave"
+
+#: plugin-options/quote/settings-options.php:183
+msgid ""
+"Enable to show the \"Reject\" button in the email received by the user and "
+"in \"My Account\" page."
+msgstr ""
+"Inschakelen om de \"Afwijzen\" knop te tonen in de e-mail die wordt "
+"ontvangen door de gebruiker en in \"Mijn account\" pagina."
+
+#: plugin-options/quote/settings-options.php:190
+msgid "\"Reject\" label"
+msgstr "\"Afwijzen\" label"
+
+#: plugin-options/quote/settings-options.php:202
+msgid "Block cart content after accepting a quote"
+msgstr "Blokkeer winkelwageninhoud na het accepteren van het prijsvoorstel"
+
+#: plugin-options/quote/settings-options.php:203
+msgid ""
+"If enabled, the user that accept a quote can't add additional products to "
+"the cart or change items quantity."
+msgstr ""
+"Indien ingeschakeld, kan de gebruiker die het prijsvoorstel heeft "
+"geaccepteerd geen aanvullende producten toevoegen aan de winkelwagen of de "
+"hoeveelheid wijzigen."
+
+#: plugin-options/quote/settings-options.php:228
+msgid "Accepted quote payment gateways"
+msgstr "Betaalmethoden voor geaccepteerd prijsvoorstel"
+
+#: plugin-options/request/form-options.php:22
+msgid "Request quote form"
+msgstr "Prijsopgave verzoek formulier"
+
+#: plugin-options/request/form-options.php:28
+msgid "Choose the form to show in \"Request quote\" page"
+msgstr "Kies het formulier om te tonen in de \"Prijsopgave verzoek\" pagina"
+
+#: plugin-options/request/form-options.php:29
+msgid ""
+"Choose the form to show to request quote details. You can also add Contact "
+"Form 7, Gravity Form, Ninja forms or WPForms, which must be installed and "
+"activated."
+msgstr ""
+"Kies het formulier voor het weergeven van prijsopgave details. Je kunt ook "
+"gebruik maken van Contact Form 7, Gravity Form, Ninja forms of WPForms, "
+"welke moeten zijn geïnstalleerd en geactiveerd."
+
+#: plugin-options/request/form-options.php:79
+msgid "User registration"
+msgstr "Gebruikersregistratie"
+
+#: plugin-options/request/form-options.php:80
+msgid "Choose whether to register a user or make this option."
+msgstr ""
+"Bepaal of een gebruiker zich moet registreren of deze optie moet nemen."
+
+#: plugin-options/request/form-options.php:85
+msgid "Don't show a registration option in this form"
+msgstr "Geen registratie optie tonen in dit formulier"
+
+#: plugin-options/request/form-options.php:86
+msgid "Show an optional checkbox to allow registration"
+msgstr "Toon een optioneel keuzevakje dat registratie toestaat"
+
+#: plugin-options/request/form-options.php:87
+msgid "Force user registration"
+msgstr "Forceer gebruikersregistratie"
+
+#: plugin-options/request/form-options.php:98
+msgid "Add a reCAPTCHA to the default form"
+msgstr "Voeg een reCAPTCHA toe aan het standaardformulier"
+
+#: plugin-options/request/form-options.php:115
+msgid "Site key"
+msgstr "Site key"
+
+#: plugin-options/request/form-options.php:116
+msgid "Enter the reCAPTCHA site key"
+msgstr "reCAPTCHA site key invoeren"
+
+#: plugin-options/request/form-options.php:128
+msgid "Secret key"
+msgstr "Secret key"
+
+#: plugin-options/request/form-options.php:129
+msgid "Enter reCAPTCHA secret key"
+msgstr "reCAPTCHA secret key invoeren"
+
+#: plugin-options/request/form-options.php:142
+msgid "Autocomplete Form"
+msgstr "Formulier automatisch invullen"
+
+#: plugin-options/request/form-options.php:143
+msgid ""
+"If enabled, the fields connected to WooCommerce will be filled automatically."
+msgstr ""
+"Indien ingeschakeld, zullen de velden die zijn gelinkt aan WooCommerce "
+"automatisch worden gevuld."
+
+#: plugin-options/request/form-options.php:156
+msgid "Date picker format"
+msgstr "Datum prikker format"
+
+#: plugin-options/request/form-options.php:157
+msgid "Choose the format for the date picker in the default form."
+msgstr "Kies het formaat van de datumprikker in het standaardformulier."
+
+#: plugin-options/request/form-options.php:170
+msgid "Time picker format"
+msgstr "Tijd selecteren formaat"
+
+#: plugin-options/request/form-options.php:171
+msgid "Choose the format for the time picker in default form."
+msgstr "Kies het formaat van weergeven van de tijd in het standaardformulier."
+
+#: plugin-options/request/page-options.php:22
+msgid "\"Request quote\" page options"
+msgstr "\"Prijsopgave verzoek\" pagina opties"
+
+#: plugin-options/request/page-options.php:27
+msgid "\"Request a quote\" page"
+msgstr "\"Prijsopgave verzoek\" pagina"
+
+#: plugin-options/request/page-options.php:30
+msgid ""
+"Choose from this list the page on which users will see the list of products "
+"added to the quote and send the request."
+msgstr ""
+"Kies uit deze lijst de pagina waarop gebruikers de lijst met producten zien "
+"die zijn toegevoegd aan de prijsopgave, en vanwaar het verzoek kan worden "
+"verzonden."
+
+#: plugin-options/request/page-options.php:31
+msgid ""
+"Please note: if you choose a page different from the default one (request "
+"quote) you need to insert"
+msgstr ""
+"Let op: als je een andere pagina kiest dan de standaard pagina (prijsopgave "
+"verzoek) moet je het volgende invoegen"
+
+#: plugin-options/request/page-options.php:32
+msgid "in the page the following shortcode: [yith_ywraq_request_quote] "
+msgstr "in de pagina: [yith_ywraq_request_quote] shortcode"
+
+#: plugin-options/request/page-options.php:50
+msgid "Create a page"
+msgstr "Pagina aanmaken"
+
+#: plugin-options/request/page-options.php:55
+msgid "Page Layout"
+msgstr "Pagina lay-out"
+
+#: plugin-options/request/page-options.php:56
+msgid "Choose the layout for \"Request a quote\" page."
+msgstr "Kies de lay-out voor de \"Prijsopgave\" pagina."
+
+#: plugin-options/request/page-options.php:61
+msgid "Product list on left side, form on right side"
+msgstr "Productlijst links, formulier rechts"
+
+#: plugin-options/request/page-options.php:62
+msgid "Product list above, form below"
+msgstr "Productlijst boven, formulier onder"
+
+#: plugin-options/request/page-options.php:68
+msgid "Show form even with empty list"
+msgstr "Toon formulier ook bij lege lijst"
+
+#: plugin-options/request/page-options.php:69
+msgid ""
+"Enable to show the form in request quote page also with an empty list of "
+"products."
+msgstr ""
+"Inschakelen als je een formulier wilt tonen in de prijsopgave verzoek "
+"pagina, ook wanneer de productlijst leeg is."
+
+#: plugin-options/request/page-options.php:77
+msgid "Title before form"
+msgstr "Titel boven formulier"
+
+#: plugin-options/request/page-options.php:78
+msgid "Enter an optional title to show above the form"
+msgstr "Optionele titel invoeren die wordt getoond boven het formulier"
+
+#: plugin-options/request/page-options.php:87
+msgid "In product table, show:"
+msgstr "In producttabel, toon:"
+
+#: plugin-options/request/page-options.php:88
+msgid "Choose which info to show in the product table."
+msgstr "Kies welke informatie je wilt tonen in de producttabel"
+
+#: plugin-options/request/page-options.php:93
+msgid "Products images"
+msgstr "Productafbeeldingen"
+
+#: plugin-options/request/page-options.php:94
+msgid "Products prices"
+msgstr "Product prijzen"
+
+#: plugin-options/request/page-options.php:95
+msgid "Products SKU"
+msgstr "Product SKU"
+
+#: plugin-options/request/page-options.php:96
+#: templates/emails/quote-table.php:52
+#: templates/emails/request-quote-table.php:60
+#: templates/pdf/quote-table-div.php:66 templates/pdf/quote-table.php:70
+#: templates/request-quote-table.php:89 templates/request-quote-table.php:188
+#: templates/request-quote-table.php:363
+msgid "Quantity"
+msgstr "Hoeveelheid"
+
+#: plugin-options/request/page-options.php:97
+msgid "Total amount of single products"
+msgstr "Totale hoeveelheid van single producten"
+
+#: plugin-options/request/page-options.php:98
+msgid "Total amount of all products"
+msgstr "Totale hoeveelheid van alle producten"
+
+#: plugin-options/request/page-options.php:104
+msgid "Show \"Return to Shop\" button"
+msgstr "Toon “Terugkeren naar winkel” knop"
+
+#: plugin-options/request/page-options.php:105
+msgid "Enable to show the \"Return to shop\" button."
+msgstr "Inschakelen om de \"Verder winkelen\" knop te tonen."
+
+#: plugin-options/request/page-options.php:113
+msgid "\"Return to Shop\" label"
+msgstr "\"Verder winkelen\" label"
+
+#: plugin-options/request/page-options.php:122
+#: plugin-options/request/page-options.php:219
+msgid "Return to Shop"
+msgstr "Terugkeren naar winkel"
+
+#: plugin-options/request/page-options.php:126
+#: plugin-options/request/page-options.php:223
+msgid "\"Return to Shop\" URL"
+msgstr "“Terugkeren naar winkel” URL"
+
+#: plugin-options/request/page-options.php:127
+#: plugin-options/request/page-options.php:224
+msgid "Enter the URL to assign to the button."
+msgstr "URL invoeren die wordt toegewezen aan de knop"
+
+#: plugin-options/request/page-options.php:139
+msgid "Show \"Update List\" button"
+msgstr "Toon \"Lijst bijwerken\" knop"
+
+#: plugin-options/request/page-options.php:140
+msgid "Enable to show the \"Update list\" button."
+msgstr "Inschakelen om de \"Lijst bijwerken\" knop te tonen."
+
+#: plugin-options/request/page-options.php:148
+msgid "\"Update List\" label"
+msgstr "\"Lijst bijwerken\" label"
+
+#: plugin-options/request/page-options.php:157
+msgid "Update List"
+msgstr "Lijst bijwerken"
+
+#: plugin-options/request/page-options.php:161
+msgid "Show \"Clear list\" button"
+msgstr "Toon \"Lijst legen\" knop"
+
+#: plugin-options/request/page-options.php:162
+msgid "Enable to show the \"Clear list\" button."
+msgstr "Inschakelen om de \"Lijst legen\" knop te tonen"
+
+#: plugin-options/request/page-options.php:170
+msgid "\"Clear List\" label"
+msgstr "\"Lijst legen\" label"
+
+#: plugin-options/request/page-options.php:183
+msgid "After request sending, show:"
+msgstr "Na het verzenden van de prijsopgave, toon:"
+
+#: plugin-options/request/page-options.php:184
+msgid "Choose what to show after a quote request has been sent."
+msgstr "Bepaal wat wordt getoond nadat het prijsopgave verzoek is verzonden."
+
+#: plugin-options/request/page-options.php:189
+msgid "A simple text message"
+msgstr "Een simpel tekstbericht"
+
+#: plugin-options/request/page-options.php:190
+msgid "A detail page of quote request"
+msgstr "Een detail pagina van het prijsopgave verzoek"
+
+#: plugin-options/request/page-options.php:191
+msgid "A specific \"Thank you\" page"
+msgstr "Een specifieke \"Bedankt\" pagina"
+
+#: plugin-options/request/page-options.php:197
+msgid "Text to show after request sending"
+msgstr "Tekst om te tonen na het verzenden van het prijsopgave verzoek"
+
+#: plugin-options/request/page-options.php:198
+msgid ""
+"Choose what message to show to the user after the request is sent. It is "
+"possible to use %quote_number% to show the link to the quote details."
+msgstr ""
+"Kies welk bericht wordt getoond aan de gebruiker nadat het verzoek is "
+"verzonden. Het is mogelijk om %quote_number% te gebruiken om de link naar de "
+"prijsopgave details te tonen."
+
+#: plugin-options/request/page-options.php:202
+msgid ""
+"Your request has been sent successfully. You can see details at: "
+"%quote_number%"
+msgstr ""
+"Je verzoek is succesvol verzonden. Je kunt de details zien in: %quote_number%"
+
+#: plugin-options/request/page-options.php:210
+msgid "“Return to shop” label after request sending"
+msgstr "\"Verder winkelen\" Label nadat prijsopgave verzoek is verzonden"
+
+#: plugin-options/request/page-options.php:236
+msgid "Choose the \"Thank you\" page"
+msgstr "Kies de \"Bedankt\" pagina"
+
+#: plugin-options/request/page-options.php:237
+msgid "Choose the page to show to the user after the request is sent."
+msgstr ""
+"Bepaal welke pagina wordt getoond aan de gebruiker nadat het prijsopgave "
+"verzoek is verzonden."
+
+#. translators: number of quote.
+#: templates/emails/change-status.php:41
+msgid "The Proposal #%s has been accepted"
+msgstr "Voorstel #%s is geaccepteerd"
+
+#. translators: number of quote.
+#: templates/emails/change-status.php:48
+msgid "The Proposal #%s has been rejected."
+msgstr "Voorstel #%s is afgewezen."
+
+#: templates/emails/change-status.php:54
+#: templates/emails/request-quote-customer.php:58
+#: templates/emails/request-quote.php:52
+msgid "You can see details here:"
+msgstr "Je kunt de details hier raadplegen:"
+
+#. translators: number of quote .
+#: templates/emails/plain/change-status.php:25
+msgid "The Proposal #%d has been accepted"
+msgstr "Voorstel #%d is geaccepteerd"
+
+#. translators: number of quote and reason .
+#: templates/emails/plain/change-status.php:28
+msgid "The Proposal #%1$d has been rejected. %2$s"
+msgstr "Voorstel #%1$d is afgewezen. %2$s"
+
+#. translators: email title and quote number.
+#. translators: Email title and number of quote.
+#: templates/emails/plain/quote-reminder.php:19
+#: templates/emails/plain/quote.php:19
+msgid "%1$s n. %2$d"
+msgstr "%1$s n. %2$d"
+
+#. translators: date of quote.
+#. translators: Request a quote date.
+#: templates/emails/plain/quote-reminder.php:23
+#: templates/emails/plain/quote.php:23
+msgid "Request date: %s"
+msgstr "Datum aanvraag: %s"
+
+#. translators: expiration date of quote.
+#. translators: Expiration date.
+#: templates/emails/plain/quote-reminder.php:27
+#: templates/emails/plain/quote.php:27
+msgid "Expiration date: %s"
+msgstr "Vervaldatum: %s"
+
+#: templates/emails/plain/quote-reminder.php:90
+#: templates/emails/plain/quote.php:90
+#: templates/emails/plain/request-quote.php:38
+#: templates/emails/quote-reminder.php:109 templates/emails/quote.php:106
+#: templates/emails/request-quote.php:60 templates/myaccount/view-quote.php:367
+#: templates/quote-preview.php:244
+msgid "Customer's details"
+msgstr "Klant details"
+
+#: templates/emails/plain/quote-reminder.php:92
+#: templates/emails/plain/quote.php:92
+#: templates/emails/plain/request-quote-customer.php:40
+#: templates/emails/plain/request-quote.php:40
+#: templates/emails/quote-reminder.php:112 templates/emails/quote.php:109
+#: templates/myaccount/view-quote.php:404 templates/quote-preview.php:270
+msgid "Name:"
+msgstr "Naam:"
+
+#: templates/emails/plain/quote-reminder.php:96
+#: templates/emails/plain/quote.php:96 templates/myaccount/view-quote.php:407
+#: templates/quote-preview.php:273
+msgid "Company:"
+msgstr "Bedrijf:"
+
+#: templates/emails/plain/quote-reminder.php:100
+#: templates/emails/plain/quote.php:100 templates/myaccount/view-quote.php:413
+#: templates/quote-preview.php:278
+msgid "Address:"
+msgstr "Adres:"
+
+#: templates/emails/plain/quote-reminder.php:104
+#: templates/emails/plain/quote.php:104 templates/myaccount/view-quote.php:417
+#: templates/quote-preview.php:282
+msgid "City:"
+msgstr "Stad:"
+
+#: templates/emails/plain/quote-reminder.php:108
+#: templates/emails/plain/quote.php:108 templates/myaccount/view-quote.php:421
+#: templates/quote-preview.php:286
+msgid "Postcode:"
+msgstr "Postcode:"
+
+#: templates/emails/plain/quote-reminder.php:118
+#: templates/emails/plain/quote.php:118
+msgid "State:"
+msgstr "Provincie:"
+
+#: templates/emails/plain/quote-reminder.php:125
+#: templates/emails/plain/quote.php:125 templates/myaccount/view-quote.php:433
+#: templates/quote-preview.php:298
+msgid "Country:"
+msgstr "Land:"
+
+#: templates/emails/plain/quote-reminder.php:129
+#: templates/emails/plain/quote.php:129
+#: templates/emails/plain/request-quote-customer.php:42
+#: templates/emails/plain/request-quote.php:42
+#: templates/emails/quote-reminder.php:118 templates/emails/quote.php:115
+#: templates/myaccount/view-quote.php:437 templates/quote-preview.php:302
+msgid "Email:"
+msgstr "E-mail:"
+
+#: templates/emails/plain/quote-reminder.php:133
+#: templates/emails/plain/quote.php:133 templates/emails/quote-reminder.php:130
+#: templates/emails/quote.php:127
+msgid "Billing Phone:"
+msgstr "Factuur telefoonnummer:"
+
+#: templates/emails/plain/quote-reminder.php:138
+#: templates/emails/plain/quote.php:138 templates/emails/quote-reminder.php:124
+#: templates/emails/quote.php:121
+msgid "Billing VAT:"
+msgstr "Factuur BTW:"
+
+#: templates/emails/plain/request-quote-customer.php:33
+#: templates/emails/request-quote-customer.php:65
+msgid "Your message"
+msgstr "Je bericht"
+
+#: templates/emails/plain/request-quote-customer.php:38
+#: templates/emails/request-quote-customer.php:68
+msgid "Your details"
+msgstr "Je details"
+
+#: templates/emails/plain/request-quote-customer.php:91
+#: templates/emails/plain/request-quote.php:91
+msgid "No"
+msgstr "Nee"
+
+#: templates/emails/plain/request-quote-customer.php:105
+#: templates/emails/plain/request-quote.php:110
+#: templates/emails/request-quote.php:178
+msgid "Customer's additional fields"
+msgstr "Extra velden klant"
+
+#: templates/emails/plain/request-quote.php:33
+#: templates/emails/request-quote.php:57
+msgid "Customer's message"
+msgstr "Bericht klant"
+
+#: templates/emails/quote-reminder.php:46
+msgid "in"
+msgstr "in"
+
+#: templates/emails/quote-reminder.php:52 templates/emails/quote.php:49
+msgid "Request date"
+msgstr "Datum aanvraag"
+
+#: templates/emails/quote-reminder.php:56 templates/emails/quote.php:53
+#: templates/pdf/quote-header.php:147
+msgid "Expiration date"
+msgstr "Vervaldatum"
+
+#: templates/emails/quote-table.php:47
+#: templates/emails/request-quote-table.php:57
+msgid "Preview"
+msgstr "Voorbeeld"
+
+#: templates/emails/quote-table.php:54
+#: templates/emails/request-quote-table.php:62
+#: templates/pdf/quote-table-div.php:69 templates/pdf/quote-table.php:76
+#: templates/request-quote-table.php:92 templates/request-quote-table.php:194
+msgid "Subtotal"
+msgstr "Subtotaal"
+
+#: templates/emails/request-quote-customer.php:167
+msgid "Your additional fields"
+msgstr "Je aanvullende velden"
+
+#: templates/emails/request-quote-table.php:203
+#: templates/request-quote-table.php:422
+msgid "Total:"
+msgstr "Totaal:"
+
+#: templates/emails/request-quote-table.php:210
+#: templates/request-quote-table.php:429
+msgid "includes"
+msgstr "bevat"
+
+#: templates/myaccount/my-quotes.php:49
+msgid "My Quotes"
+msgstr "Mijn prijsopgaven"
+
+#: templates/myaccount/my-quotes.php:58
+msgid "Quote number"
+msgstr "Prijsopgave nummer"
+
+#: templates/myaccount/my-quotes.php:93
+msgid "Order Number"
+msgstr "Bestellingnummer"
+
+#: templates/myaccount/my-quotes.php:109
+msgid "Pay Now"
+msgstr "Nu betalen"
+
+#: templates/myaccount/my-quotes.php:128
+msgid "No quote request available."
+msgstr "Geen prijsopgave aanvragen beschikbaar."
+
+#: templates/myaccount/view-quote.php:91 templates/quote-preview.php:42
+msgid "This Quote was deleted by administrator."
+msgstr "Deze prijsopgave is verwijderd door de beheerder."
+
+#: templates/myaccount/view-quote.php:114
+msgid "< Back to quote list"
+msgstr "< Terug naar prijsopgave lijst"
+
+#. translators: Number of quote.
+#. translators: number of quote.
+#: templates/myaccount/view-quote.php:120 templates/quote-preview.php:81
+msgid "Quote #%d details"
+msgstr "Prijsopgave #%d details"
+
+#: templates/myaccount/view-quote.php:128 templates/quote-preview.php:91
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/myaccount/view-quote.php:133 templates/quote-preview.php:96
+msgid "Request date:"
+msgstr "Prijsopgave datum:"
+
+#: templates/myaccount/view-quote.php:136 templates/quote-preview.php:99
+msgid "Status:"
+msgstr "Status:"
+
+#: templates/myaccount/view-quote.php:141 templates/quote-preview.php:104
+msgid "Quote expires on:"
+msgstr "Prijsopgave vervalt op:"
+
+#: templates/myaccount/view-quote.php:148
+msgid "Checkout"
+msgstr "Afrekenen"
+
+#: templates/myaccount/view-quote.php:197
+msgid "Customer reason:"
+msgstr "Reden van de klant:"
+
+#: templates/myaccount/view-quote.php:208 templates/quote-preview.php:112
+msgid "Product in your request"
+msgid_plural "Products in your request"
+msgstr[0] "Product in je prijsopgave"
+msgstr[1] "Producten in je prijsopgave"
+
+#: templates/myaccount/view-quote.php:210 templates/quote-preview.php:114
+msgid "Quote Total"
+msgstr "Prijsopgave totaal"
+
+#: templates/myaccount/view-quote.php:338
+msgid "Reject Quote."
+msgstr "Prijsopgave afwijzen."
+
+#: templates/myaccount/view-quote.php:347
+#: templates/request-quote-message.php:45
+msgid "Please feel free to enter here your reason or provide us your feedback:"
+msgstr ""
+"Wij verzoeken je vriendelijk je redenen en je feedback met ons te delen:"
+
+#: templates/myaccount/view-quote.php:357
+#: templates/request-quote-message.php:48
+msgid "Reject the quote"
+msgstr "Prijsopgave afwijzen"
+
+#: templates/myaccount/view-quote.php:428 templates/quote-preview.php:293
+msgid "State/Province:"
+msgstr "Provincie:"
+
+#: templates/myaccount/view-quote.php:442 templates/quote-preview.php:306
+msgid "Telephone:"
+msgstr "Telefoonnummer:"
+
+#: templates/myaccount/view-quote.php:446 templates/quote-preview.php:310
+msgid "VAT:"
+msgstr "BTW:"
+
+#: templates/myaccount/view-quote.php:476 templates/quote-preview.php:339
+msgid "Message:"
+msgstr "Bericht:"
+
+#: templates/myaccount/view-quote.php:485 templates/quote-preview.php:348
+msgid "Admin reply:"
+msgstr "Reactie beheerder:"
+
+#: templates/pdf/quote-footer.php:33
+msgid "Page"
+msgstr "Pagina"
+
+#: templates/pdf/quote-header.php:79
+msgid "From"
+msgstr "Van"
+
+#: templates/pdf/quote-header.php:110
+msgid "Customer"
+msgstr "Klant"
+
+#: templates/pdf/quote-header.php:137
+msgid "Date created"
+msgstr "Aanmaakdatum"
+
+#: templates/pdf/quote-table-div.php:63 templates/pdf/quote-table.php:64
+msgid "Unit Price"
+msgstr "Eenheidsprijs"
+
+#: templates/quote-cross-sells.php:17
+msgid "You may be interested in&hellip;"
+msgstr "Je bent misschien ook geïnteresseerd in&hellip;"
+
+#: templates/request-quote-default-form.php:58
+msgid "Create an account?"
+msgstr "Een account aanmaken?"
+
+#: templates/request-quote-default-form.php:86
+msgid "Send Your Request"
+msgstr "Verstuur je aanvraag"
+
+#. translators: quote number.
+#: templates/request-quote-message.php:34
+msgid "You are about to reject the quote #%d"
+msgstr "Je staat op het punt prijsopgave #%d af te wijzen"
+
+#: templates/request-quote-table.php:86 templates/request-quote-table.php:180
+#: templates/request-quote-table.php:354 templates/request-quote-table.php:391
+msgid "Price"
+msgstr "Prijs"
+
+#: templates/request-quote-table.php:255
+#: templates/widgets/mini-quote-list.php:93 templates/widgets/quote-list.php:67
+msgid "Remove this item"
+msgstr "Dit item verwijderen"
+
+#: templates/request-quote.php:34
+msgid "You do not have access to this page"
+msgstr "Je hebt geen toegang tot deze pagina"
+
+#: templates/widgets/mini-quote-list.php:77 templates/widgets/quote-list.php:50
+msgid "No products in the list"
+msgstr "Geen producten in de lijst"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:51
+msgid "+ Add exclusion"
+msgstr "+ Uitsluiting toevoegen"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:81
+msgid "Remove item"
+msgstr "Item verwijderen"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:83
+msgid "This item will be removed from the list."
+msgstr "Dit item zal worden verwijderd van de lijst."
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:85
+#: views/panel/types/default-form.php:341
+#: views/panel/types/default-form.php:348
+msgid "Do you wish to continue?"
+msgstr "Wil je doorgaan?"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:93
+msgid "Exclusion type"
+msgstr "Type uitsluiting"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:106
+msgid "Choose if you want to add a product, a category or a tag."
+msgstr "Bepaal of je een product, een categorie of een tag wilt toevoegen."
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:111
+msgid "Choose products to add"
+msgstr "Kies de producten die je wilt toevoegen"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:120
+msgid "Search product..."
+msgstr "Product zoeken..."
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:128
+msgid "Choose the products to add to the exclusion list"
+msgstr "Selecteer de producten die je wilt toevoegen aan de uitsluitingenlijst"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:133
+msgid "Choose categories to add"
+msgstr "Kies de categorieën die je wilt toevoegen"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:142
+msgid "Search category..."
+msgstr "Categorie zoeken..."
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:150
+msgid "Choose the categories to add to the exclusion list"
+msgstr ""
+"Selecteer de categorieën die je wilt toevoegen aan de uitsluitingenlijst"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:155
+msgid "Choose tags to add"
+msgstr "Kies de tags die je wilt toevoegen"
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:164
+msgid "Search tag..."
+msgstr "Tag zoeken..."
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:172
+msgid "Choose the tags to add to the exclusion list"
+msgstr "Selecteer de tags die je wilt toevoegen aan de uitsluitingenlijst"
+
+#: views/panel/custom-tabs/ywraq-request-list-table.php:30
+msgid "Quote requests"
+msgstr "Prijsopgave verzoeken"
+
+#: views/panel/custom-tabs/ywraq-request-list-table.php:44
+msgid "+ Add quote"
+msgstr "+ Prijsvoorstel toevoegen"
+
+#: views/panel/custom-tabs/ywraq-request-list-table.php:49
+msgid "Export CSV"
+msgstr "CSV exporteren"
+
+#: views/panel/types/default-form.php:220
+msgid "Restore Default"
+msgstr "Herstellen naar standaard"
+
+#: views/panel/types/default-form.php:337
+msgid "Remove field"
+msgstr "Veld verwijderen"
+
+#: views/panel/types/default-form.php:339
+msgid "This field will be removed from the form."
+msgstr "Dit veld zal worden verwijderd van het formulier."
+
+#: views/panel/types/default-form.php:344
+msgid "Restore default"
+msgstr "Herstellen naar standaard"
+
+#: views/panel/types/default-form.php:346
+msgid ""
+"All fields will be removed from the form and will be replaced with the "
+"default form fields."
+msgstr ""
+"Alle velden zullen worden verwijderd van het formulier en worden vervangen "
+"door de standaard formulier velden."
+
+#: views/panel/types/default-form.php:425
+msgid "This field is already defined"
+msgstr "Dit veld is al gedefinieerd"
+
+#: views/panel/types/default-form.php:428
+msgid "This field is required"
+msgstr "Dit is een verplicht veld"
+
+#. Description of the plugin/theme
+msgid ""
+"The <code><strong>YITH WooCommerce Request A Quote</strong></code> plugin "
+"lets your customers ask for an estimate of a list of products they are "
+"interested into. It allows hiding price and/or add to cart button so that "
+"your customers can request a quote on every product page. <a href=\"https://"
+"yithemes.com/\" target=\"_blank\">Get more plugins for your e-commerce shop "
+"on <strong>YITH</strong></a>."
+msgstr ""
+"Met de <code><strong>YITH WooCommerce Request A Quote</strong></code> plugin "
+"kunnen je klanten vragen om een ​​prijsopgave van een lijst met producten "
+"waarin ze geïnteresseerd zijn. Je kunt de prijs en/of de winkelwagen knop "
+"verbergen, zodat je klanten een prijsopgave kunnen aanvragen op elke "
+"productpagina. <a href=\"https://yithemes.com/\" target=\"_blank\">Verkrijg "
+"meer plugins voor je e-commerce winkel op <strong>YITH</strong></a>."
+
+#. translators: 1: first name 2: last name
+#: includes/admin/class.ywraq-request-list-table.php:107
+msgctxt "full name"
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#. translators: %s: human-readable time difference
+#: includes/admin/class.ywraq-request-list-table.php:367
+msgctxt "%s = human-readable time difference"
+msgid "%s ago"
+msgstr "%s geleden"
+
+#: includes/class.yith-request-quote-admin.php:300
+msgctxt "page_slug"
+msgid "request-quote"
+msgstr "aanvraag-prijsopgave"
+
+#: includes/class.yith-request-quote-assets.php:113
+#: includes/forms/default/yit-plugin-default-form.php:106
+msgctxt "Label button of a dialog popup"
+msgid "Continue"
+msgstr "Doorgaan"
+
+#: includes/class.yith-request-quote-assets.php:114
+#: includes/forms/default/yit-plugin-default-form.php:107
+msgctxt "Label button of a dialog popup"
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: includes/class.yith-request-quote-privacy-dpa.php:30
+msgctxt "Privacy Policy Content"
+msgid "YITH Woocommerce Request A Quote Premium"
+msgstr "YITH Woocommerce Request A Quote Premium"
+
+#: includes/compatibility/yith-woocommerce-advanced-product-options.php:627
+msgctxt "notice on admin order item meta"
+msgid "* Sold invidually"
+msgstr "* Individueel verkocht"
+
+#: includes/compatibility/yith-woocommerce-composite-products.php:553
+msgctxt "cart price advice"
+msgid "Base Price:"
+msgstr "Basis prijs:"
+
+#: includes/compatibility/yith-woocommerce-composite-products.php:553
+msgctxt "cart price advice"
+msgid "Total Price:"
+msgstr "Totaal prijs:"
+
+#. translators: 1. deposit value 2. total amount.
+#: includes/compatibility/yith-woocommerce-deposits-and-down-payments.php:99
+msgctxt "1. deposit value 2. total amount."
+msgid "%1$s (of %2$s)"
+msgstr "%1$s (van %2$s)"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:338
+#: includes/forms/default/yit-plugin-default-form.php:320
+msgctxt "Text field"
+msgid "Text"
+msgstr "Tekst"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:339
+#: includes/forms/default/yit-plugin-default-form.php:321
+msgctxt "Email field"
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:340
+#: includes/forms/default/yit-plugin-default-form.php:322
+msgctxt "Phone number field"
+msgid "Phone"
+msgstr "Telefoon"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:341
+#: includes/forms/default/yit-plugin-default-form.php:323
+msgctxt "Textarea field"
+msgid "Textarea"
+msgstr "Tekstvak"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:342
+#: includes/forms/default/yit-plugin-default-form.php:324
+msgctxt "Radio button field"
+msgid "Radio"
+msgstr "Radio"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:343
+#: includes/forms/default/yit-plugin-default-form.php:325
+msgctxt "Checkbox field"
+msgid "Checkbox"
+msgstr "Keuzevakje"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:344
+#: includes/forms/default/yit-plugin-default-form.php:326
+msgctxt "Select field"
+msgid "Select"
+msgstr "Selecteer"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:345
+#: includes/forms/default/yit-plugin-default-form.php:327
+msgctxt "Select field for country"
+msgid "Country"
+msgstr "Land"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:346
+#: includes/forms/default/yit-plugin-default-form.php:328
+msgctxt "Field for State"
+msgid "State"
+msgstr "Staat"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:347
+msgctxt "Input file field"
+msgid "Upload"
+msgstr "Uploaden"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:348
+msgctxt "Multiselect field"
+msgid "Multi select"
+msgstr "Multi-selecteren"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:349
+msgctxt "Date field"
+msgid "Date"
+msgstr "Datum"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:350
+msgctxt "Time field"
+msgid "Time"
+msgstr "Tijd"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:351
+msgctxt "Field to add the Acceptance on form"
+msgid "Acceptance"
+msgstr "Accepteren"
+
+#: includes/forms/default/functions.yith-ywraq-default-form.php:352
+msgctxt "Field to add an heading to the form"
+msgid "Heading"
+msgstr "Hoofd"
+
+#: includes/forms/ninja-forms/ywraq-ninja-forms-tag.php:48
+msgctxt "Ninja form tag to add the request quote list inside the email"
+msgid "List Table"
+msgstr "Lijst tabel"
+
+#. translators: placeholder is the name of the field.
+#: includes/forms/wpforms/ywraq-wpforms.php:231
+msgctxt "placeholder is the name of the field"
+msgid "Connect %s to a WooCommerce field"
+msgstr "%s verbinden aan een WooCommerce veld"
+
+#: includes/forms/wpforms/ywraq-wpforms.php:232
+msgctxt "description of field in wpforms integration"
+msgid ""
+"Connect a WooCommerce field: the information entered by customers on the "
+"Request a Quote page will automatically fill the billing and shipping fields "
+"in the quote order."
+msgstr ""
+"Verbinden aan een WooCommerce veld: de informatie die wordt ingevoerd door "
+"klanten in de prijsopgave aanvraag pagina, zorgt ervoor dat de velden "
+"verzend- en factuuradres automatisch worden gevuld in de prijsvoorstel "
+"bestelling."
+
+#: includes/forms/wpforms/ywraq-wpforms.php:344
+msgctxt "add a new smart tag to wpform email editor"
+msgid "YITH WooCommerce Request a Quote: List of products"
+msgstr "YITH WooCommerce Request a Quote: Productenlijst"
+
+#: plugin-options/general-options.php:26
+msgctxt "Admin title of tab"
+msgid "General options"
+msgstr "Algemene opties"
+
+#: plugin-options/general-options.php:29
+msgctxt "Admin title of tab"
+msgid "Buttons & Labels"
+msgstr "Knoppen & labels"
+
+#: plugin-options/quote-options.php:26
+msgctxt "Admin title of tab"
+msgid "Quote options"
+msgstr "Prijsopgave opties"
+
+#: plugin-options/quote-options.php:29
+msgctxt "Admin title of tab"
+msgid "Quote PDF"
+msgstr "Prijsopgave PDF"
+
+#: plugin-options/quote-options.php:32
+msgctxt "Admin title of tab"
+msgid "Quotes in My Account"
+msgstr "Prijsopgaven in mijn account"
+
+#: plugin-options/quote-options.php:35
+msgctxt "Admin title of tab"
+msgid "Quote Payment"
+msgstr "Prijsvoorstel betaling"
+
+#: plugin-options/request-options.php:26
+msgctxt "Admin title of tab"
+msgid "Page options"
+msgstr "Pagina opties"
+
+#: plugin-options/request-options.php:29
+msgctxt "Admin title of tab"
+msgid "Form options"
+msgstr "Formulier opties"
+
+#: plugin-options/gutenberg/blocks.php:35
+msgctxt "[gutenberg]: block name"
+msgid "Widget Quote List"
+msgstr "Prijsopgave lijst widget"
+
+#: plugin-options/gutenberg/blocks.php:98
+msgctxt "[gutenberg]: block name"
+msgid "Mini Widget Quote List"
+msgstr "Mini Prijsopgave lijst widget"
+
+#: plugin-options/gutenberg/blocks.php:178
+msgctxt "[gutenberg]: block name"
+msgid "Quote button"
+msgstr "Prijsopgave knop"
+
+#: plugin-options/gutenberg/blocks.php:36
+#: plugin-options/gutenberg/blocks.php:99
+msgctxt "[gutenberg]: block description"
+msgid "Show products added to your list."
+msgstr "Toon de producten die zijn toegevoegd aan je lijst."
+
+#: plugin-options/gutenberg/blocks.php:179
+msgctxt "[gutenberg]: block description"
+msgid "Show the quote button of a product"
+msgstr "Toon de prijsopgave knop van een product"
+
+#: plugin-options/gutenberg/blocks.php:42
+#: plugin-options/gutenberg/blocks.php:105
+msgctxt "[gutenberg]: keywords"
+msgid "Quote"
+msgstr "Prijsopgave"
+
+#: plugin-options/gutenberg/blocks.php:43
+msgctxt "[gutenberg]: keywords"
+msgid "Quote Widget"
+msgstr "Prijsopgave widget"
+
+#: plugin-options/gutenberg/blocks.php:106
+msgctxt "[gutenberg]: keywords"
+msgid "Mini Quote Widget"
+msgstr "Mini Prijsopgave widget"
+
+#: plugin-options/gutenberg/blocks.php:185
+msgctxt "[gutenberg]: keywords"
+msgid "Button Quote"
+msgstr "Prijsopgave knop"
+
+#: plugin-options/gutenberg/blocks.php:186
+msgctxt "[gutenberg]: keywords"
+msgid "Quote request"
+msgstr "Prijsopgave aanvraag"
+
+#: plugin-options/gutenberg/blocks.php:48
+#: plugin-options/gutenberg/blocks.php:111
+msgctxt "[gutenberg]: title of widget"
+msgid "Title"
+msgstr "Titel"
+
+#: plugin-options/gutenberg/blocks.php:116
+msgctxt "[gutenberg]: title of widget"
+msgid "Item name"
+msgstr "Item naam"
+
+#: plugin-options/gutenberg/blocks.php:121
+msgctxt "[gutenberg]: title of widget"
+msgid "Item plural name"
+msgstr "Item meervoud naam"
+
+#: plugin-options/gutenberg/blocks.php:191
+msgctxt "[gutenberg]: title of widget"
+msgid "Label"
+msgstr "Label"
+
+#: plugin-options/gutenberg/blocks.php:196
+msgctxt "[gutenberg]: title of widget"
+msgid "Product id"
+msgstr "Product id"
+
+#: plugin-options/gutenberg/blocks.php:201
+msgctxt "[gutenberg]: title of widget"
+msgid "Style button"
+msgstr "Knop stijl"
+
+#: plugin-options/gutenberg/blocks.php:210
+msgctxt "[gutenberg]: title of widget"
+msgid "Color"
+msgstr "Kleur"
+
+#: plugin-options/gutenberg/blocks.php:219
+msgctxt "[gutenberg]: title of widget"
+msgid "Color on hover"
+msgstr "Kleur bij hoveren"
+
+#: plugin-options/gutenberg/blocks.php:228
+msgctxt "[gutenberg]: title of widget"
+msgid "Background Color"
+msgstr "Achtergrondkleur"
+
+#: plugin-options/gutenberg/blocks.php:237
+msgctxt "[gutenberg]: title of widget"
+msgid "Background Color on hover"
+msgstr "Achtergrondkleur bij hoveren"
+
+#: plugin-options/gutenberg/blocks.php:53
+#: plugin-options/gutenberg/blocks.php:126
+msgctxt "[gutenberg]: label of button"
+msgid "Button Label"
+msgstr "Knop label"
+
+#: plugin-options/gutenberg/blocks.php:58
+#: plugin-options/gutenberg/blocks.php:140
+msgctxt "[gutenberg]: show or hide the thumbnail"
+msgid "Show Thumbnail"
+msgstr "Toon Thumbnail"
+
+#: plugin-options/gutenberg/blocks.php:61
+#: plugin-options/gutenberg/blocks.php:143
+msgctxt "[gutenberg]: Help to show thumbnail"
+msgid "Show it"
+msgstr "Toon het"
+
+#: plugin-options/gutenberg/blocks.php:62
+#: plugin-options/gutenberg/blocks.php:144
+msgctxt "[gutenberg]: Help to hide thumbnail"
+msgid "Hide it"
+msgstr "Verberg het"
+
+#: plugin-options/gutenberg/blocks.php:67
+#: plugin-options/gutenberg/blocks.php:149
+msgctxt "[gutenberg]: show or hide the price"
+msgid "Show Price"
+msgstr "Toon Prijs"
+
+#: plugin-options/gutenberg/blocks.php:70
+#: plugin-options/gutenberg/blocks.php:152
+msgctxt "[gutenberg]: Help to show price"
+msgid "Show it"
+msgstr "Toon het"
+
+#: plugin-options/gutenberg/blocks.php:71
+#: plugin-options/gutenberg/blocks.php:153
+msgctxt "[gutenberg]: Help to hide price"
+msgid "Hide it"
+msgstr "Verberg het"
+
+#: plugin-options/gutenberg/blocks.php:76
+#: plugin-options/gutenberg/blocks.php:158
+msgctxt "[gutenberg]: show or hide the quantity"
+msgid "Show Quantity"
+msgstr "Toon Hoeveelheid"
+
+#: plugin-options/gutenberg/blocks.php:79
+#: plugin-options/gutenberg/blocks.php:161
+msgctxt "[gutenberg]: Help to show quantity"
+msgid "Show it"
+msgstr "Toon het"
+
+#: plugin-options/gutenberg/blocks.php:80
+#: plugin-options/gutenberg/blocks.php:162
+msgctxt "[gutenberg]: Help to hide quantity"
+msgid "Hide it"
+msgstr "Verberg het"
+
+#: plugin-options/gutenberg/blocks.php:85
+#: plugin-options/gutenberg/blocks.php:167
+msgctxt "[gutenberg]: show or hide the variations"
+msgid "Show Variations"
+msgstr "Toon Variaties"
+
+#: plugin-options/gutenberg/blocks.php:88
+#: plugin-options/gutenberg/blocks.php:170
+msgctxt "[gutenberg]: Help to show variations"
+msgid "Show it"
+msgstr "Toon het"
+
+#: plugin-options/gutenberg/blocks.php:89
+#: plugin-options/gutenberg/blocks.php:171
+msgctxt "[gutenberg]: Help to hide variations"
+msgid "Hide it"
+msgstr "Verberg het"
+
+#: plugin-options/gutenberg/blocks.php:131
+msgctxt ""
+"[gutenberg]: Choose whether to show the title inside (visible when the "
+"widget is open) or outside next to the item counter (visible when it is "
+"collapsed)."
+msgid "Show widget title inside"
+msgstr "Toon widgettitel binnenin"
+
+#: plugin-options/gutenberg/blocks.php:134
+msgctxt "[gutenberg]: Help to set title position"
+msgid "Show the title inside the widget dropdown"
+msgstr "Toon de titel binnenin de widget dropdown"
+
+#: plugin-options/gutenberg/blocks.php:135
+msgctxt "[gutenberg]: Help to set the title position"
+msgid "Show the title outside next to the item counter"
+msgstr "Toon titel buiten de widget naast de item teller"
+
+#: plugin-options/quote/endpoint-options.php:34
+msgctxt "Endpoint label on My account"
+msgid "Quotes"
+msgstr "Prijsopgaven"
+
+#: plugin-options/quote/endpoint-options.php:43
+#: templates/myaccount/view-quote.php:107 templates/quote-preview.php:72
+msgctxt "Endpoint label on My account"
+msgid "You will get a quote soon!"
+msgstr "Je zult snel je prijsopgave ontvangen!"
+
+#: plugin-options/quote/pdf-options.php:123
+msgctxt "show all fields"
+msgid "All"
+msgstr "Alle"
+
+#: plugin-options/quote/settings-options.php:29
+msgctxt "Admin quote options name"
+msgid "When a user sends a quote request"
+msgstr "Wanneer een gebruiker een prijsopgave verzoek stuurt"
+
+#: plugin-options/quote/settings-options.php:215
+msgctxt "Admin quote options name"
+msgid "Quote payment preference"
+msgstr "Betalingsvoorkeur prijsvoorstel"
+
+#: plugin-options/quote/settings-options.php:30
+msgctxt "Admin quote options description"
+msgid ""
+"Choose to automatically generate an order when a new quote request is "
+"received or to only receive a notification email and manage the quote "
+"manually."
+msgstr ""
+"Kies ervoor om automatisch een bestelling te genereren wanneer een nieuw "
+"prijsopgave verzoek wordt ontvangen of om alleen een kennisgeving per e-mail "
+"te ontvangen en de prijsopgave handmatig te beheren."
+
+#: plugin-options/quote/settings-options.php:216
+msgctxt "Admin quote options description"
+msgid ""
+"Choose which payment methods to accept for quote payments. You can allow all "
+"gateways enabled in WooCommerce or only specific ones."
+msgstr ""
+"Kies welke betaalmethoden je wilt accepteren voor prijsvoorstel betalingen. "
+"Je kunt alle betaalmethoden toestaan ​​die zijn ingeschakeld in WooCommerce of "
+"alleen een specifieke."
+
+#: plugin-options/quote/settings-options.php:35
+msgctxt "Admin quote options radio option"
+msgid ""
+"Save the request as an order with status \"New quote request\" and send an "
+"email to the site admin (Recommended)"
+msgstr ""
+"Het verzoek opslaan als een bestelling met de status \"Nieuwe prijsopgave "
+"aanvraag\" en stuur een e-mail naar de sitebeheerder (aanbevolen)"
+
+#: plugin-options/quote/settings-options.php:36
+msgctxt "Admin quote options radio option"
+msgid "Only send an email to the site admin"
+msgstr "Stuur alleen een e-mail naar de site beheerder"
+
+#: plugin-options/quote/settings-options.php:221
+msgctxt "Admin quote options radio option"
+msgid "Through any enabled WooCommerce payment gateways"
+msgstr "Via elke ingeschakelde WooCommerce betaalmethode"
+
+#: plugin-options/quote/settings-options.php:222
+msgctxt "Admin quote options radio option"
+msgid "Only through specific payment methods"
+msgstr "Alleen via een specifieke betaalmethode"
+
+#. translators: html tags.
+#: plugin-options/quote/settings-options.php:230
+msgctxt "Placeholder is an html tag"
+msgid ""
+"Choose the payment methods to accept for quote payment. %sLeave empty if the "
+"user can pay using all payment methods that are enabled in the store."
+msgstr ""
+"Bepaal welke betaalmethode je wilt aanvaarden voor prijsvoorstel betalingen. "
+"%s laat leeg als de gebruiker alle betaalmethodes kan gebruiken die je hebt "
+"ingeschakeld voor je winkel."
+
+#: plugin-options/request/form-options.php:51
+msgctxt "Admin options title"
+msgid "Default form fields"
+msgstr "Standaard formulier velden"
+
+#: plugin-options/request/form-options.php:72
+msgctxt "Admin options title"
+msgid "Default form options"
+msgstr "Standaard formulier opties"
+
+#. translators: html tags.
+#: plugin-options/request/form-options.php:100
+msgctxt "string with placeholder do not translate or remove it"
+msgid ""
+"Enable to add reCAPTCHA option in default form. %1$s To start using "
+"reCAPTCHA V2, you need to %2$s sign up for an API key %3$s pair for your "
+"site."
+msgstr ""
+"Inschakelen om de reCAPTCHA optie toe te voegen aan het standaardformulier. "
+"%1$s Om te starten met reCAPTCHA V2, moet je %2$s je inschrijven voor een "
+"API key %3$s paar voor je site."
+
+#: plugin-options/request/page-options.php:48
+msgctxt "part of the string (or Create a page) inside admin panel"
+msgid "or"
+msgstr "of"
+
+#. translators: Quote number.
+#: templates/myaccount/view-quote.php:344
+msgctxt "The placeholder is the quote number"
+msgid "You are about to reject the quote #%s."
+msgstr "Je staat op het punt de prijsopgave #%s af te wijzen."
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:62
+msgctxt "Text showed when the list of quotes is empty."
+msgid "You don't have any exclusion yet."
+msgstr "Je hebt nog geen uitsluitingen."
+
+#: views/panel/custom-tabs/ywraq-exclusions-table.php:64
+msgctxt "Text showed when the list of quotes is empty."
+msgid ""
+"Click on \"Add exclusion\" button to exclude a product, a category or a tag!"
+msgstr ""
+"Klik op de 'Uitsluiting toevoegen\" knop om een product, een categorie of "
+"een tag uit te sluiten!"
+
+#: views/panel/custom-tabs/ywraq-request-list-table.php:62
+msgctxt "Text showed when the list of quotes is empty."
+msgid "You don't have any request yet."
+msgstr "Je hebt nog geen aanvragen gedaan."
+
+#: views/panel/custom-tabs/ywraq-request-list-table.php:64
+msgctxt "Text showed when the list of quotes is empty."
+msgid "But don't worry, your request will appear here soon!"
+msgstr "Maar geen zorgen, je aanvraag zal hier snel verschijnen!"
+
+#: views/panel/types/default-form.php:31
+msgctxt "Default form column"
+msgid "Name"
+msgstr "Naam"
+
+#: views/panel/types/default-form.php:37
+msgctxt "Default form column"
+msgid "Type"
+msgstr "Type"
+
+#: views/panel/types/default-form.php:46
+msgctxt "Default form column"
+msgid "ID"
+msgstr "ID"
+
+#: views/panel/types/default-form.php:61
+msgctxt "Default form column"
+msgid "Class"
+msgstr "Klasse"
+
+#: views/panel/types/default-form.php:68
+msgctxt "Default form column"
+msgid "Label"
+msgstr "Label"
+
+#: views/panel/types/default-form.php:74
+msgctxt "Default form column"
+msgid "Label Class"
+msgstr "Label klasse"
+
+#: views/panel/types/default-form.php:81
+msgctxt "Default form column"
+msgid "Placeholder"
+msgstr "Invulveld"
+
+#: views/panel/types/default-form.php:91
+msgctxt "Default form column"
+msgid "Description"
+msgstr "Beschrijving"
+
+#: views/panel/types/default-form.php:104
+msgctxt "Default form column"
+msgid "Allowed extensions"
+msgstr "Toegestane extensies"
+
+#: views/panel/types/default-form.php:116
+msgctxt "Default form column"
+msgid "Max filesize (MB):"
+msgstr "Maximale bestandsgrootte (MB):"
+
+#: views/panel/types/default-form.php:128
+msgctxt "Default form column"
+msgid "Position"
+msgstr "Positie"
+
+#: views/panel/types/default-form.php:137
+msgctxt "Default form column"
+msgid "Connect to"
+msgstr "Gelinkt aan"
+
+#: views/panel/types/default-form.php:149
+msgctxt "Default form column"
+msgid "Options"
+msgstr "Opties"
+
+#: views/panel/types/default-form.php:161
+msgctxt "Default form column"
+msgid "Validation"
+msgstr "Goedkeuring"
+
+#: views/panel/types/default-form.php:173
+msgctxt "Default form column"
+msgid "Required"
+msgstr "Noodzakelijk"
+
+#: views/panel/types/default-form.php:184
+msgctxt "Default form column"
+msgid "Checked"
+msgstr "Geselecteerd"
+
+#: views/panel/types/default-form.php:194
+msgctxt "Default form column"
+msgid "Activate"
+msgstr "Activeren"
+
+#: views/panel/types/default-form.php:62 views/panel/types/default-form.php:75
+msgctxt "Default form description"
+msgid "Separate classes with commas"
+msgstr "Klassen scheiden met komma's"
+
+#: views/panel/types/default-form.php:92
+msgctxt "Default form description"
+msgid "You can use the shortcode [terms] and [privacy_policy]"
+msgstr "Je kunt de shortcodes [terms] en [privacy_policy] gebruiken"
+
+#: views/panel/types/default-form.php:105
+msgctxt "Default form description"
+msgid "Add a list of allowed extensions comma separated."
+msgstr "Lijst toevoegen met toegestane extensies gescheiden met komma."
+
+#: views/panel/types/default-form.php:117
+msgctxt "Default form description"
+msgid "Add the max file size of upload file."
+msgstr "Maximale bestandsgrootte toevoegen van uploaden bestand."
+
+#: views/panel/types/default-form.php:150
+msgctxt "Default form description"
+msgid ""
+"Separate options with pipes (|) and key from value using (::). Es. key::"
+"value|"
+msgstr ""
+"Opties scheiden met pijpjes (|) en scheid key van waarde door het gebruik "
+"van (::). Es. key::value|"
+
+#: views/panel/types/default-form.php:289
+#: views/panel/types/default-form.php:413
+msgctxt "YES/NO button: use MAX 3 characters!"
+msgid "YES"
+msgstr "JA"
+
+#: views/panel/types/default-form.php:290
+#: views/panel/types/default-form.php:414
+msgctxt "YES/NO button: use MAX 3 characters!"
+msgid "NO"
+msgstr "NEE"

@@ -1,0 +1,53 @@
+version: '3.8'
+
+services:
+  db:
+    image: mariadb:10.11
+    restart: always
+    command: --default-authentication-plugin=mysql_native_password
+    environment:
+      MYSQL_ROOT_PASSWORD: SuperSecreto123
+      MYSQL_DATABASE: arisma
+      MYSQL_USER: arisma
+      MYSQL_PASSWORD: SuperSecreto123
+    volumes:
+      - db_data:/var/lib/mysql
+    networks:
+      - arisma-network
+
+  wordpress:
+    depends_on:
+      - db
+    image: wordpress:php8.2-fpm
+    restart: always
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: arisma
+      WORDPRESS_DB_PASSWORD: SuperSecreto123
+      WORDPRESS_DB_NAME: arisma
+      PHP_ADMIN_VALUE: open_basedir=none
+    volumes:
+      - ./src:/var/www/html
+    networks:
+      - arisma-network
+
+  nginx:
+    depends_on:
+      - wordpress
+    image: nginx:latest
+    restart: always
+    volumes:
+      - ./src:/var/www/html:ro
+      - ./nginx-conf:/etc/nginx/conf.d
+    networks:
+      - arisma-network
+    
+    # ports:
+    #   - "127.0.0.1:8000:80"
+
+volumes:
+  db_data:
+
+networks:
+  arisma-network:
+    external: true

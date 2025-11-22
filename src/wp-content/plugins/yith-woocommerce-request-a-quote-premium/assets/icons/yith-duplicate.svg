@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="17px" height="17px" viewBox="0 0 17 17" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ic_filter_none</title>
+    <defs>
+        <filter id="filter-1">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.109804 0 0 0 0 0.368627 0 0 0 0 0.592157 0 0 0 1.000000 0"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Request-quote---form-options" transform="translate(-1003.000000, -723.000000)">
+            <g id="ic_filter_none" transform="translate(86.000000, 652.000000)" filter="url(#filter-1)">
+                <g transform="translate(917.000000, 71.000000)" id="Icon-24px">
+                    <polygon id="Shape" points="0 0 17 0 17 17 0 17"></polygon>
+                    <path d="M2.125,3.54166667 L0.708333333,3.54166667 L0.708333333,14.875 C0.708333333,15.6541667 1.34583333,16.2916667 2.125,16.2916667 L13.4583333,16.2916667 L13.4583333,14.875 L2.125,14.875 L2.125,3.54166667 L2.125,3.54166667 Z M14.875,0.708333333 L4.95833333,0.708333333 C4.17916667,0.708333333 3.54166667,1.34583333 3.54166667,2.125 L3.54166667,12.0416667 C3.54166667,12.8208333 4.17916667,13.4583333 4.95833333,13.4583333 L14.875,13.4583333 C15.6541667,13.4583333 16.2916667,12.8208333 16.2916667,12.0416667 L16.2916667,2.125 C16.2916667,1.34583333 15.6541667,0.708333333 14.875,0.708333333 L14.875,0.708333333 Z M14.875,12.0416667 L4.95833333,12.0416667 L4.95833333,2.125 L14.875,2.125 L14.875,12.0416667 L14.875,12.0416667 Z" id="Shape" fill="#000000"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,24 @@
+# Ignorar basuras y pesados
+src/wp-content/cache/
+src/wp-content/upgrade/
+src/wp-content/debug.log
+src/wp-content/wflogs/
+src/wp-content/backups/
+src/wp-content/updraft/
+
+# Git LFS manejará uploads, así que NO se ignoran
+# src/wp-content/uploads/
+
+# No subir DB
+*.sql
+*.sql.gz
+
+# Composer / Node
+vendor/
+node_modules/
+
+# Docker
+db_data/
+volumes/
+logs/
+cloudflared/
